@@ -2,7 +2,7 @@
      de cálculo do ambiente selecionado e a carta psicrométrica. Tudo vem do Painel (o núcleo
      recalcula a cada alteração); a carta é pedida de novo quando o resultado muda. -->
 <script lang="ts">
-  import { estado } from '../estado.svelte';
+  import { estado, selecionarAmbiente } from '../estado.svelte';
   import { br, btuH, HORAS } from '../formato';
   import Grafico24h from '../ui/Grafico24h.svelte';
   import { chamar } from '../api';
@@ -47,7 +47,7 @@
           <thead><tr><th>Ambiente</th><th class="num">m²</th><th class="num">kcal/h</th><th class="num">TR</th><th class="num">BTU/h</th><th class="num">m²/TR</th><th class="num">Pico</th><th class="num">FCS</th><th class="num">Insufl. m³/h</th><th class="num">Ar ext. m³/h</th></tr></thead>
           <tbody>
             {#each r.ambientes as a (a.id)}
-              <tr class="clicavel {a.id === estado.selecionado ? 'selecionada' : ''}" onclick={() => (estado.selecionado = a.id)}>
+              <tr class="clicavel {a.id === estado.selecionado ? 'selecionada' : ''}" onclick={() => selecionarAmbiente(a.id)}>
                 <td>{a.nome}</td>
                 <td class="num">{br(a.levantamento.area_piso_m2, 2)}</td>
                 {#if a.carga}

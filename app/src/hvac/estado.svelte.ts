@@ -2,13 +2,26 @@
 // ambiente selecionado. Toda alteração passa por `alterar`, que manda o comando e troca o
 // painel pelo que voltou (projeto + resultado já recalculado) — a tela nunca calcula nada.
 
-import type { Ambiente, Comandos, Painel, Planta } from './gerado/api';
+import type { Ambiente, Comandos, Painel, Planta, Trecho } from './gerado/api';
 import { chamar, escolherArquivo, salvarComo, FILTRO_DXF, FILTRO_PLANILHA, FILTRO_PROJETO } from './api';
 import { tratarErro } from '$lib/canal';
 import { toast } from '$lib/toast.svelte';
 
-/** As telas, na ordem do fluxo do projeto. */
-export type Tela = 'projeto' | 'planta' | 'ambientes' | 'equipamentos' | 'redes' | 'especiais' | 'centrais' | 'resultados' | 'simulacao' | 'folhas' | 'memorial' | 'cadastro';
+/** O que ocupa o centro da janela: a planta (o modelo) ou um dos documentos do projeto. */
+export type Vista = 'planta' | 'obra' | 'resultados' | 'especiais' | 'centrais' | 'simulacao' | 'folhas' | 'memorial' | 'cadastro';
+
+/** As abas da faixa de cima, na ordem do trabalho (cada uma traz as ferramentas da etapa). */
+export type Aba = 'arquivo' | 'arquitetura' | 'carga' | 'ar' | 'dutos' | 'frigorigena' | 'centrais' | 'saidas';
+
+/** As abas do painel de baixo (as tabelas do projeto e os alertas). */
+export type AbaInferior = 'ambientes' | 'equipamentos' | 'dutos' | 'alertas';
+
+/** As ferramentas da planta. */
+export type Ferramenta = 'selecionar' | 'contorno' | 'janela' | 'porta' | 'duto' | 'frigorigena';
+
+/** Pedido de outra parte da janela para a planta (enquadrar, redesenhar um contorno). `n` muda a
+ * cada pedido, para o mesmo pedido duas vezes seguidas também valer. */
+export type PedidoPlanta = { tipo: 'enquadrar'; n: number } | { tipo: 'redesenhar'; id: number; n: number };
 
 /** Comandos que devolvem o Painel (os que alteram o projeto). */
 export type ComandoPainel = {
@@ -17,7 +30,18 @@ export type ComandoPainel = {
 
 export const estado = $state<{
   painel: Painel | null;
-  tela: Tela;
+  /** O que está no centro. */
+  vista: Vista;
+  /** A aba aberta na faixa de cima. */
+  aba: Aba;
+  /** Ferramenta ativa na planta. */
+  ferramenta: Ferramenta;
+  /** Último pedido feito à planta. */
+  pedidoPlanta: PedidoPlanta | null;
+  /** Painel de baixo: a aba, se está aberto e a altura (px). */
+  inferior: { aba: AbaInferior; aberto: boolean; altura: number };
+  /** O que o painel Propriedades mostra: o ambiente ou o trecho selecionado. */
+  foco: 'ambiente' | 'trecho' | null;
   /** Id do ambiente selecionado (planta, grade e resultados mostram o mesmo). */
   selecionado: number | null;
   /** Id da rede selecionada (planta e tela de redes). */
@@ -27,7 +51,50 @@ export const estado = $state<{
   /** A planta de fundo com as linhas (pedida à parte: pode ser grande). */
   planta: Planta | null;
   ocupado: boolean;
-}>({ painel: null, tela: 'projeto', selecionado: null, rede: null, trecho: null, planta: null, ocupado: false });
+}>({
+  painel: null,
+  vista: 'planta',
+  aba: 'arquitetura',
+  ferramenta: 'selecionar',
+  pedidoPlanta: null,
+  inferior: { aba: 'ambientes', aberto: true, altura: 260 },
+  foco: null,
+  selecionado: null,
+  rede: null,
+  trecho: null,
+  planta: null,
+  ocupado: false,
+});
+
+/** Seleciona um ambiente (planta, árvore, tabelas e alertas usam esta): as Propriedades mostram ele. */
+export function selecionarAmbiente(id: number | null) {
+  estado.selecionado = id;
+  estado.foco = id === null ? null : 'ambiente';
+}
+
+/** Seleciona um trecho de duto (e a rede dele): as Propriedades mostram o trecho. */
+export function selecionarTrecho(rede: number, trecho: number | null) {
+  estado.rede = rede;
+  estado.trecho = trecho;
+  estado.foco = trecho === null ? null : 'trecho';
+}
+
+/** Abre um documento no centro (dados da obra, memorial…) ou volta para a planta. */
+export function abrirVista(v: Vista) {
+  estado.vista = v;
+}
+
+/** Abre uma aba do painel de baixo (e o painel, se estiver fechado). */
+export function abrirInferior(aba: AbaInferior) {
+  estado.inferior.aba = aba;
+  estado.inferior.aberto = true;
+}
+
+/** Pede à planta para enquadrar tudo ou para redesenhar o contorno de um ambiente. */
+export function pedirPlanta(p: { tipo: 'enquadrar' } | { tipo: 'redesenhar'; id: number }) {
+  estado.vista = 'planta';
+  estado.pedidoPlanta = { ...p, n: (estado.pedidoPlanta?.n ?? 0) + 1 } as PedidoPlanta;
+}
 
 /** Manda um comando que altera o projeto e guarda o painel novo. Devolve `false` se deu erro. */
 export async function alterar<K extends ComandoPainel>(cmd: K, args: Comandos[K]['entrada'], sucesso?: string): Promise<boolean> {
@@ -35,12 +102,17 @@ export async function alterar<K extends ComandoPainel>(cmd: K, args: Comandos[K]
     const antes = estado.painel?.linhas_planta ?? 0;
     const p = (await (chamar as (c: K, a: Comandos[K]['entrada']) => Promise<Painel>)(cmd, args));
     estado.painel = p;
+    // o que estava selecionado e deixou de existir (excluído, desfeito) sai da seleção
     if (estado.selecionado !== null && !p.projeto.ambientes.some((a) => a.id === estado.selecionado)) {
       estado.selecionado = null;
+      if (estado.foco === 'ambiente') estado.foco = null;
     }
     const rede = p.projeto.redes.find((r) => r.id === estado.rede);
     if (!rede) estado.rede = null;
-    if (estado.trecho !== null && !rede?.trechos.some((t) => t.id === estado.trecho)) estado.trecho = null;
+    if (estado.trecho !== null && !rede?.trechos.some((t) => t.id === estado.trecho)) {
+      estado.trecho = null;
+      if (estado.foco === 'trecho') estado.foco = null;
+    }
     // a planta mudou (importou, removeu, desfez a importação): busca as linhas de novo
     if (p.linhas_planta !== antes || (p.projeto.planta === null) !== (estado.planta === null)) {
       await carregarPlanta();
@@ -87,6 +159,13 @@ export function salvarAmbiente(a: Ambiente) {
   return alterar('hvac_alterar_ambiente', { ambiente: a });
 }
 
+/** Muda uma cópia do trecho e manda ao núcleo (um passo no desfazer). */
+export function alterarTrecho(rede: number, t: Trecho, f: (c: Trecho) => void) {
+  const c = copia(t);
+  f(c);
+  return alterar('hvac_alterar_trecho', { rede, trecho: c });
+}
+
 /** Cópia profunda de um valor do painel, para editar sem mexer no estado. */
 export function copia<T>(v: T): T {
   return JSON.parse(JSON.stringify(v)) as T;
@@ -97,14 +176,15 @@ export function copia<T>(v: T): T {
 export async function novoProjeto() {
   if (estado.painel?.alterado && !confirm('Começar um projeto novo? O atual fica gravado no arquivo de recuperação.')) return;
   await alterar('hvac_novo', {});
-  estado.selecionado = null;
-  estado.tela = 'projeto';
+  selecionarAmbiente(null);
+  estado.vista = 'obra';
 }
 
 export async function abrirProjeto() {
   const caminho = await escolherArquivo('Abrir projeto', FILTRO_PROJETO);
   if (caminho && (await alterar('hvac_abrir', { caminho }))) {
-    estado.selecionado = null;
+    selecionarAmbiente(null);
+    pedirPlanta({ tipo: 'enquadrar' });
     toast.ok('Projeto aberto');
   }
 }
@@ -138,7 +218,8 @@ export async function importarPlanilha() {
   if (estado.painel?.alterado && !confirm('Importar a planilha como projeto novo? O atual fica gravado no arquivo de recuperação.')) return;
   const caminho = await escolherArquivo('Importar planilha de carga térmica', FILTRO_PLANILHA);
   if (caminho && (await alterar('hvac_importar_planilha', { caminho }, 'Planilha importada: confira o tipo de uso de cada ambiente'))) {
-    estado.selecionado = null;
-    estado.tela = 'ambientes';
+    selecionarAmbiente(null);
+    estado.vista = 'planta';
+    abrirInferior('ambientes');
   }
 }

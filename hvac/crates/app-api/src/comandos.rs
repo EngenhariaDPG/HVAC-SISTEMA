@@ -230,14 +230,27 @@ comando!(
     }, |s, h| h.alterar(&format!("Criar {}", s.nome), |p| criar_ambiente(p, s))
 );
 
+/// Tipo de uso de um ambiente novo sem tipo escolhido: o do último ambiente criado (quem desenha
+/// várias salas seguidas costuma desenhar salas do mesmo uso); no primeiro, o escritório de média
+/// densidade, o caso mais comum; sem ele na lista, o primeiro tipo.
+fn tipo_padrao(p: &hvac_model::Projeto) -> String {
+    let existe = |id: &str| p.categorias.iter().any(|c| c.id == id);
+    p.ambientes
+        .last()
+        .map(|a| a.tipo_uso.clone())
+        .filter(|t| existe(t))
+        .or_else(|| existe("escritorio").then(|| "escritorio".to_string()))
+        .or_else(|| p.categorias.first().map(|c| c.id.clone()))
+        .unwrap_or_default()
+}
+
 /// Cria o ambiente com as sugestões da regra de uso (iluminação e ocupação pela área).
 fn criar_ambiente(p: &mut hvac_model::Projeto, s: HvacCriarAmbiente) -> Resultado<()> {
     let id = p.novo_id();
     let tipo = s
         .tipo_uso
         .filter(|t| !t.is_empty())
-        .or_else(|| p.categorias.first().map(|c| c.id.clone()))
-        .unwrap_or_default();
+        .unwrap_or_else(|| tipo_padrao(p));
     let mut a = Ambiente {
         id,
         nome: s.nome.trim().to_string(),

@@ -5,7 +5,8 @@
   import { br } from '../formato';
   import CampoNumero from '../ui/CampoNumero.svelte';
 
-  let { rede, trecho, mudarTrecho }: { rede: Rede; trecho: Trecho; mudarTrecho: (t: Trecho, f: (c: Trecho) => void) => void } = $props();
+  // `estreito`: uma coluna só (no painel Propriedades)
+  let { rede, trecho, mudarTrecho, estreito = false }: { rede: Rede; trecho: Trecho; mudarTrecho: (t: Trecho, f: (c: Trecho) => void) => void; estreito?: boolean } = $props();
 
   // coeficientes típicos de partida (ASHRAE Fundamentals, capítulo de dutos): o projetista confere
   const PRESETS: [string, number][] = [
@@ -18,7 +19,7 @@
   let preset = $state(PRESETS[0][0]);
 </script>
 
-<div class="grid grid-cols-2 gap-4 p-4">
+<div class="grid gap-4 p-4 {estreito ? 'grid-cols-1' : 'grid-cols-2'}">
   <section>
     <div class="mb-2 flex items-center justify-between">
       <h3 class="t-cartao font-semibold">Terminais do trecho {trecho.nome}</h3>

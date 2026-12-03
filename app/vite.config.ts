@@ -10,7 +10,8 @@ export default defineConfig({
   // `$lib/...` = o canal com o núcleo Rust e os componentes básicos (modal, avisos)
   resolve: { alias: { $lib: fileURLToPath(new URL('./src/lib', import.meta.url)) } },
   clearScreen: false,
-  server: { port: 5173, strictPort: true, open: '/hvac.html' },
+  // `pnpm dev` no navegador: os comandos vão para `enghvac servir` (porta 8787)
+  server: { port: 5173, strictPort: true, open: '/hvac.html', proxy: { '/api': 'http://127.0.0.1:8787' } },
   build: { target: 'es2021', outDir: 'dist-hvac', emptyOutDir: true, rollupOptions: { input: 'hvac.html' } },
   test: { environment: 'node' },
 });

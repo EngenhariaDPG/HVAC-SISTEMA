@@ -8,7 +8,8 @@
   import CampoNumero from '../ui/CampoNumero.svelte';
   import { resultado } from '../estado.svelte';
 
-  let { a, mudar }: { a: Ambiente; mudar: (a: Ambiente, f: (c: Ambiente) => void) => void } = $props();
+  // `estreito`: uma coluna só (no painel Propriedades); sem ele, três colunas lado a lado
+  let { a, mudar, estreito = false }: { a: Ambiente; mudar: (a: Ambiente, f: (c: Ambiente) => void) => void; estreito?: boolean } = $props();
 
   const RUMOS: Rumo[] = ['NORTE', 'NORDESTE', 'LESTE', 'SUDESTE', 'SUL', 'SUDOESTE', 'OESTE', 'NOROESTE'];
   const r = $derived(resultado(a.id));
@@ -39,9 +40,9 @@
   }
 </script>
 
-<div class="grid grid-cols-3 gap-4 p-4">
+<div class="grid gap-4 p-4 {estreito ? 'grid-cols-1' : 'grid-cols-3'}">
   <section class="flex flex-col gap-3">
-    <h3 class="t-cartao font-semibold">{a.nome}</h3>
+    {#if !estreito}<h3 class="t-cartao font-semibold">{a.nome}</h3>{/if}
     <label>
       <span class="rotulo">Observação da classificação</span>
       <input class="input" value={a.classificacao.observacao} onchange={(e) => mudar(a, (c) => (c.classificacao.observacao = e.currentTarget.value))} />

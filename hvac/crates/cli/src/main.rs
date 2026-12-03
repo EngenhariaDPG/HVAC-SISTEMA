@@ -8,10 +8,13 @@
 //! enghvac ifc modelo.ifc                  pavimentos e espaços de um modelo IFC
 //! enghvac folha obra.enghvac 1 planta.dxf  folha de desenho (1 planta, 2 detalhes) em .dxf ou .svg
 //! enghvac idf obra.enghvac modelo.idf      modelo do EnergyPlus (para simular à parte)
+//! enghvac servir [porta] [obra.enghvac] o núcleo por HTTP para as telas no navegador (desenvolvimento)
 //! enghvac --version
 //! ```
 //!
 //! Serve para conferir projetos em lote e para o CI rodar um projeto de exemplo do começo ao fim.
+
+mod servir;
 
 use std::path::Path;
 use std::process::ExitCode;
@@ -24,6 +27,7 @@ const AJUDA: &str = "Uso:
   enghvac folha <projeto.enghvac> <número> <saida.dxf|saida.svg>
   enghvac ifc <modelo.ifc>
   enghvac idf <projeto.enghvac> <saida.idf>
+  enghvac servir [porta] [projeto.enghvac]
   enghvac --version";
 
 fn main() -> ExitCode {
@@ -45,6 +49,11 @@ fn executar(args: &[String]) -> Result<(), String> {
             Ok(())
         }
         ["calcular", arq] => calcular(arq),
+        ["servir"] => servir::servir(servir::PORTA_PADRAO, None),
+        ["servir", porta] => servir::servir(porta.parse().map_err(|_| AJUDA.to_string())?, None),
+        ["servir", porta, arq] => {
+            servir::servir(porta.parse().map_err(|_| AJUDA.to_string())?, Some(arq))
+        }
         ["memorial", arq, saida] => gravar(arq, saida, hvac_report::memorial),
         ["csv", arq, saida] => gravar(arq, saida, |p, r| {
             format!("\u{feff}{}", hvac_report::resumo_csv(p, r))

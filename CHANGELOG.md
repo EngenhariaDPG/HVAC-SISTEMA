@@ -1,5 +1,16 @@
 # Changelog do Eng HVAC
 
+## Não lançado
+
+**Janela no formato do Revit** (sai a barra lateral com as 12 telas):
+
+- Faixa de cima com abas por etapa e as ferramentas de cada uma; Navegador do projeto à esquerda; a planta sempre
+  no centro (os documentos abrem no lugar dela, com "← Planta" para voltar); Propriedades do item selecionado à
+  direita, com o resumo do cálculo; tabelas e alertas embaixo, com altura ajustável.
+- Seleção única: clicar num ambiente na planta, no Navegador, numa tabela ou num alerta mostra o mesmo ambiente.
+- Ambiente novo começa como escritório (antes vinha "supermercado de alto padrão") e depois segue o tipo do último.
+- `enghvac servir`: o núcleo por HTTP para abrir as telas no navegador durante o desenvolvimento.
+
 ## Eng HVAC 0.11.1 — 2026-11-29
 
 **Água gelada em PVC** (ADR 0050, `hvac/`), com instalador: cada sistema escolhe a tubulação, aço carbono
