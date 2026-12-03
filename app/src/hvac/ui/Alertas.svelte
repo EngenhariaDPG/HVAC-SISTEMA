@@ -1,32 +1,34 @@
-<!-- O painel de alertas: os mesmos em todas as telas. Clicar num alerta de ambiente seleciona o
-     ambiente e leva à grade de ambientes. -->
+<!-- Os alertas do projeto (painel de baixo). Clicar num alerta de ambiente seleciona o ambiente e traz
+     a planta, com as Propriedades dele à direita; um alerta geral abre os dados da obra. -->
 <script lang="ts">
-  import { estado } from '../estado.svelte';
+  import { estado, selecionarAmbiente, abrirVista } from '../estado.svelte';
 
   const alertas = $derived(estado.painel?.resultado.alertas ?? []);
+  const nomes = $derived(new Map(estado.painel?.projeto.ambientes.map((a) => [a.id, a.nome]) ?? []));
 
   function ir(id: number | null) {
     if (id === null) {
-      estado.tela = 'projeto';
+      abrirVista('obra');
       return;
     }
-    estado.selecionado = id;
-    estado.tela = 'ambientes';
+    selecionarAmbiente(id);
+    abrirVista('planta');
   }
 </script>
 
-<div class="card-titulo rounded-none">Alertas</div>
 {#if alertas.length === 0}
   <p class="p-4 t-texto text-texto-3">Nenhum alerta.</p>
 {:else}
-  <ul class="flex flex-col">
-    {#each alertas as a}
-      <li>
-        <button class="w-full border-b border-borda px-4 py-2.5 text-left t-texto hover:bg-superficie-2" onclick={() => ir(a.ambiente)}>
-          <span class="mr-1 t-legenda font-semibold uppercase {a.gravidade === 'erro' ? 'text-perigo' : 'text-alerta'}">{a.gravidade}</span>
-          {a.mensagem}
-        </button>
-      </li>
-    {/each}
-  </ul>
+  <table class="tabela">
+    <thead><tr><th class="w-20">Tipo</th><th class="w-48">Onde</th><th>O que fazer</th></tr></thead>
+    <tbody>
+      {#each alertas as a}
+        <tr class="clicavel" onclick={() => ir(a.ambiente)} title={a.ambiente === null ? 'Abrir os dados da obra' : 'Selecionar o ambiente'}>
+          <td class="t-legenda font-semibold uppercase {a.gravidade === 'erro' ? 'text-perigo' : 'text-alerta'}">{a.gravidade}</td>
+          <td class="text-texto-2">{a.ambiente === null ? 'Projeto' : (nomes.get(a.ambiente) ?? '—')}</td>
+          <td>{a.mensagem}</td>
+        </tr>
+      {/each}
+    </tbody>
+  </table>
 {/if}

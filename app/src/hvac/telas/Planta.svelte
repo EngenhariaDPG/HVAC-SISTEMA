@@ -1,4 +1,6 @@
-<!-- Tela 2 — Planta: a planta DXF de fundo e os ambientes desenhados à mão por cima.
+<!-- A planta, no centro da janela: a planta DXF de fundo e os ambientes desenhados à mão por cima.
+     A ferramenta ativa vem da faixa de cima (`estado.ferramenta`); o ambiente selecionado aparece
+     no painel Propriedades, à direita.
      Ferramentas: selecionar (e arrastar cantos), contorno (clicar os cantos; Enter ou clique no
      primeiro canto fecha), janela e porta (dois cliques sobre a parede e a altura digitada).
      Duto: escolha a rede e clique o percurso (Enter termina; começar na ponta de outro trecho liga os
@@ -6,16 +8,15 @@
      Roda do mouse = zoom; botão do meio ou direito = arrastar a vista; Shift = ortogonal. -->
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { estado, alterar, ambiente as ambientePorId, importarDxf } from '../estado.svelte';
+  import { estado, alterar, ambiente as ambientePorId, selecionarAmbiente, selecionarTrecho, type Ferramenta } from '../estado.svelte';
   import { IndicePontos, aoMilimetro, dentro, distancia, enquadrar, ortogonal, paraMundo, paraTela, paredeMaisProxima, zoom, type Pt, type Vista } from '../planta/desenho';
   import { desenhar } from '../planta/render';
-  import PainelAmbiente from '../planta/PainelAmbiente.svelte';
   import NovaAbertura from '../planta/NovaAbertura.svelte';
   import type { Ambiente } from '../gerado/api';
   import { toast } from '$lib/toast.svelte';
 
-  type Ferramenta = 'selecionar' | 'contorno' | 'janela' | 'porta' | 'duto' | 'frigorigena';
-  let ferramenta = $state<Ferramenta>('selecionar');
+  // a ferramenta é escolhida na faixa de cima ou pelas teclas; vive no estado comum
+  const ferramenta = $derived(estado.ferramenta);
   let canvas: HTMLCanvasElement | undefined = $state();
   let caixa: HTMLDivElement | undefined = $state();
   let tamanho = $state({ largura: 800, altura: 600 });
@@ -119,7 +120,7 @@
     if (redesenhar !== null) {
       await alterar('hvac_definir_contorno', { id: redesenhar, contorno });
       redesenhar = null;
-      ferramenta = 'selecionar';
+      estado.ferramenta = 'selecionar';
     } else {
       nomeNovo = { contorno, nome: `Ambiente ${projeto.ambientes.length + 1}` };
     }
@@ -133,7 +134,7 @@
     if (ferramenta === 'duto') {
       if (estado.rede === null) return;
       await alterar('hvac_criar_trecho', { rede: estado.rede, pai: null, percurso });
-      estado.trecho = estado.painel!.projeto.redes.find((r) => r.id === estado.rede)?.trechos.slice(-1)[0]?.id ?? null;
+      selecionarTrecho(estado.rede, estado.painel!.projeto.redes.find((r) => r.id === estado.rede)?.trechos.slice(-1)[0]?.id ?? null);
     } else {
       const a = ambientePorId(estado.selecionado);
       if (!a) return;
@@ -147,7 +148,7 @@
     nomeNovo = null;
     if (await alterar('hvac_criar_ambiente', { nome, contorno, tipo_uso: null })) {
       const novo = estado.painel!.projeto.ambientes.slice(-1)[0];
-      estado.selecionado = novo?.id ?? null;
+      selecionarAmbiente(novo?.id ?? null);
     }
   }
 
@@ -174,7 +175,7 @@
     // o menor ambiente que contém o ponto (salas dentro de áreas grandes)
     const sob = projeto.ambientes.filter((a) => a.contorno.length >= 3 && dentro(a.contorno, p));
     sob.sort((a, b) => area(a.contorno) - area(b.contorno));
-    estado.selecionado = sob[0]?.id ?? null;
+    selecionarAmbiente(sob[0]?.id ?? null);
   }
 
   function area(c: Pt[]) {
@@ -255,7 +256,11 @@
 
   function teclado(e: KeyboardEvent) {
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
-    if (e.key === 'Escape') cancelar();
+    if (e.key === 'Escape') {
+      // Esc com nada em andamento tira a seleção
+      if (!rascunho.length && !abertura && redesenhar === null) selecionarAmbiente(null);
+      cancelar();
+    }
     else if (e.key === 'Enter') fecharContorno();
     else if (e.key === 'Backspace' && rascunho.length) rascunho = rascunho.slice(0, -1);
     else if (e.key.toLowerCase() === 'c' && !e.ctrlKey) escolher('contorno');
@@ -267,19 +272,43 @@
   }
 
   function toastRede() {
-    toast.erro('Escolha a rede na barra (ou crie uma na tela Redes de dutos)');
+    toast.erro('Escolha a rede na aba Dutos (ou crie uma na tabela de dutos, embaixo)');
   }
 
   function escolher(f: Ferramenta) {
     cancelar();
-    ferramenta = f;
+    estado.ferramenta = f;
   }
+
+  // trocou de ferramenta (pela faixa ou pelas teclas): o que estava pela metade é descartado,
+  // menos o redesenho de contorno, que começa justamente trocando para a ferramenta Contorno
+  let ferramentaAnterior: Ferramenta = estado.ferramenta;
+  $effect(() => {
+    const f = estado.ferramenta;
+    if (f === ferramentaAnterior) return;
+    ferramentaAnterior = f;
+    if (redesenhar === null || f !== 'contorno') {
+      rascunho = [];
+      abertura = null;
+      if (f !== 'contorno') redesenhar = null;
+    }
+  });
+
+  // pedidos de fora (faixa, Propriedades, árvore): enquadrar ou redesenhar um contorno
+  let ultimoPedido = 0;
+  $effect(() => {
+    const ped = estado.pedidoPlanta;
+    if (!ped || ped.n === ultimoPedido) return;
+    ultimoPedido = ped.n;
+    if (ped.tipo === 'enquadrar') setTimeout(enquadrarTudo, 0);
+    else comecarRedesenho(ped.id);
+  });
 
   /** Redesenhar o contorno do selecionado (as aberturas das paredes que sobrarem ficam). */
   function comecarRedesenho(id: number) {
     cancelar();
     redesenhar = id;
-    ferramenta = 'contorno';
+    estado.ferramenta = 'contorno';
   }
 
   const dica = $derived(
@@ -297,27 +326,7 @@
 
 <svelte:window onkeydown={teclado} onmouseup={soltar} />
 
-<div class="flex h-full">
-  <div class="flex min-w-0 flex-1 flex-col">
-    <div class="flex h-10 shrink-0 items-center gap-1 border-b border-borda bg-superficie px-2">
-      {#each [['selecionar', 'Selecionar', 'V'], ['contorno', 'Contorno', 'C'], ['janela', 'Janela', 'J'], ['porta', 'Porta', 'P'], ['duto', 'Duto', 'D'], ['frigorigena', 'Frigorígena', '—']] as [f, nome, tecla]}
-        <button class="btn btn-sm {ferramenta === f ? 'btn-escolhido' : 'btn-fantasma'}" title="Tecla {tecla}" onclick={() => escolher(f as Ferramenta)}>{nome}</button>
-      {/each}
-      {#if ferramenta === 'duto'}
-        <select class="input h-7 w-48" value={estado.rede === null ? '' : String(estado.rede)} onchange={(e) => (estado.rede = e.currentTarget.value ? Number(e.currentTarget.value) : null)}>
-          <option value="">Escolha a rede…</option>
-          {#each projeto.redes as r}<option value={String(r.id)}>{r.nome}</option>{/each}
-        </select>
-      {/if}
-      <span class="mx-2 h-5 border-l border-borda"></span>
-      <button class="btn btn-sm btn-fantasma" onclick={enquadrarTudo} title="Tecla F">Enquadrar</button>
-      <button class="btn btn-sm btn-fantasma" onclick={importarDxf}>Importar DXF</button>
-      {#if projeto.planta}
-        <span class="t-legenda text-texto-3">{projeto.planta.arquivo} · {estado.painel!.linhas_planta} linhas</span>
-        <button class="btn btn-sm btn-fantasma" onclick={() => alterar('hvac_remover_planta', {})}>Remover planta</button>
-      {/if}
-      {#if cursor}<span class="ml-auto font-mono t-legenda text-texto-3">x {cursor.x.toFixed(3)} · y {cursor.y.toFixed(3)} m</span>{/if}
-    </div>
+<div class="flex h-full flex-col">
     <div class="relative min-h-0 flex-1 bg-fundo" bind:this={caixa}>
       <canvas
         bind:this={canvas}
@@ -329,6 +338,7 @@
         onwheel={roda}
         oncontextmenu={(e) => e.preventDefault()}
       ></canvas>
+      {#if cursor}<span class="pointer-events-none absolute top-2 right-3 font-mono t-legenda text-texto-3">x {cursor.x.toFixed(3)} · y {cursor.y.toFixed(3)} m</span>{/if}
       <div class="pointer-events-none absolute bottom-2 left-1/2 -translate-x-1/2 rounded-[2px] bg-superficie/90 px-3 py-1 t-legenda text-texto-2">{dica}</div>
       {#if nomeNovo}
         <form class="card absolute top-4 left-4 flex w-80 flex-col gap-2 p-3" onsubmit={(e) => { e.preventDefault(); criarAmbiente(); }}>
@@ -344,9 +354,5 @@
       {#if aberturaPronta}
         <NovaAbertura dados={aberturaPronta} peDireito={aberturaPronta.ambiente.pe_direito_m} fechar={() => (aberturaPronta = null)} />
       {/if}
-    </div>
   </div>
-  <aside class="w-80 shrink-0 overflow-y-auto border-l border-borda bg-superficie">
-    <PainelAmbiente {comecarRedesenho} />
-  </aside>
 </div>

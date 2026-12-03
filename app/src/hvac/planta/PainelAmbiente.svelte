@@ -1,19 +1,17 @@
-<!-- Painel ao lado da planta: o ambiente selecionado (paredes com tipo e orientação, aberturas) ou,
-     sem seleção, a lista de ambientes e as camadas do DXF. -->
+<!-- Propriedades do ambiente selecionado, parte de cima: nome, tipo de uso, pé-direito, paredes (tipo,
+     orientação e U) e as janelas e portas. O resto (vizinhos, equipamentos, perfis) vem em
+     `DetalheAmbiente`, logo abaixo, no mesmo painel. -->
 <script lang="ts">
   import type { TipoParede } from '../gerado/api';
-  import { estado, alterar, ambiente as ambientePorId, resultado, copia, salvarAmbiente } from '../estado.svelte';
+  import { estado, alterar, ambiente as ambientePorId, resultado, copia, salvarAmbiente, selecionarAmbiente, pedirPlanta } from '../estado.svelte';
   import { br } from '../formato';
   import CampoNumero from '../ui/CampoNumero.svelte';
 
-  let { comecarRedesenho }: { comecarRedesenho: (id: number) => void } = $props();
 
   const a = $derived(ambientePorId(estado.selecionado));
   const r = $derived(resultado(estado.selecionado));
   const categorias = $derived(estado.painel!.projeto.categorias);
   const materiais = $derived(estado.painel!.projeto.materiais);
-  const camadas = $derived([...new Set(estado.planta?.camadas ?? [])].sort());
-  const ocultas = $derived(new Set(estado.planta?.camadas_ocultas ?? []));
 
   function parede(indice: number, tipo: TipoParede, u: number | null) {
     if (!a) return;
@@ -27,18 +25,13 @@
     salvarAmbiente(c);
   }
 
-  function alternarCamada(c: string) {
-    const s = new Set(ocultas);
-    if (s.has(c)) s.delete(c);
-    else s.add(c);
-    alterar('hvac_camadas_ocultas', { camadas: [...s] });
-  }
+
 </script>
 
 {#if a}
   <div class="card-titulo rounded-none">
-    <span>Ambiente</span>
-    <button class="btn btn-sm btn-fantasma" onclick={() => (estado.selecionado = null)}>✕</button>
+    <span class="truncate">{a.nome}</span>
+    <button class="btn btn-sm btn-fantasma" title="Tirar a seleção (Esc)" onclick={() => selecionarAmbiente(null)}>✕</button>
   </div>
   <div class="flex flex-col gap-3 p-3">
     <label><span class="rotulo">Nome</span><input class="input" value={a.nome} onchange={(e) => campo('nome', e.currentTarget.value)} /></label>
@@ -71,7 +64,7 @@
                   </select>
                 </td>
                 <td class="t-legenda">{lev?.rumo ?? ''}</td>
-                <td class="w-16">
+                <td class="w-20">
                   <!-- vazio = U padrão dos materiais do projeto (tela Projeto), mostrado em cinza -->
                   <CampoNumero
                     valor={w.u}
@@ -104,29 +97,12 @@
         {/if}
       </div>
     {:else}
-      <p class="t-legenda text-texto-3">Sem contorno: as áreas são digitadas na tela Ambientes, ou desenhe o contorno agora.</p>
+      <p class="t-legenda text-texto-3">Sem contorno: as áreas são digitadas mais abaixo, ou desenhe o contorno agora.</p>
     {/if}
     <div class="flex flex-wrap gap-2">
-      <button class="btn btn-sm" onclick={() => comecarRedesenho(a.id)}>{a.contorno.length >= 3 ? 'Redesenhar contorno' : 'Desenhar contorno'}</button>
+      <button class="btn btn-sm" onclick={() => pedirPlanta({ tipo: 'redesenhar', id: a.id })}>{a.contorno.length >= 3 ? 'Redesenhar contorno' : 'Desenhar contorno'}</button>
       <button class="btn btn-sm" onclick={() => alterar('hvac_duplicar_ambiente', { id: a.id })}>Duplicar</button>
       <button class="btn btn-sm btn-perigo" onclick={() => confirm(`Excluir ${a.nome}?`) && alterar('hvac_excluir_ambiente', { id: a.id })}>Excluir</button>
     </div>
   </div>
-{:else}
-  <div class="card-titulo rounded-none">Ambientes</div>
-  <ul class="flex flex-col">
-    {#each estado.painel!.projeto.ambientes as amb}
-      <li><button class="w-full border-b border-borda px-3 py-2 text-left t-texto hover:bg-superficie-2" onclick={() => (estado.selecionado = amb.id)}>{amb.nome}</button></li>
-    {:else}
-      <li class="p-3 t-texto text-texto-3">Nenhum ambiente. Use a ferramenta Contorno (C) e clique os cantos.</li>
-    {/each}
-  </ul>
-  {#if camadas.length}
-    <div class="card-titulo mt-3 rounded-none">Camadas do DXF</div>
-    <ul class="flex max-h-96 flex-col overflow-y-auto p-2">
-      {#each camadas as c}
-        <li><label class="flex items-center gap-2 px-1 py-0.5 t-texto"><input type="checkbox" checked={!ocultas.has(c)} onchange={() => alternarCamada(c)} />{c || '(sem camada)'}</label></li>
-      {/each}
-    </ul>
-  {/if}
 {/if}

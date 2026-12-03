@@ -3,10 +3,9 @@
      Os trechos também podem ser desenhados na Planta (ferramenta Duto). -->
 <script lang="ts">
   import type { FormaDuto, NormaChapa, Rede, TipoRede, Trecho } from '../gerado/api';
-  import { estado, alterar, copia } from '../estado.svelte';
+  import { estado, alterar, alterarTrecho, copia, selecionarTrecho } from '../estado.svelte';
   import { br } from '../formato';
   import CampoNumero from '../ui/CampoNumero.svelte';
-  import DetalheTrecho from './DetalheTrecho.svelte';
 
   const TIPOS: [TipoRede, string][] = [['insuflamento', 'Insuflamento'], ['retorno', 'Retorno'], ['ar_externo', 'Ar externo'], ['exaustao', 'Exaustão']];
   const p = $derived(estado.painel!.projeto);
@@ -32,16 +31,13 @@
   }
 
   function mudarTrecho(t: Trecho, f: (c: Trecho) => void) {
-    if (!rede) return;
-    const c = copia(t);
-    f(c);
-    alterar('hvac_alterar_trecho', { rede: rede.id, trecho: c });
+    if (rede) alterarTrecho(rede.id, t, f);
   }
 
   async function novoTrecho() {
     if (!rede) return;
     if (await alterar('hvac_criar_trecho', { rede: rede.id, pai: estado.trecho, percurso: null })) {
-      estado.trecho = estado.painel!.projeto.redes.find((r) => r.id === rede.id)?.trechos.slice(-1)[0]?.id ?? null;
+      selecionarTrecho(rede.id, estado.painel!.projeto.redes.find((r) => r.id === rede.id)?.trechos.slice(-1)[0]?.id ?? null);
     }
   }
 </script>
@@ -53,7 +49,7 @@
       {#each p.redes as r (r.id)}
         {@const res = estado.painel!.resultado.redes.find((x) => x.id === r.id)}
         <li>
-          <button class="w-full border-b border-borda px-3 py-2 text-left t-texto {r.id === estado.rede ? 'bg-acento-suave text-acento' : 'hover:bg-superficie-2'}" onclick={() => { estado.rede = r.id; estado.trecho = null; }}>
+          <button class="w-full border-b border-borda px-3 py-2 text-left t-texto {r.id === estado.rede ? 'bg-acento-suave text-acento' : 'hover:bg-superficie-2'}" onclick={() => selecionarTrecho(r.id, null)}>
             <div class="font-medium">{r.nome}</div>
             <div class="t-legenda text-texto-3">{TIPOS.find(([v]) => v === r.tipo)?.[1]} · {br(res?.vazao_total_m3h)} m³/h · {br(res?.pressao_pa)} Pa</div>
           </button>
@@ -100,7 +96,7 @@
           <tbody>
             {#each rede.trechos as t, i (t.id)}
               {@const res = rr.trechos[i]}
-              <tr class="clicavel {t.id === estado.trecho ? 'selecionada' : ''}" onclick={() => (estado.trecho = t.id)}>
+              <tr class="clicavel {t.id === estado.trecho ? 'selecionada' : ''}" onclick={() => selecionarTrecho(rede.id, t.id)}>
                 <td class="w-20"><input class="input h-7" value={t.nome} onchange={(e) => mudarTrecho(t, (c) => (c.nome = e.currentTarget.value))} /></td>
                 <td>
                   <select class="input h-7" value={t.pai === null ? '' : String(t.pai)} onchange={(e) => mudarTrecho(t, (c) => (c.pai = e.currentTarget.value ? Number(e.currentTarget.value) : null))}>
@@ -130,13 +126,6 @@
           </tbody>
         </table>
       </div>
-      {#if trecho}
-        {#key trecho.id}
-          <div class="h-[38%] shrink-0 overflow-y-auto border-t border-borda-forte bg-superficie">
-            <DetalheTrecho {rede} {trecho} {mudarTrecho} />
-          </div>
-        {/key}
-      {/if}
     </div>
   {:else}
     <div class="flex flex-1 items-center justify-center t-texto text-texto-3">Crie ou selecione uma rede.</div>

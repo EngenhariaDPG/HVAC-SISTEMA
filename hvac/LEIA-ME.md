@@ -55,9 +55,25 @@ regrava `app/src/hvac/gerado/api.ts`.
 | `hvac-cli` | `enghvac calcular`, `memorial`, `csv`, `importar`, `folha`, `ifc` e `idf` |
 | `apps/desktop` | `EngHVAC.exe` (Tauri): janela, Abrir e Salvar do Windows |
 
-Telas (`app/src/hvac`): Projeto e normas, Planta (contorno, janela, porta, duto, frigorígena), Ambientes,
-Equipamentos, Redes de dutos, Exaustão e pressurização, VRF e água gelada, Resultados, Simulação, Folhas, Memorial e Cadastro, com o painel de
-alertas sempre à vista.
+Janela (`app/src/hvac`), no formato do Revit:
+
+| Parte | Arquivo | O que tem |
+| --- | --- | --- |
+| Faixa de cima | `casca/Faixa.svelte` | abas por etapa (Arquivo, Arquitetura, Carga térmica, Ar externo, Dutos, Frigorígena, VRF e água gelada, Saídas), cada uma com as suas ferramentas em grupos |
+| Navegador (esquerda) | `casca/Navegador.svelte` | documentos, ambientes, redes com trechos, sistemas centrais e camadas do DXF |
+| Centro | `telas/Planta.svelte` e os documentos em `telas/` | a planta, ou o documento aberto (dados da obra, resultados, folhas, memorial…) |
+| Propriedades (direita) | `casca/Propriedades.svelte` | o item selecionado: resumo do cálculo e tudo o que se edita dele |
+| Painel de baixo | `casca/PainelInferior.svelte` | tabelas de ambientes, equipamentos e dutos, e os alertas (clicar leva ao item) |
+
+A seleção é uma só (`estado.svelte.ts`: `selecionarAmbiente`, `selecionarTrecho`): planta, Navegador,
+tabelas e alertas mostram o mesmo item.
+
+Telas no navegador, sem o `.exe` (para desenvolver e conferir):
+
+```sh
+cargo run -p hvac-cli -- servir            # o núcleo por HTTP em 127.0.0.1:8787
+cd app && pnpm dev                          # as telas em http://localhost:5173/hvac.html
+```
 
 ## Documentos
 

@@ -421,3 +421,29 @@ async fn detalhe_do_usuario() {
     assert!(f["svg"].as_str().unwrap().contains("Cantoneira"));
     let _ = std::fs::remove_dir_all(pasta);
 }
+
+#[tokio::test]
+async fn ambiente_novo_comeca_como_escritorio_e_segue_o_ultimo() {
+    let (h, _) = hvac("tipo-padrao");
+    let p = chamar(
+        &h,
+        "hvac_criar_ambiente",
+        json!({"nome": "Sala 1", "contorno": quadrado()}),
+    )
+    .await;
+    assert_eq!(p.projeto.ambientes[0].tipo_uso, "escritorio");
+    let id = p.projeto.ambientes[0].id;
+    let mut a = p.projeto.ambientes[0].clone();
+    a.tipo_uso = "loja".into();
+    chamar(&h, "hvac_alterar_ambiente", json!({"ambiente": a})).await;
+    let p = chamar(
+        &h,
+        "hvac_criar_ambiente",
+        json!({"nome": "Sala 2", "contorno": quadrado()}),
+    )
+    .await;
+    assert_eq!(
+        p.projeto.ambientes[1].tipo_uso, "loja",
+        "o novo segue o último ({id})"
+    );
+}

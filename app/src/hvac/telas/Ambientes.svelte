@@ -2,13 +2,11 @@
      iluminação, cobertura) e o resultado ao lado. Clicar na linha abre o detalhe embaixo. -->
 <script lang="ts">
   import type { Ambiente, TipoCobertura } from '../gerado/api';
-  import { estado, alterar, copia, salvarAmbiente, resultado } from '../estado.svelte';
+  import { estado, alterar, copia, salvarAmbiente, resultado, selecionarAmbiente } from '../estado.svelte';
   import { br } from '../formato';
   import CampoNumero from '../ui/CampoNumero.svelte';
-  import DetalheAmbiente from './DetalheAmbiente.svelte';
 
   const p = $derived(estado.painel!.projeto);
-  const sel = $derived(p.ambientes.find((a) => a.id === estado.selecionado));
 
   /** Aplica uma mudança numa cópia do ambiente e manda ao núcleo. */
   function mudar(a: Ambiente, f: (c: Ambiente) => void) {
@@ -19,7 +17,7 @@
 
   async function novo() {
     if (await alterar('hvac_criar_ambiente', { nome: `Ambiente ${p.ambientes.length + 1}`, contorno: null, tipo_uso: null })) {
-      estado.selecionado = estado.painel!.projeto.ambientes.slice(-1)[0]?.id ?? null;
+      selecionarAmbiente(estado.painel!.projeto.ambientes.slice(-1)[0]?.id ?? null);
     }
   }
 
@@ -47,10 +45,10 @@
       <tbody>
         {#each p.ambientes as a (a.id)}
           {@const r = resultado(a.id)}
-          <tr class="clicavel {a.id === estado.selecionado ? 'selecionada' : ''}" onclick={() => (estado.selecionado = a.id)}>
+          <tr class="clicavel {a.id === estado.selecionado ? 'selecionada' : ''}" onclick={() => selecionarAmbiente(a.id)}>
             <td class="min-w-44"><input class="input h-7" value={a.nome} onchange={(e) => mudar(a, (c) => (c.nome = e.currentTarget.value))} /></td>
             <td>
-              <select class="input h-7" value={a.tipo_uso} onchange={(e) => mudar(a, (c) => (c.tipo_uso = e.currentTarget.value))}>
+              <select class="input h-7 min-w-56" value={a.tipo_uso} onchange={(e) => mudar(a, (c) => (c.tipo_uso = e.currentTarget.value))}>
                 {#each p.categorias as c}<option value={c.id}>{c.nome}</option>{/each}
               </select>
             </td>
@@ -85,11 +83,4 @@
       </tbody>
     </table>
   </div>
-  {#if sel}
-    {#key sel.id}
-      <div class="h-[45%] shrink-0 overflow-y-auto border-t border-borda-forte bg-superficie">
-        <DetalheAmbiente a={sel} {mudar} />
-      </div>
-    {/key}
-  {/if}
 </div>

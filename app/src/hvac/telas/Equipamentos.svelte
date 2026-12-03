@@ -2,7 +2,7 @@
      (ou o escolhido), a linha frigorígena e o dreno (diâmetros e inclinação do cadastro do modelo). -->
 <script lang="ts">
   import type { LinhaFrigorigena } from '../gerado/api';
-  import { estado, alterar, copia } from '../estado.svelte';
+  import { estado, alterar, copia, selecionarAmbiente } from '../estado.svelte';
   import { chamar } from '../api';
   import { br } from '../formato';
   import CampoNumero from '../ui/CampoNumero.svelte';
@@ -49,7 +49,7 @@
           {#if ra?.carga}
             {@const s = ra.equipamento}
             {@const inst = ra.instalacao}
-            <tr class={a.id === estado.selecionado ? 'selecionada' : ''} onclick={() => (estado.selecionado = a.id)}>
+            <tr class={a.id === estado.selecionado ? 'selecionada' : ''} onclick={() => selecionarAmbiente(a.id)}>
               <td>{a.nome}</td>
               <td class="num">{br(ra.carga.pico.tr, 2)}</td>
               <td>

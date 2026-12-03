@@ -20,6 +20,9 @@ hvac-drawing.workspace = true
 hvac-io-ifc.workspace = true
 hvac-sim.workspace = true
 serde_json.workspace = true
+hvac-app-api.workspace = true
+eng-plataforma.workspace = true
+tokio.workspace = true
 
 [lints]
 workspace = true

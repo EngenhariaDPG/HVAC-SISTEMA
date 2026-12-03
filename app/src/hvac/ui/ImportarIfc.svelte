@@ -3,7 +3,7 @@
 <script lang="ts">
   import Modal from '$lib/ui/Modal.svelte';
   import type { ResumoIfc } from '../gerado/api';
-  import { alterar, estado } from '../estado.svelte';
+  import { alterar, pedirPlanta } from '../estado.svelte';
 
   let { caminho, resumo, fechar }: { caminho: string; resumo: ResumoIfc; fechar: () => void } = $props();
   let aberto = $state(true);
@@ -21,7 +21,7 @@
   async function importar() {
     if (await alterar('hvac_importar_ifc', { caminho, pavimento }, 'IFC importado: confira as paredes externas e o tipo de uso')) {
       aberto = false;
-      estado.tela = 'planta';
+      pedirPlanta({ tipo: 'enquadrar' });
     }
   }
 </script>
