@@ -73,6 +73,7 @@ impl Modulo<Hvac> for ModuloHvac {
             .registrar::<HvacExcluirAbertura>(Self::NOME)
             .registrar::<HvacImportarDxf>(Self::NOME)
             .registrar::<HvacRemoverPlanta>(Self::NOME)
+            .registrar::<HvacEscalarPlanta>(Self::NOME)
             .registrar::<HvacCamadasOcultas>(Self::NOME)
             .registrar::<HvacPlanta>(Self::NOME)
             .registrar::<HvacMemorial>(Self::NOME)
@@ -389,6 +390,27 @@ pub(crate) fn ler_texto(caminho: &Path) -> Resultado<String> {
         .unwrap_or_else(|e| e.into_bytes().iter().map(|&b| b as char).collect()))
 }
 
+comando!(
+    /// Corrige a escala da planta: multiplica as linhas pelo fator (unidade certa ÷ unidade lida, ou
+    /// distância real ÷ distância medida). Com `desenho`, também o que foi desenhado sobre ela.
+    HvacEscalarPlanta, "hvac_escalar_planta", Painel, {
+        /// Fator (maior que zero).
+        fator: f64,
+        /// Escalar também ambientes, aberturas, dutos e linhas frigorígenas.
+        desenho: bool,
+    }, |s, h| {
+        if !(s.fator.is_finite() && s.fator > 0.0) {
+            return Err(Erro::validacao("fator", "A escala tem de ser um número maior que zero"));
+        }
+        h.alterar("Corrigir a escala da planta", |p| {
+            if p.planta.is_none() && !s.desenho {
+                return Err(Erro::Regra("Não há planta importada para escalar".into()));
+            }
+            p.escalar_planta(s.fator, s.desenho);
+            Ok(())
+        })
+    }
+);
 comando!(
     /// Tira a planta de fundo.
     HvacRemoverPlanta, "hvac_remover_planta", Painel, {}, |s, h| h.alterar("Remover planta", |p| { p.planta = None; Ok(()) })

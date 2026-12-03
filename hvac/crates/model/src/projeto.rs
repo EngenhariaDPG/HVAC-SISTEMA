@@ -270,6 +270,9 @@ pub struct Planta {
     pub camadas: Vec<String>,
     /// Camadas escondidas pelo usuário.
     pub camadas_ocultas: Vec<String>,
+    /// Metros por unidade do desenho original (0,001 = desenhado em milímetros). Mostra ao usuário
+    /// em que unidade o DXF foi lido; muda quando ele corrige a escala.
+    pub fator_para_metro: f64,
 }
 
 /// O que a simulação no EnergyPlus precisa além do resto do projeto.

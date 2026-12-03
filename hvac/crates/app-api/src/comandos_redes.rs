@@ -423,7 +423,7 @@ comando!(
             }
             if !linhas.is_empty() {
                 let n = linhas.len();
-                p.planta = Some(hvac_model::Planta { arquivo, linhas, camadas: vec!["IFC-PAREDE".into(); n], camadas_ocultas: Vec::new() });
+                p.planta = Some(hvac_model::Planta { arquivo, linhas, camadas: vec!["IFC-PAREDE".into(); n], camadas_ocultas: Vec::new(), fator_para_metro: 1.0 });
             }
             Ok(())
         })

@@ -56,7 +56,7 @@ function fundoDxf(ctx: CanvasRenderingContext2D, c: Cena, cor: string) {
   const ocultas = new Set(pl.camadas_ocultas);
   ctx.strokeStyle = cor;
   ctx.lineWidth = 1;
-  ctx.globalAlpha = 0.55;
+  ctx.globalAlpha = 0.7;
   ctx.beginPath();
   for (let i = 0; i < pl.linhas.length; i++) {
     if (ocultas.size && ocultas.has(pl.camadas[i])) continue;
@@ -263,7 +263,8 @@ function redes(ctx: CanvasRenderingContext2D, c: Cena, k: ReturnType<typeof core
 export function desenhar(ctx: CanvasRenderingContext2D, c: Cena) {
   const k = cores();
   ctx.clearRect(0, 0, c.largura, c.altura);
-  fundoDxf(ctx, c, k.borda);
+  // a planta do arquiteto em cinza médio: visível para desenhar por cima, sem competir com os ambientes
+  fundoDxf(ctx, c, k.texto3);
   const porId = new Map(c.resultados.map((r) => [r.id, r]));
   // o selecionado por último, por cima dos outros
   const ordem = [...c.ambientes.filter((a) => a.id !== c.selecionado), ...c.ambientes.filter((a) => a.id === c.selecionado)];

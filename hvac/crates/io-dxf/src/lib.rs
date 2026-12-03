@@ -69,6 +69,7 @@ impl From<PlantaDxf> for hvac_model::Planta {
             linhas: p.linhas,
             camadas: p.camadas,
             camadas_ocultas: Vec::new(),
+            fator_para_metro: p.fator_para_metro,
         }
     }
 }

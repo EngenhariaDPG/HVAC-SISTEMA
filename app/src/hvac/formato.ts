@@ -3,6 +3,8 @@
 /** Número com vírgula decimal e ponto de milhar. */
 export function br(v: number | null | undefined, casas = 0): string {
   if (v === null || v === undefined || !Number.isFinite(v)) return '—';
+  // um "-0,00" (resto de conta perto de zero) aparece como "0,00"
+  if (Math.abs(v) < 0.5 * 10 ** -casas) v = 0;
   return v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
 }
 

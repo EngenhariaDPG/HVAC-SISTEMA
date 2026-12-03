@@ -17,7 +17,7 @@ export type Aba = 'arquivo' | 'arquitetura' | 'carga' | 'ar' | 'dutos' | 'frigor
 export type AbaInferior = 'ambientes' | 'equipamentos' | 'dutos' | 'alertas';
 
 /** As ferramentas da planta. */
-export type Ferramenta = 'selecionar' | 'contorno' | 'janela' | 'porta' | 'duto' | 'frigorigena';
+export type Ferramenta = 'selecionar' | 'contorno' | 'janela' | 'porta' | 'duto' | 'frigorigena' | 'medir' | 'norte';
 
 /** Pedido de outra parte da janela para a planta (enquadrar, redesenhar um contorno). `n` muda a
  * cada pedido, para o mesmo pedido duas vezes seguidas também valer. */
@@ -40,6 +40,8 @@ export const estado = $state<{
   pedidoPlanta: PedidoPlanta | null;
   /** Painel de baixo: a aba, se está aberto e a altura (px). */
   inferior: { aba: AbaInferior; aberto: boolean; altura: number };
+  /** A planta acabou de ser importada: a planta mostra o aviso para conferir a escala. */
+  conferirEscala: boolean;
   /** O que o painel Propriedades mostra: o ambiente ou o trecho selecionado. */
   foco: 'ambiente' | 'trecho' | null;
   /** Id do ambiente selecionado (planta, grade e resultados mostram o mesmo). */
@@ -59,6 +61,7 @@ export const estado = $state<{
   pedidoPlanta: null,
   inferior: { aba: 'ambientes', aberto: true, altura: 260 },
   foco: null,
+  conferirEscala: false,
   selecionado: null,
   rede: null,
   trecho: null,
@@ -100,6 +103,7 @@ export function pedirPlanta(p: { tipo: 'enquadrar' } | { tipo: 'redesenhar'; id:
 export async function alterar<K extends ComandoPainel>(cmd: K, args: Comandos[K]['entrada'], sucesso?: string): Promise<boolean> {
   try {
     const antes = estado.painel?.linhas_planta ?? 0;
+    const escalaAntes = estado.painel?.projeto.planta?.fator_para_metro;
     const p = (await (chamar as (c: K, a: Comandos[K]['entrada']) => Promise<Painel>)(cmd, args));
     estado.painel = p;
     // o que estava selecionado e deixou de existir (excluído, desfeito) sai da seleção
@@ -114,7 +118,8 @@ export async function alterar<K extends ComandoPainel>(cmd: K, args: Comandos[K]
       if (estado.foco === 'trecho') estado.foco = null;
     }
     // a planta mudou (importou, removeu, desfez a importação): busca as linhas de novo
-    if (p.linhas_planta !== antes || (p.projeto.planta === null) !== (estado.planta === null)) {
+    // ou a escala mudou (as linhas são as mesmas, em outro tamanho)
+    if (p.linhas_planta !== antes || (p.projeto.planta === null) !== (estado.planta === null) || p.projeto.planta?.fator_para_metro !== escalaAntes) {
       await carregarPlanta();
     }
     if (sucesso) toast.ok(sucesso);
@@ -166,6 +171,43 @@ export function alterarTrecho(rede: number, t: Trecho, f: (c: Trecho) => void) {
   return alterar('hvac_alterar_trecho', { rede, trecho: c });
 }
 
+/** Unidades em que um DXF pode ter sido desenhado: nome e metros por unidade. */
+export const UNIDADES_DESENHO: [string, number][] = [
+  ['milímetro', 0.001],
+  ['centímetro', 0.01],
+  ['metro', 1],
+  ['polegada', 0.0254],
+  ['pé', 0.3048],
+];
+
+/** A unidade mais próxima do fator da planta (`null` = desconhecida, projeto antigo). */
+export function unidadeDaPlanta(fator: number | undefined): [string, number] | null {
+  if (!fator || fator <= 0) return null;
+  return UNIDADES_DESENHO.reduce((m, u) => (Math.abs(Math.log(u[1] / fator)) < Math.abs(Math.log(m[1] / fator)) ? u : m));
+}
+
+/** Corrige a escala da planta pelo fator. Se já há ambientes ou dutos desenhados, pergunta se eles
+ * foram desenhados sobre a planta errada (e então também precisam mudar). */
+export async function escalarPlanta(fator: number, desenho?: boolean) {
+  const p = estado.painel!.projeto;
+  const temDesenho = p.ambientes.some((a) => a.contorno.length >= 3) || p.redes.some((r) => r.trechos.some((t) => t.percurso.length));
+  const tambem = desenho ?? (temDesenho && confirm('Os ambientes e dutos já desenhados foram desenhados sobre esta planta? Se sim, eles também mudam de tamanho.'));
+  if (await alterar('hvac_escalar_planta', { fator, desenho: tambem })) {
+    // diz o resultado em termos de unidade, que é como o projetista pensa ("desenho em cm")
+    const u = unidadeDaPlanta(estado.painel?.projeto.planta?.fator_para_metro);
+    const exata = u && Math.abs(u[1] / (estado.painel?.projeto.planta?.fator_para_metro ?? 1) - 1) < 0.005;
+    toast.ok(exata ? `Escala corrigida: desenho em ${u![0]}` : 'Escala corrigida pela medida');
+    pedirPlanta({ tipo: 'enquadrar' });
+  }
+}
+
+/** Define o norte (graus a partir do "para cima" da planta, sentido horário), mantendo as outras opções. */
+export function definirNorte(graus: number) {
+  const p = estado.painel!.projeto;
+  const g = ((graus % 360) + 360) % 360;
+  return alterar('hvac_definir_opcoes', { norte_graus: Math.round(g * 10) / 10, nivel_ar_externo: p.nivel_ar_externo, perfil_normativo: p.perfil_normativo }, `Norte a ${g.toLocaleString('pt-BR', { maximumFractionDigits: 1 })}°`);
+}
+
 /** Cópia profunda de um valor do painel, para editar sem mexer no estado. */
 export function copia<T>(v: T): T {
   return JSON.parse(JSON.stringify(v)) as T;
@@ -201,7 +243,10 @@ export async function salvarProjeto(comoNovo = false) {
 
 export async function importarDxf() {
   const caminho = await escolherArquivo('Importar planta (DXF)', FILTRO_DXF);
-  if (caminho) await alterar('hvac_importar_dxf', { caminho }, 'Planta importada');
+  if (caminho && (await alterar('hvac_importar_dxf', { caminho }))) {
+    estado.conferirEscala = true;
+    pedirPlanta({ tipo: 'enquadrar' });
+  }
 }
 
 /** Pede o painel de novo (depois de mudar o cadastro, que não passa pelo desfazer). */
