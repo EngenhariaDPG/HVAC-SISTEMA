@@ -1,0 +1,17 @@
+[package]
+name = "hvac-norms"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — biblioteca normativa: quadro de normas e exigências por tipo de uso (editáveis)"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-psy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

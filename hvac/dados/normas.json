@@ -1,0 +1,1330 @@
+{
+ "_descricao": "Biblioteca normativa do Eng HVAC. 'normas' é o quadro de normas que o programa cita; 'categorias' são as exigências por tipo de uso, copiadas para cada projeto novo e editáveis. As categorias da NBR 16401-3:2008 (Tabelas 1 e 5) foram transcritas do texto da norma e vêm com conferido=true; as demais (saúde pela NBR 7256, residencial, apoio) vêm com conferido=false até o responsável técnico conferir com a edição em vigor. Valor ausente (null ou lista vazia) quer dizer que a biblioteca ainda não tem o número; o programa então usa só as regras que têm valor e avisa.",
+ "normas": [
+  {
+   "id": "nbr16401-1",
+   "codigo": "ABNT NBR 16401-1",
+   "titulo": "Instalações de ar-condicionado — Sistemas centrais e unitários — Parte 1: Projetos das instalações",
+   "uso": "Roteiro do projeto, condições externas de projeto, cálculo de carga térmica, conteúdo do memorial."
+  },
+  {
+   "id": "nbr16401-2",
+   "codigo": "ABNT NBR 16401-2",
+   "titulo": "Instalações de ar-condicionado — Parte 2: Parâmetros de conforto térmico",
+   "uso": "Faixas de temperatura e umidade interna de conforto."
+  },
+  {
+   "id": "nbr16401-3",
+   "codigo": "ABNT NBR 16401-3",
+   "titulo": "Instalações de ar-condicionado — Parte 3: Qualidade do ar interior",
+   "uso": "Vazão eficaz de ar externo Vef = Pz·Fp + Az·Fa por tipo de ambiente e nível; filtragem mínima."
+  },
+  {
+   "id": "nbr7256",
+   "codigo": "ABNT NBR 7256",
+   "titulo": "Tratamento de ar em estabelecimentos assistenciais de saúde (EAS) — Requisitos para projeto e execução das instalações",
+   "uso": "Vazões mínimas de ar externo e total, pressão relativa e filtragem por ambiente de saúde."
+  },
+  {
+   "id": "rdc50",
+   "codigo": "ANVISA RDC 50/2002",
+   "titulo": "Regulamento técnico para planejamento, programação, elaboração e avaliação de projetos físicos de estabelecimentos assistenciais de saúde",
+   "uso": "Classificação dos ambientes de saúde e exigência de climatização, exaustão e renovação."
+  },
+  {
+   "id": "re9",
+   "codigo": "ANVISA RE 9/2003",
+   "titulo": "Orientação técnica sobre padrões referenciais de qualidade do ar interior em ambientes climatizados artificialmente de uso público e coletivo",
+   "uso": "Renovação mínima de ar externo por pessoa (27 m³/h; 17 m³/h em alta rotatividade)."
+  },
+  {
+   "id": "lei13589",
+   "codigo": "Lei 13.589/2018",
+   "titulo": "Manutenção de instalações e equipamentos de sistemas de climatização de ambientes",
+   "uso": "Obrigatoriedade do PMOC para edifícios de uso público e coletivo."
+  },
+  {
+   "id": "portaria3523",
+   "codigo": "Portaria MS 3.523/1998",
+   "titulo": "Regulamento técnico de limpeza e manutenção dos sistemas de climatização",
+   "uso": "Conteúdo mínimo do PMOC e responsabilidades."
+  },
+  {
+   "id": "nbr13971",
+   "codigo": "ABNT NBR 13971",
+   "titulo": "Sistemas de refrigeração, condicionamento de ar, ventilação e aquecimento — Manutenção programada",
+   "uso": "Rotinas de manutenção para o memorial e o PMOC."
+  },
+  {
+   "id": "nbr15848",
+   "codigo": "ABNT NBR 15848",
+   "titulo": "Sistemas de ar-condicionado e ventilação — Procedimentos e requisitos relativos às atividades de construção, reformas, operação e manutenção das instalações que afetam a qualidade do ar interior",
+   "uso": "Requisitos de qualidade do ar durante obra e operação."
+  },
+  {
+   "id": "nbr14518",
+   "codigo": "ABNT NBR 14518",
+   "titulo": "Sistemas de ventilação para cozinhas profissionais",
+   "uso": "Exaustão de coifas, captores, dutos e ar de reposição em cozinhas."
+  },
+  {
+   "id": "nbr14880",
+   "codigo": "ABNT NBR 14880",
+   "titulo": "Saídas de emergência em edifícios — Escadas de segurança — Controle de fumaça por pressurização",
+   "uso": "Pressurização de escadas: vazão por porta aberta, diferencial de pressão e alívio."
+  },
+  {
+   "id": "it-bombeiros",
+   "codigo": "Instrução técnica do Corpo de Bombeiros (UF)",
+   "titulo": "Controle de fumaça e pressurização de escadas",
+   "uso": "Exigências estaduais que complementam a NBR 14880 (conferir a IT da UF da obra)."
+  },
+  {
+   "id": "nbr-iso14644",
+   "codigo": "ABNT NBR ISO 14644",
+   "titulo": "Salas limpas e ambientes controlados associados",
+   "uso": "Classes de limpeza do ar, renovações e ensaios de salas limpas."
+  },
+  {
+   "id": "nbr16255",
+   "codigo": "ABNT NBR 16255",
+   "titulo": "Instalações de ar-condicionado — Dutos (construção e montagem)",
+   "uso": "Construção de dutos: bitolas de chapa, reforços, juntas (fase 3)."
+  },
+  {
+   "id": "ashrae62.1",
+   "codigo": "ASHRAE 62.1",
+   "titulo": "Ventilation and Acceptable Indoor Air Quality",
+   "uso": "Referência de origem da NBR 16401-3 para ambientes que ela não cobre."
+  },
+  {
+   "id": "ashrae170",
+   "codigo": "ASHRAE 170",
+   "titulo": "Ventilation of Health Care Facilities",
+   "uso": "Referência para ambientes de saúde sem valor na NBR 7256."
+  }
+ ],
+ "categorias": [
+  {
+   "id": "supermercado_alto",
+   "nome": "Supermercado de alto padrão",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 12.5,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "supermercado_medio",
+   "nome": "Supermercado de padrão médio",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 10.0,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "supermercado_popular",
+   "nome": "Supermercado popular",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 8.33,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "mall",
+   "nome": "Mall de centros comerciais",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 2.5,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "loja",
+   "nome": "Lojas",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 6.67,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "salao_beleza",
+   "nome": "Salão de beleza / barbearia",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    10,
+    12.5,
+    15
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 4.0,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "observacao": "Não recircular para outros recintos (nota b da Tabela 1)."
+  },
+  {
+   "id": "pet",
+   "nome": "Animais de estimação (pet shop)",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 10.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 16.2,
+   "observacao": "Não recircular para outros recintos (nota b da Tabela 1)."
+  },
+  {
+   "id": "lavanderia",
+   "nome": "Lavanderia self-service",
+   "grupo": "Comércio varejista",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 5.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "hall_escritorio",
+   "nome": "Hall do edifício / recepção",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 10.0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "escritorio_diretoria",
+   "nome": "Escritório de diretoria",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 16.67,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "escritorio_baixa",
+   "nome": "Escritório com baixa densidade",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 9.09,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "escritorio",
+   "nome": "Escritório com média densidade",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 7.14,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "escritorio_alta",
+   "nome": "Escritório com alta densidade",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 5.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "reuniao",
+   "nome": "Sala de reunião",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 2.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "cpd",
+   "nome": "CPD (exceto impressoras)",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "positiva",
+   "filtragem": "F5",
+   "m2_por_pessoa": 25.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "impressoras",
+   "nome": "Sala de impressoras / copiadoras",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [],
+   "fa_l_s_m2": [],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 9.0
+  },
+  {
+   "id": "digitacao",
+   "nome": "Sala de digitação",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.67,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "call_center",
+   "nome": "Call center",
+   "grupo": "Escritórios",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.67,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "banco_publico",
+   "nome": "Banco (área do público)",
+   "grupo": "Bancos",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 2.44,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "caixa_forte",
+   "nome": "Caixa forte",
+   "grupo": "Bancos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 20.0,
+   "iluminacao_w_m2": 8,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "aeroporto_saguao",
+   "nome": "Aeroporto — saguão",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    3.8,
+    5.3,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 6.67,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "aeroporto_embarque",
+   "nome": "Aeroporto — sala de embarque",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    3.8,
+    5.3,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "biblioteca",
+   "nome": "Biblioteca",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 10.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "museu",
+   "nome": "Museu / galeria de arte",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    3.8,
+    5.3,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 2.5,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "culto",
+   "nome": "Local de culto",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0.83,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "plenario",
+   "nome": "Legislativo — plenário",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 2.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "auditorio_lobby",
+   "nome": "Teatro, cinema, auditório — lobby",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0.67,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "auditorio",
+   "nome": "Teatro, cinema, auditório — plateia",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0.67,
+   "iluminacao_w_m2": 8,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "palco",
+   "nome": "Teatro, cinema, auditório — palco",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.43,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "tribunal",
+   "nome": "Tribunal — sala de audiências",
+   "grupo": "Edifícios públicos",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.5,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.43,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "boliche",
+   "nome": "Boliche — área do público",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 2.5,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "ginasio_publico",
+   "nome": "Ginásio coberto — área do público",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 0.67,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "ginasio_quadra",
+   "nome": "Ginásio coberto — quadra",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    0,
+    0,
+    0
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "piscina",
+   "nome": "Piscina coberta",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    0,
+    0,
+    0
+   ],
+   "fa_l_s_m2": [
+    2.4,
+    3.0,
+    3.6
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 9.0,
+   "observacao": "A vazão não contempla controle de umidade (nota e): pode ser preciso desumidificar."
+  },
+  {
+   "id": "academia_aerobica",
+   "nome": "Fitness center — aeróbica",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    10,
+    12.5,
+    15
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 2.5,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "academia_aparelhos",
+   "nome": "Fitness center — aparelhos",
+   "grupo": "Esportes",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 10.0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "sala_aula",
+   "nome": "Sala de aula",
+   "grupo": "Ensino",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 2.86,
+   "iluminacao_w_m2": 15,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "lab_informatica",
+   "nome": "Laboratório de informática",
+   "grupo": "Ensino",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 4.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "laboratorio",
+   "nome": "Laboratório de ciências",
+   "grupo": "Ensino",
+   "fp_l_s_pessoa": [
+    5,
+    6.3,
+    7.5
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "negativa",
+   "filtragem": "F5",
+   "m2_por_pessoa": 4.0,
+   "iluminacao_w_m2": 16,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem); mínimo de 27 m³/h·pessoa da ANVISA RE 9/2003 (mantido até conferir a NBR 17037, que a substituiu)",
+   "conferido": true,
+   "exaustao_m3h_m2": 18.0,
+   "ar_minimo_m3h_pessoa": 27
+  },
+  {
+   "id": "hotel_apartamento",
+   "nome": "Hotel — apartamento de hóspedes",
+   "grupo": "Hotéis",
+   "fp_l_s_pessoa": [
+    5.5,
+    6.9,
+    10.3
+   ],
+   "fa_l_s_m2": [],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 8,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "observacao": "Banheiro privativo: exaustão de 2,5 L/s por unidade (Tabela 1)."
+  },
+  {
+   "id": "hotel_lobby",
+   "nome": "Hotel — lobby / sala de estar",
+   "grupo": "Hotéis",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 3.33,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "convencoes",
+   "nome": "Sala de convenções",
+   "grupo": "Hotéis",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0.83,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "dormitorio_coletivo",
+   "nome": "Dormitório coletivo",
+   "grupo": "Hotéis",
+   "fp_l_s_pessoa": [
+    2.5,
+    3.1,
+    3.8
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 5.0,
+   "iluminacao_w_m2": 6,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "restaurante",
+   "nome": "Restaurante — salão de refeições",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.43,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "bar",
+   "nome": "Bar / salão de coquetel",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "lanchonete",
+   "nome": "Cafeteria / lanchonete / refeitório",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 1.0,
+   "iluminacao_w_m2": 12,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "salao_jogos",
+   "nome": "Salão de jogos",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 0.83,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "discoteca",
+   "nome": "Discoteca / danceteria",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    10,
+    12.5,
+    15
+   ],
+   "fa_l_s_m2": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "pressao": "indiferente",
+   "filtragem": "F5",
+   "m2_por_pessoa": 1.0,
+   "iluminacao_w_m2": 8,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "jogos_eletronicos",
+   "nome": "Jogos eletrônicos",
+   "grupo": "Restaurantes e diversão",
+   "fp_l_s_pessoa": [
+    3.8,
+    4.8,
+    5.7
+   ],
+   "fa_l_s_m2": [
+    0.9,
+    1.1,
+    1.4
+   ],
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 5.0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true
+  },
+  {
+   "id": "camara_escura",
+   "nome": "Câmara escura",
+   "grupo": "Locais diversos",
+   "fp_l_s_pessoa": [],
+   "fa_l_s_m2": [],
+   "pressao": "indiferente",
+   "filtragem": "",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 5,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 18.0
+  },
+  {
+   "id": "copa",
+   "nome": "Copa",
+   "grupo": "Locais diversos",
+   "fp_l_s_pessoa": [],
+   "fa_l_s_m2": [],
+   "pressao": "indiferente",
+   "filtragem": "",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 5.4
+  },
+  {
+   "id": "sanitario",
+   "nome": "Sanitário público",
+   "grupo": "Locais diversos",
+   "fp_l_s_pessoa": [],
+   "fa_l_s_m2": [],
+   "pressao": "negativa",
+   "filtragem": "",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 10,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "observacao": "Exaustão de 35 L/s por bacia sanitária (Tabela 1): informe a vazão do ambiente."
+  },
+  {
+   "id": "vestiario",
+   "nome": "Vestiário coletivo",
+   "grupo": "Locais diversos",
+   "fp_l_s_pessoa": [],
+   "fa_l_s_m2": [],
+   "pressao": "indiferente",
+   "filtragem": "",
+   "m2_por_pessoa": 0,
+   "iluminacao_w_m2": 8,
+   "fonte": "ABNT NBR 16401-3:2008, Tabela 1 (vazões) e Tabela 5 (filtragem)",
+   "conferido": true,
+   "exaustao_m3h_m2": 9.0
+  },
+  {
+   "id": "sala_professores",
+   "nome": "Sala de professores",
+   "grupo": "Educação",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 5,
+   "iluminacao_w_m2": 16,
+   "fonte": "ANVISA RE 9/2003; Fp e Fa da NBR 16401-3 a preencher",
+   "conferido": false
+  },
+  {
+   "id": "sala_cirurgia",
+   "nome": "Sala de cirurgia",
+   "grupo": "Saúde e pesquisa",
+   "ar_minimo_m3h_pessoa": 27,
+   "ar_externo_m3h_m2": 15,
+   "ar_total_m3h_m2": 75,
+   "pressao": "positiva",
+   "filtragem": "G3 + F8 + A3",
+   "m2_por_pessoa": 5,
+   "iluminacao_w_m2": 30,
+   "fonte": "NBR 7256 (tabela de ambientes; conferir a edição em vigor)",
+   "conferido": false
+  },
+  {
+   "id": "recuperacao",
+   "nome": "Recuperação / preparo",
+   "grupo": "Saúde e pesquisa",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "positiva",
+   "filtragem": "G3 + F8",
+   "m2_por_pessoa": 6,
+   "iluminacao_w_m2": 20,
+   "fonte": "NBR 7256 (conferir)",
+   "conferido": false
+  },
+  {
+   "id": "expurgo",
+   "nome": "Expurgo / área suja",
+   "grupo": "Saúde e pesquisa",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "negativa",
+   "filtragem": "G4",
+   "m2_por_pessoa": 10,
+   "iluminacao_w_m2": 16,
+   "fonte": "NBR 7256 (conferir)",
+   "conferido": false,
+   "observacao": "Exaustão obrigatória; informar a vazão exigida."
+  },
+  {
+   "id": "area_limpa",
+   "nome": "Área limpa",
+   "grupo": "Saúde e pesquisa",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "positiva",
+   "filtragem": "G4 + F8",
+   "m2_por_pessoa": 10,
+   "iluminacao_w_m2": 16,
+   "fonte": "NBR 7256 (conferir)",
+   "conferido": false
+  },
+  {
+   "id": "consultorio",
+   "nome": "Consultório",
+   "grupo": "Saúde e pesquisa",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "indiferente",
+   "filtragem": "G4 + F7",
+   "m2_por_pessoa": 5,
+   "iluminacao_w_m2": 16,
+   "fonte": "NBR 7256 (conferir); ANVISA RE 9/2003",
+   "conferido": false
+  },
+  {
+   "id": "almoxarifado",
+   "nome": "Almoxarifado / depósito",
+   "grupo": "Apoio",
+   "ar_minimo_m3h_pessoa": 27,
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 20,
+   "iluminacao_w_m2": 10,
+   "fonte": "ANVISA RE 9/2003",
+   "conferido": false
+  },
+  {
+   "id": "circulacao",
+   "nome": "Circulação",
+   "grupo": "Apoio",
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "iluminacao_w_m2": 8,
+   "fonte": "a preencher",
+   "conferido": false
+  },
+  {
+   "id": "cozinha",
+   "nome": "Cozinha profissional",
+   "grupo": "Apoio",
+   "pressao": "negativa",
+   "filtragem": "",
+   "iluminacao_w_m2": 16,
+   "fonte": "NBR 14518 (a vazão da coifa sai dos equipamentos de cocção)",
+   "conferido": false
+  },
+  {
+   "id": "dormitorio",
+   "nome": "Dormitório",
+   "grupo": "Residencial",
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 6,
+   "iluminacao_w_m2": 8,
+   "fonte": "a preencher",
+   "conferido": false
+  },
+  {
+   "id": "estar",
+   "nome": "Sala de estar",
+   "grupo": "Residencial",
+   "pressao": "indiferente",
+   "filtragem": "G4",
+   "m2_por_pessoa": 6,
+   "iluminacao_w_m2": 8,
+   "fonte": "a preencher",
+   "conferido": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+[package]
+name = "hvac-desktop"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — o programa (EngHVAC.exe): a janela com as telas e os motores no mesmo processo"
+
+[[bin]]
+name = "EngHVAC"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+hvac-app-api.workspace = true
+eng-plataforma.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+chrono.workspace = true
+dirs.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+
+[features]
+# build de release: embute as telas no executável
+custom-protocol = ["tauri/custom-protocol"]
+
+[lints]
+workspace = true

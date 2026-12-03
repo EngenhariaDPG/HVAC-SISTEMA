@@ -1,0 +1,25 @@
+[package]
+name = "hvac-report"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — memorial de cálculo (HTML para imprimir em PDF) e tabelas em CSV"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-psy.workspace = true
+hvac-calc.workspace = true
+hvac-central.workspace = true
+hvac-loads.workspace = true
+hvac-norms.workspace = true
+hvac-units.workspace = true
+hvac-select.workspace = true
+hvac-ducts.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+hvac-geom.workspace = true
+
+[lints]
+workspace = true

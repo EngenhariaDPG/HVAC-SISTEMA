@@ -1,0 +1,17 @@
+[package]
+name = "hvac-sim"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — simulação no EnergyPlus: gera o IDF do projeto, roda o EnergyPlus instalado e lê o pico e a energia anual"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-psy.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

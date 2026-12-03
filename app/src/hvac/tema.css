@@ -1,0 +1,26 @@
+/* Eng HVAC (ADR 0050): o mesmo estilo do Eng e do Eng ERP, com acento ciano e grafite esverdeado,
+   para não confundir os três programas abertos lado a lado. Só as cores mudam. */
+
+:root {
+  --fundo: #eaf0f0;
+  --superficie: #fbfcfc;
+  --superficie-2: #eff4f4;
+  --borda: #d3dddd;
+  --borda-forte: #bccaca;
+  --acento: #0e8a8f;
+  --acento-forte: #0a6c70;
+  --acento-suave: #d6efef;
+  --barra: #dfe8e8;
+}
+
+:root.dark {
+  --fundo: #171d1f;
+  --superficie: #1e2629;
+  --superficie-2: #263033;
+  --borda: #313d41;
+  --borda-forte: #435257;
+  --acento: #2fc4c9;
+  --acento-forte: #6fdde0;
+  --acento-suave: #173c3e;
+  --barra: #121719;
+}

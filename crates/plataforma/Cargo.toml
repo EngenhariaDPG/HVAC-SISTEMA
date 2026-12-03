@@ -1,0 +1,19 @@
+[package]
+name = "eng-plataforma"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Base dos comandos do Eng HVAC: comandos tipados, registro, tipos das telas e o erro padrão"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# só o exemplo da documentação de `comando` roda um futuro
+tokio = { workspace = true, features = ["rt", "macros"] }

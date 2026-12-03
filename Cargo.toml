@@ -1,0 +1,80 @@
+# Eng HVAC: projeto de climatização (carga térmica, ar externo, dutos, VRF, água gelada, memorial).
+# `crates/plataforma` é a base dos comandos; o resto está em `hvac/`.
+[workspace]
+resolver = "2"
+members = [
+    "crates/plataforma",
+    "hvac/crates/air",
+    "hvac/crates/app-api",
+    "hvac/crates/calc",
+    "hvac/crates/central",
+    "hvac/crates/cli",
+    "hvac/crates/drawing",
+    "hvac/crates/ducts",
+    "hvac/crates/geom",
+    "hvac/crates/io-dxf",
+    "hvac/crates/io-ifc",
+    "hvac/crates/io-sheet",
+    "hvac/crates/loads",
+    "hvac/crates/model",
+    "hvac/crates/norms",
+    "hvac/crates/psy",
+    "hvac/crates/refrig",
+    "hvac/crates/report",
+    "hvac/crates/select",
+    "hvac/crates/sim",
+    "hvac/crates/store",
+    "hvac/crates/units",
+    "hvac/apps/desktop",
+]
+
+[workspace.package]
+version = "0.11.1"
+edition = "2021"
+license = "Proprietary"
+authors = ["Eng. Denys Pinto Gonçalves"]
+
+[workspace.dependencies]
+eng-plataforma = { path = "crates/plataforma" }
+hvac-units = { path = "hvac/crates/units" }
+hvac-model = { path = "hvac/crates/model" }
+hvac-geom = { path = "hvac/crates/geom" }
+hvac-psy = { path = "hvac/crates/psy" }
+hvac-norms = { path = "hvac/crates/norms" }
+hvac-loads = { path = "hvac/crates/loads" }
+hvac-air = { path = "hvac/crates/air" }
+hvac-calc = { path = "hvac/crates/calc" }
+hvac-store = { path = "hvac/crates/store" }
+hvac-io-dxf = { path = "hvac/crates/io-dxf" }
+hvac-ducts = { path = "hvac/crates/ducts" }
+hvac-select = { path = "hvac/crates/select" }
+hvac-refrig = { path = "hvac/crates/refrig" }
+hvac-central = { path = "hvac/crates/central" }
+hvac-io-sheet = { path = "hvac/crates/io-sheet" }
+hvac-drawing = { path = "hvac/crates/drawing" }
+hvac-io-ifc = { path = "hvac/crates/io-ifc" }
+hvac-sim = { path = "hvac/crates/sim" }
+hvac-report = { path = "hvac/crates/report" }
+hvac-app-api = { path = "hvac/crates/app-api" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "process", "fs", "net", "time"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+# Eng HVAC: o arquivo .enghvac é um SQLite (bundled: compila o SQLite junto, sem DLL)
+rusqlite = { version = "0.32", features = ["bundled"] }
+dirs = "5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+ts-rs = { version = "12", features = ["chrono-impl", "serde-json-impl", "no-serde-warnings"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+panic = "abort"
+
+# Etapa 7 da ADR 0022: todo item público documentado (a CI roda o clippy com -D warnings).
+[workspace.lints.rust]
+missing_docs = "warn"

@@ -1,0 +1,15 @@
+[package]
+name = "hvac-select"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — seleção de equipamentos e terminais no cadastro do usuário (sugestão automática, escolha manual conferida)"
+
+[dependencies]
+hvac-model.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,74 @@
+ENG HVAC
+========
+
+Projeto de climatização: carga térmica (Carrier ou RTS do ASHRAE), ar externo e exaustão pelas normas,
+seleção de equipamentos e terminais pelo seu cadastro, linha frigorígena e dreno, redes de dutos,
+sistemas VRF e de água gelada,
+pressurização de escadas, coifas de cozinha, folhas de desenho (DXF e PDF), conferência no
+EnergyPlus, carta psicrométrica e memorial de cálculo completo. Entrada por DXF, IFC (BIM) ou a
+planilha antiga.
+
+PRIMEIROS PASSOS
+
+1. Cadastro: cadastre os modelos que você usa (evaporadoras com capacidade, tubos e dreno,
+   difusores e grelhas com vazão, ventiladores com vazão e pressão). Nenhuma marca vem de fábrica.
+2. Projeto: obra e município da obra (lista do IBGE). O programa sugere a cidade de clima mais
+   parecido da NBR 16401-1:2024 (Anexo A) e aplica as condições externas na pressão do local;
+   a cidade e a frequência (0,4, 1 ou 2 %) podem ser trocadas. Condição interna padrão 24 °C /
+   50 % (zona de conforto da NBR 16401-2). Os tipos de uso da NBR 16401-3:2008 (Tabela 1) já vêm
+   conferidos; os de saúde (NBR 7256) e os demais, para conferir.
+3. Planta: Importar DXF (no AutoCAD, Salvar como → DXF). Ferramenta Contorno: clique os cantos de
+   cada ambiente; marque as paredes externas no painel ao lado; Janela e Porta: dois cliques sobre a
+   parede e a altura.
+   Sem planta: em Ambientes, "Novo ambiente sem contorno" e digite as áreas por direção.
+   Planilha antiga: "Importar planilha" (a planilha de carga térmica .xls ou .xlsx).
+   Modelo BIM: "Importar IFC" (no Revit, exporte IFC com os ambientes): os espaços entram com
+   contorno e pé-direito, e as paredes externas vêm sugeridas para conferir.
+4. Ambientes, Equipamentos, Redes de dutos: o que falta digitar; tudo recalcula na hora.
+   Exaustão e pressurização: escadas de segurança (NBR 14880) e coifas de cozinha (NBR 14518).
+   Os parâmetros de fábrica são os usuais da literatura: confira com a norma e marque como conferido.
+   VRF e água gelada: cadastre a condensadora VRF com os limites e a tabela de diâmetros e
+   derivações do manual do fabricante (ou fancoils, chiller, bomba e torre) e monte a rede trecho a
+   trecho ("Sai de" = número do trecho anterior; 0 = condensadora ou chiller). No detalhe de cada
+   ambiente, a distribuição do ar dá o Ez da NBR 16401-3 (Tabela 2).
+5. Folhas: planta de climatização e detalhes típicos, com o carimbo e as camadas editáveis;
+   "Salvar DXF" para o AutoCAD e "Imprimir / salvar PDF". Detalhes típicos: os três do programa
+   e os seus, importados de DXF ("Importar DXF"); seis por folha.
+6. Simulação (opcional): o EnergyPlus 24.1 vem instalado junto (pasta energyplus). "Simular"
+   compara o pico de cada ambiente com o do EnergyPlus; com um arquivo climático .epw, também a energia do
+   ano. A última simulação entra no memorial.
+7. Resultados: carga por ambiente, memória de cálculo do ambiente e a carta psicrométrica.
+8. Memorial: documento completo (capa, normas usadas, premissas, metodologia, cálculo de cada
+   ambiente com as fórmulas e os valores, carta psicrométrica, conclusão e assinatura).
+   Imprimir / salvar PDF.
+
+MÉTODO DE CARGA
+
+Em Projeto e normas: Carrier (como a planilha) ou RTS (ASHRAE). No RTS, as séries de fábrica são
+uma aproximação: confira ou digite as da ASHRAE e marque como conferidas.
+
+ARQUIVOS
+
+- Cada projeto é um arquivo .enghvac (salve junto com a ART). Ele grava sozinho a cada alteração e
+  guarda o desfazer (Ctrl+Z) dentro dele.
+- Projeto ainda sem nome: fica em %APPDATA%\eng-hvac\recuperacao.enghvac.
+- Cadastro de equipamentos: %APPDATA%\eng-hvac\cadastro.json (vale para todos os projetos).
+- Registro de erros: %APPDATA%\eng-hvac\logs.
+- EnergyPlus: pasta energyplus da instalação (programa do Departamento de Energia dos EUA, licença
+  em energyplus\LICENSE.txt). O instalador também traz o Microsoft Edge WebView2, usado pela janela,
+  e só o instala se o Windows não tiver: nada é baixado da internet.
+
+LINHA DE COMANDO
+
+  cli\enghvac.exe calcular obra.enghvac
+  cli\enghvac.exe memorial obra.enghvac memorial.html
+  cli\enghvac.exe importar planilha.xls obra.enghvac
+  cli\enghvac.exe folha obra.enghvac 1 planta.dxf
+  cli\enghvac.exe ifc modelo.ifc
+  cli\enghvac.exe idf obra.enghvac modelo.idf
+
+ATALHOS
+
+  Ctrl+N novo · Ctrl+O abrir · Ctrl+S salvar · Ctrl+Z desfazer · Ctrl+Y refazer
+  Ctrl+1 a Ctrl+9 e Ctrl+0: as telas
+  Na planta: V selecionar · C contorno · J janela · P porta · D duto · F enquadrar · Esc cancelar

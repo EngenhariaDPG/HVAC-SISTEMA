@@ -1,0 +1,33 @@
+[package]
+name = "hvac-app-api"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — a única porta entre as telas e os motores: comandos tipados, desfazer e refazer, gravação automática"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-calc.workspace = true
+hvac-norms.workspace = true
+hvac-store.workspace = true
+hvac-io-dxf.workspace = true
+hvac-io-sheet.workspace = true
+hvac-drawing.workspace = true
+hvac-io-ifc.workspace = true
+hvac-sim.workspace = true
+chrono.workspace = true
+tokio = { workspace = true, features = ["rt"] }
+hvac-report.workspace = true
+hvac-geom.workspace = true
+eng-plataforma.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ts-rs.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros"] }
+
+[lints]
+workspace = true

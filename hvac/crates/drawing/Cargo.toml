@@ -1,0 +1,18 @@
+[package]
+name = "hvac-drawing"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — folhas de desenho: planta de climatização e detalhes, com carimbo e camadas editáveis, em DXF e SVG"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-calc.workspace = true
+chrono.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+hvac-io-dxf.workspace = true

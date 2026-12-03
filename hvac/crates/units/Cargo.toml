@@ -1,0 +1,10 @@
+[package]
+name = "hvac-units"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — conversões de unidade (kcal/h, W, BTU/h, TR, m³/h, L/s)"
+
+[lints]
+workspace = true

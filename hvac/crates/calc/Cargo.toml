@@ -1,0 +1,24 @@
+[package]
+name = "hvac-calc"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — orquestra os motores: geometria → ar externo → carga térmica → pico simultâneo e alertas do projeto"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-geom.workspace = true
+hvac-air.workspace = true
+hvac-loads.workspace = true
+hvac-units.workspace = true
+hvac-ducts.workspace = true
+hvac-select.workspace = true
+hvac-refrig.workspace = true
+hvac-central.workspace = true
+hvac-norms.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

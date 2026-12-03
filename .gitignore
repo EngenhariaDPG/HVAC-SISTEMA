@@ -1,0 +1,11 @@
+# saídas de compilação
+/target
+target-windows/
+/app/node_modules
+/app/dist-hvac
+/dist-windows-hvac
+__pycache__/
+# nunca entram no repositório: chaves e segredos
+*.key
+*.pem
+.env

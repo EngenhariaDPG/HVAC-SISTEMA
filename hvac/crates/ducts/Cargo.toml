@@ -1,0 +1,18 @@
+[package]
+name = "hvac-ducts"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — redes de dutos: vazões pela árvore de trechos, igual perda de carga, perdas, bitola de chapa e lista de material"
+
+[dependencies]
+hvac-model.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

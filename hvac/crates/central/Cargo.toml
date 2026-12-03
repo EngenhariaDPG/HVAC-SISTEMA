@@ -1,0 +1,15 @@
+[package]
+name = "hvac-central"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — sistemas centrais: VRF (rede frigorígena com derivações) e água gelada (tubos, bomba, chiller, torre)"
+
+[dependencies]
+hvac-model.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

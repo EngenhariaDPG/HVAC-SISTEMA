@@ -1,0 +1,14 @@
+[package]
+name = "hvac-io-ifc"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — leitura de IFC (BIM, Revit): espaços com contorno e altura por pavimento e as paredes como planta de fundo"
+
+[dependencies]
+hvac-model.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "hvac-geom"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — geometria dos ambientes: área do contorno, orientação das paredes pelo norte, áreas líquidas por direção"
+
+[dependencies]
+hvac-model.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

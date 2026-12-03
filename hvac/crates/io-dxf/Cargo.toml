@@ -1,0 +1,14 @@
+[package]
+name = "hvac-io-dxf"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — leitura da planta DXF (ASCII): linhas, polilinhas, arcos, círculos e blocos, em metros"
+
+[dependencies]
+hvac-model.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

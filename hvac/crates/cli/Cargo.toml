@@ -1,0 +1,25 @@
+[package]
+name = "hvac-cli"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — linha de comando: calcula um projeto .enghvac e gera o memorial e o CSV sem abrir a janela"
+
+[[bin]]
+name = "enghvac"
+path = "src/main.rs"
+
+[dependencies]
+hvac-store.workspace = true
+hvac-calc.workspace = true
+hvac-report.workspace = true
+hvac-model.workspace = true
+hvac-io-sheet.workspace = true
+hvac-drawing.workspace = true
+hvac-io-ifc.workspace = true
+hvac-sim.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

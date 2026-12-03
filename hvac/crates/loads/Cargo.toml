@@ -1,0 +1,21 @@
+[package]
+name = "hvac-loads"
+version = "0.11.1"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — carga térmica hora a hora pelo método Carrier (insolação, condução, cargas internas, ventilação), pico e simultaneidade"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-psy.workspace = true
+hvac-units.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ts-rs.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true
