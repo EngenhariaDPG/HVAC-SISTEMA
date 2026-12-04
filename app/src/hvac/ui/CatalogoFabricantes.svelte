@@ -107,8 +107,17 @@
     <div class="mt-3 rounded border border-borda bg-superficie-2 p-3 t-legenda">
       <div class="font-semibold">{detalhe.item.fabricante} {detalhe.item.modelo} — {detalhe.linha}</div>
       <div class="mt-1 text-texto-2">{detalhe.item.observacao}</div>
-      {#if detalhe.item.vrf.faixas.length}
-        <div class="mt-1 text-texto-2">Limites: total {br(detalhe.item.vrf.total_max_m)} m · maior {br(detalhe.item.vrf.maior_max_m)} m · após a 1ª derivação {br(detalhe.item.vrf.apos_primeira_max_m)} m · desnível {br(detalhe.item.vrf.desnivel_max_m)} m · {detalhe.item.vrf.faixas.length} faixas de diâmetro</div>
+      {#if detalhe.item.vrf.total_max_m || detalhe.item.vrf.faixas.length}
+        {@const v = detalhe.item.vrf}
+        <!-- zero = o documento não dá esse limite -->
+        {@const m = (x: number) => (x ? `${br(x)} m` : '—')}
+        <div class="mt-1 text-texto-2">
+          Limites: total {m(v.total_max_m)} · maior {m(v.maior_max_m)} · após a 1ª derivação {m(v.apos_primeira_max_m)} · desnível {m(v.desnivel_max_m)} ·
+          {v.faixas.length ? `${v.faixas.length} faixas de diâmetro` : 'sem tabela de diâmetros (preencha no cadastro)'}
+        </div>
+      {/if}
+      {#if detalhe.item.comprimento_max_m}
+        <div class="mt-1 text-texto-2">Linha: até {br(detalhe.item.comprimento_max_m)} m · desnível até {br(detalhe.item.desnivel_max_m)} m</div>
       {/if}
       {#if detalhe.item.vazao_agua_m3h}
         <div class="mt-1 text-texto-2">Água: {br(detalhe.item.vazao_agua_m3h, 1)} m³/h · perda {br(detalhe.item.perda_agua_kpa, 1)} kPa</div>

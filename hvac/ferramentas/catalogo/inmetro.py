@@ -21,6 +21,34 @@ CATEGORIAS = {"Split Hi-Wall": "Split hi-wall", "Split Cassete": "Split cassete"
               "Split Piso-teto": "Split piso-teto"}
 
 
+# Diâmetros e limites da linha que a tabela do Inmetro não traz, tirados dos manuais dos fabricantes.
+# Cada regra vale para os conjuntos cujo modelo (interna / externa) casa `rx`.
+COMPLEMENTOS = [
+    # Carrier Split Cassette Inverter R-32: manual 25609186 (40KVQD18/24/28), item 6.1
+    {"fabricante": "Carrier", "rx": r"^40KVQO?D18", "liq": "Ø6,35 (1/4)", "gas": "Ø12,70 (1/2)",
+     "comprimento": 30, "desnivel": 20, "doc": "manual Carrier 25609186 (40KVQD18/24/28)"},
+    {"fabricante": "Carrier", "rx": r"^40KVQO?D(24|28)", "liq": "Ø6,35 (1/4)", "gas": "Ø15,87 (5/8)",
+     "comprimento": 30, "desnivel": 20, "doc": "manual Carrier 25609186 (40KVQD18/24/28)"},
+    # manual 25609182 (40KVQD36/48/60), item 6.1: sucção para até 20 m equivalentes
+    {"fabricante": "Carrier", "rx": r"^40KVQO?D36", "liq": "Ø9,52 (3/8)", "gas": "Ø15,87 (5/8)",
+     "comprimento": 30, "desnivel": 10, "doc": "manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø19,05"},
+    {"fabricante": "Carrier", "rx": r"^40KVQO?D48", "liq": "Ø9,52 (3/8)", "gas": "Ø19,05 (3/4)",
+     "comprimento": 30, "desnivel": 10, "doc": "manual Carrier 25609182 (40KVQD36/48/60)"},
+    {"fabricante": "Carrier", "rx": r"^40KVQO?D60", "liq": "Ø9,52 (3/8)", "gas": "Ø19,05 (3/4)",
+     "comprimento": 30, "desnivel": 10, "doc": "manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø22,23"},
+]
+
+
+def complementar(fabricante, item):
+    """Aplica a primeira regra de `COMPLEMENTOS` que casar com o modelo (altera `item`)."""
+    for c in COMPLEMENTOS:
+        if c["fabricante"] == fabricante and re.match(c["rx"], item["modelo"]):
+            item.update({"tubo_liquido": c["liq"], "tubo_succao": c["gas"],
+                         "comprimento_max_m": c["comprimento"], "desnivel_max_m": c["desnivel"]})
+            item["observacao"] += f" · linha pelo {c['doc']}"
+            return
+
+
 def _linhas(pagina):
     """Células de todas as tabelas da página, sem quebras de linha."""
     out = []
@@ -132,6 +160,9 @@ def familias(linhas):
             "modelo": modelo(r), "capacidade_kw": round(w / 1000, 3),
             "potencia_kw": round(pot / 1000, 3), "observacao": obs,
         })
+    for (m, _), ms in grupos.items():
+        for item in ms:
+            complementar(m, item)
     return [{"fabricante": m, "linha": cat, "categoria": cat, "tipo": "evaporadora",
              "observacao": "Conjunto split (evaporadora + condensadora) etiquetado pelo PBE/Inmetro. "
                            "Capacidade nominal de refrigeração e potência a 35 °C em carga total. "

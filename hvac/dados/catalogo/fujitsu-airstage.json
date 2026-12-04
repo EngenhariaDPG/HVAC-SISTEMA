@@ -1,0 +1,1097 @@
+{
+ "fonte": {
+  "id": "fujitsu-airstage",
+  "fabricante": "Fujitsu",
+  "documento": "AIRSTAGE VRF Catalogue 2026 (Fujitsu General Europe)",
+  "url": "https://www.generalww.com/shared/pdf-feur-support-ctlg-3ef046-2606e-vrf-03.pdf",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE J-IIS (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY040KCTAH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.15,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY045KCTAH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 3.82,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY054KCTAH",
+     "capacidade_kw": 15.1,
+     "potencia_kw": 4.48,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY040KFTAH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.15,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY045KFTAH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 3.82,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY054KFTAH",
+     "capacidade_kw": 15.1,
+     "potencia_kw": 4.48,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY040KBLAH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.25,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V, 50Hz"
+    },
+    {
+     "modelo": "AJY045KBLAH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 4.02,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V, 50Hz"
+    },
+    {
+     "modelo": "AJY054KBLAH",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.7,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V, 50Hz"
+    }
+   ]
+  },
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE J-IIS/J-IIIL (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY040KELAH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.25,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY045KELAH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 4.02,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY054KELAH",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.7,
+     "tubo_liquido": "",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY072KELAH",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.66,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY090KELAH",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 7.87,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY108KELAH",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 9.28,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY126KELAH",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.87,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY144KELAH",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 13.77,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY162KELAH",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 15.39,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    }
+   ]
+  },
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE V-III (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY072HALAH",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.58,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY090HALAH",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 7.5,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY108HALAH",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 9.43,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY126HALAH",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.76,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY144HALAH",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 14.06,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY162HALAH",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 12.69,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY180HALAH",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 15.13,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY198HALAH",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 17.62,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY216HALAH",
+     "capacidade_kw": 67.0,
+     "potencia_kw": 18.86,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY234HALAH",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 21.56,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY252HALAH",
+     "capacidade_kw": 78.5,
+     "potencia_kw": 23.5,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY270HALAH",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 25.82,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY288HALAH",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 28.12,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY306HALAH",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 26.89,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY324HALAH",
+     "capacidade_kw": 101.5,
+     "potencia_kw": 29.38,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY342HALAH",
+     "capacidade_kw": 106.5,
+     "potencia_kw": 31.68,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY360HALAH",
+     "capacidade_kw": 111.5,
+     "potencia_kw": 30.31,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY378HALAH",
+     "capacidade_kw": 117.5,
+     "potencia_kw": 32.75,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY396HALAH",
+     "capacidade_kw": 123.0,
+     "potencia_kw": 35.24,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 50Hz"
+    },
+    {
+     "modelo": "AJY144HALAHH",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 11.16,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 52Hz"
+    },
+    {
+     "modelo": "AJY162HALAHH",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 13.08,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400 V, 52Hz"
+    },
+    {
+     "modelo": "AJY180HALAHH",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 15.0,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 52Hz"
+    },
+    {
+     "modelo": "AJY198HALAHH",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 16.94,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 52Hz"
+    },
+    {
+     "modelo": "AJY216HALAHH",
+     "capacidade_kw": 67.4,
+     "potencia_kw": 19.64,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 52Hz"
+    },
+    {
+     "modelo": "AJY252HALAHH",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 23.52,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400 V, 58Hz"
+    },
+    {
+     "modelo": "AJY288HALAHH",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 24.45,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 58Hz"
+    },
+    {
+     "modelo": "AJY324HALAHH",
+     "capacidade_kw": 100.0,
+     "potencia_kw": 25.38,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 58Hz"
+    },
+    {
+     "modelo": "AJY342HALAHH",
+     "capacidade_kw": 106.0,
+     "potencia_kw": 27.82,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400 V, 58Hz"
+    }
+   ]
+  },
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE J-IVL (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY040LCLDH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.75,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY045LCLDH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 4.71,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY054LCLDH",
+     "capacidade_kw": 15.1,
+     "potencia_kw": 5.55,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY040LBLDH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.44,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø15,88",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY045LBLDH",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.96,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø19,05",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY054LBLDH",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.96,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø19,05",
+     "observacao": "Single phase, 230V~, 50Hz"
+    },
+    {
+     "modelo": "AJY040LELDH",
+     "capacidade_kw": 12.1,
+     "potencia_kw": 3.44,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY045LELDH",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 4.15,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY054LELDH",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.96,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY072LELDH",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 6.3,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY090LELDH",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 8.59,
+     "tubo_liquido": "Ø9,52",
+     "tubo_succao": "Ø22,20",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY108LELDH",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 10.42,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY126LELDH",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 12.12,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY144LELDH",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 14.96,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY162LELDH",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 18.52,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 400V~, 50Hz"
+    }
+   ]
+  },
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE VR-II (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY072GALDH",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 6.26,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø15,88",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY090GALDH",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 9.53,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY108GALDH",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 11.89,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø19,05",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY126GALDH",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 13.16,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY144GALDH",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 16.71,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY162GALDH",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 15.79,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY180GALDH",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 19.06,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY198GALDH",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 21.42,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY216GALDH",
+     "capacidade_kw": 67.0,
+     "potencia_kw": 23.78,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY234GALDH",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 26.24,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY252GALDH",
+     "capacidade_kw": 78.5,
+     "potencia_kw": 28.6,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY270GALDH",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 29.87,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY288GALDH",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 33.42,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY306GALDH",
+     "capacidade_kw": 95.0,
+     "potencia_kw": 33.31,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY324GALDH",
+     "capacidade_kw": 100.5,
+     "potencia_kw": 35.67,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY342GALDH",
+     "capacidade_kw": 106.5,
+     "potencia_kw": 38.13,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY360GALDH",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 40.49,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY378GALDH",
+     "capacidade_kw": 118.0,
+     "potencia_kw": 42.95,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY396GALDH",
+     "capacidade_kw": 123.5,
+     "potencia_kw": 45.31,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY414GALDH",
+     "capacidade_kw": 130.0,
+     "potencia_kw": 46.58,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY432GALDH",
+     "capacidade_kw": 135.0,
+     "potencia_kw": 50.13,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY144GALDHH",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 12.52,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY198GALDHH",
+     "capacidade_kw": 62.4,
+     "potencia_kw": 19.42,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY216GALDHH",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 18.78,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY234GALDHH",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 22.05,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY252GALDHH",
+     "capacidade_kw": 78.4,
+     "potencia_kw": 25.32,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY270GALDHH",
+     "capacidade_kw": 84.0,
+     "potencia_kw": 28.59,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY288GALDHH",
+     "capacidade_kw": 90.4,
+     "potencia_kw": 28.95,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY306GALDHH",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 32.22,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY324GALDHH",
+     "capacidade_kw": 102.4,
+     "potencia_kw": 32.58,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY342GALDHH",
+     "capacidade_kw": 108.0,
+     "potencia_kw": 35.85,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY360GALDHH",
+     "capacidade_kw": 113.0,
+     "potencia_kw": 39.4,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY378GALDHH",
+     "capacidade_kw": 120.0,
+     "potencia_kw": 39.48,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY396GALDHH",
+     "capacidade_kw": 125.0,
+     "potencia_kw": 43.03,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    }
+   ]
+  },
+  {
+   "fabricante": "Fujitsu",
+   "linha": "AIRSTAGE V-IV (Europa, 50 Hz)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual de projeto (Design & Technical Manual).",
+   "modelos": [
+    {
+     "modelo": "AJY072LALDH",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.95,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY090LALDH",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 9.06,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø22,22",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY108LALDH",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 9.54,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY126LALDH",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 13.18,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY144LALDH",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 16.74,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY162LALDH",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 15.01,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY180LALDH",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 18.12,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY198LALDH",
+     "capacidade_kw": 62.4,
+     "potencia_kw": 19.13,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY216LALDH",
+     "capacidade_kw": 68.0,
+     "potencia_kw": 22.24,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY234LALDH",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 25.8,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY252LALDH",
+     "capacidade_kw": 78.5,
+     "potencia_kw": 26.28,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY270LALDH",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 29.92,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY288LALDH",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 33.48,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY306LALDH",
+     "capacidade_kw": 95.4,
+     "potencia_kw": 31.75,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY324LALDH",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 34.86,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY342LALDH",
+     "capacidade_kw": 106.5,
+     "potencia_kw": 35.34,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY360LALDH",
+     "capacidade_kw": 113.0,
+     "potencia_kw": 38.98,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY378LALDH",
+     "capacidade_kw": 118.0,
+     "potencia_kw": 42.54,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY396LALDH",
+     "capacidade_kw": 123.5,
+     "potencia_kw": 43.02,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY414LALDH",
+     "capacidade_kw": 130.0,
+     "potencia_kw": 46.66,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY432LALDH",
+     "capacidade_kw": 135.0,
+     "potencia_kw": 50.22,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY144LALDHH",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 11.9,
+     "tubo_liquido": "Ø12,70",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY180LALDHH",
+     "capacidade_kw": 55.9,
+     "potencia_kw": 15.49,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø28,58",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY216LALDHH",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 17.85,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY234LALDHH",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 20.96,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY252LALDHH",
+     "capacidade_kw": 78.3,
+     "potencia_kw": 21.44,
+     "tubo_liquido": "Ø15,88",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY270LALDHH",
+     "capacidade_kw": 84.8,
+     "potencia_kw": 25.08,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V, 50Hz"
+    },
+    {
+     "modelo": "AJY288LALDHH",
+     "capacidade_kw": 89.4,
+     "potencia_kw": 25.03,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY306LALDHH",
+     "capacidade_kw": 95.9,
+     "potencia_kw": 28.67,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø34,92",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY324LALDHH",
+     "capacidade_kw": 100.5,
+     "potencia_kw": 28.62,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY342LALDHH",
+     "capacidade_kw": 107.0,
+     "potencia_kw": 32.26,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY360LALDHH",
+     "capacidade_kw": 113.5,
+     "potencia_kw": 35.9,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY378LALDHH",
+     "capacidade_kw": 120.0,
+     "potencia_kw": 39.54,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    },
+    {
+     "modelo": "AJY396LALDHH",
+     "capacidade_kw": 125.0,
+     "potencia_kw": 43.1,
+     "tubo_liquido": "Ø19,05",
+     "tubo_succao": "Ø41,27",
+     "observacao": "3-phase, 4-wire, 400V~, 50Hz"
+    }
+   ]
+  }
+ ]
+}

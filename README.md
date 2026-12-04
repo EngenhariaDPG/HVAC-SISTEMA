@@ -6,12 +6,12 @@
 
 <p align="center">
   Projeto de climatização para Windows, da carga térmica ao memorial.<br />
-  <a href="https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.13.0-setup.exe"><b>⬇ Baixar o instalador (versão 0.13.0, Windows 64 bits)</b></a>
+  <a href="https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.14.0-setup.exe"><b>⬇ Baixar o instalador (versão 0.14.0, Windows 64 bits)</b></a>
 </p>
 
 Carga térmica (Carrier ou RTS do ASHRAE), ar externo e exaustão pela NBR 16401, seleção de equipamentos e terminais
-pelo cadastro do usuário (com um catálogo de fabricantes para copiar: mais de 1.800 modelos de splits, VRF e
-chillers de 50 marcas), linha frigorígena e dreno, redes de dutos, sistemas VRF e de água gelada (aço ou PVC),
+pelo cadastro do usuário (com um catálogo de fabricantes para copiar: 2.363 modelos de splits, VRF, unidades
+internas, fancoils e chillers de 51 marcas), linha frigorígena e dreno, redes de dutos, sistemas VRF e de água gelada (aço ou PVC),
 pressurização de escadas, coifas, folhas de desenho (DXF e PDF), conferência no EnergyPlus, carta psicrométrica e
 memorial de cálculo completo.
 
@@ -19,8 +19,8 @@ Autor: Eng. Denys Pinto Gonçalves (DPG Engenharia Mecânica). Software propriet
 
 ## Instalar
 
-1. Baixe o [instalador](https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.13.0-setup.exe)
-   (`instalador/EngHVAC-0.13.0-setup.exe`, cerca de 320 MB).
+1. Baixe o [instalador](https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.14.0-setup.exe)
+   (`instalador/EngHVAC-0.14.0-setup.exe`, cerca de 320 MB).
 2. Execute e siga as telas. O EnergyPlus e o WebView2 vão dentro; não precisa de internet.
 
 O que mudou em cada versão está no [CHANGELOG](CHANGELOG.md).
@@ -39,8 +39,9 @@ ar externo e as paredes.
 
 ![Resultados da carga térmica](docs/imagens/resultados.png)
 
-**Catálogo de fabricantes**: os splits de todas as marcas etiquetadas pelo Inmetro, as condensadoras VRF Midea,
-Carrier e LG com os limites e a tabela de diâmetros dos manuais, e chillers Carrier. Procure, marque e copie para o
+**Catálogo de fabricantes**: os splits de todas as marcas etiquetadas pelo Inmetro; condensadoras VRF Midea,
+Carrier, LG, Samsung, Daikin, Mitsubishi e Fujitsu com conexões e limites dos manuais; unidades internas VRF,
+fancoils e chillers. Procure, marque e copie para o
 seu cadastro; cada número diz de que documento veio.
 
 ![Catálogo de fabricantes](docs/imagens/catalogo.png)

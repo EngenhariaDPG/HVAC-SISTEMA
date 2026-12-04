@@ -900,25 +900,41 @@
      "modelo": "40KVQD18C5 / 38TVCD18515MC",
      "capacidade_kw": 5.28,
      "potencia_kw": 1.738,
-     "observacao": "só frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 5,80 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 5,80 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,70 (1/2)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQD18C5 / 38TVQD18515MC",
      "capacidade_kw": 5.28,
      "potencia_kw": 1.597,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 5,70 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 5,70 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,70 (1/2)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQOD18C5 / 38TVCD18515MC",
      "capacidade_kw": 5.28,
      "potencia_kw": 1.558,
-     "observacao": "só frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 6,50 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 6,50 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,70 (1/2)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQOD18C5 / 38TVQD18515MC",
      "capacidade_kw": 5.28,
      "potencia_kw": 1.47,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 6,40 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 18.000 Btu/h · IDRS 6,40 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,70 (1/2)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQOA22C5 / 38TVQA22515MC",
@@ -936,37 +952,61 @@
      "modelo": "40KVQD24C5 / 38TVCD24515MC",
      "capacidade_kw": 7.03,
      "potencia_kw": 1.84,
-     "observacao": "só frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,90 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,90 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQD24C5 / 38TVQD24515MC",
      "capacidade_kw": 7.03,
      "potencia_kw": 1.924,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,70 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,70 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQOD24C5 / 38TVCD24515MC",
      "capacidade_kw": 7.03,
      "potencia_kw": 1.925,
-     "observacao": "só frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQOD24C5 / 38TVQD24515MC",
      "capacidade_kw": 7.03,
      "potencia_kw": 2.025,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,70 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 24.000 Btu/h · IDRS 6,70 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQD28C5 / 38TVCD28515MC",
      "capacidade_kw": 8.21,
      "potencia_kw": 2.564,
-     "observacao": "só frio · 220 V · R32 · inverter · 28.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 28.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQD28C5 / 38TVQD28515MC",
      "capacidade_kw": 8.21,
      "potencia_kw": 2.532,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 28.000 Btu/h · IDRS 6,10 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 28.000 Btu/h · IDRS 6,10 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609186 (40KVQD18/24/28)",
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 20
     },
     {
      "modelo": "40KVQC30C5 / 38CQVB30515MC",
@@ -996,7 +1036,11 @@
      "modelo": "40KVQD36C5 / 38CCVD36515MC",
      "capacidade_kw": 10.55,
      "potencia_kw": 3.195,
-     "observacao": "só frio · 220 V · R32 · inverter · 36.000 Btu/h · IDRS 6,01 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 36.000 Btu/h · IDRS 6,01 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø19,05",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     },
     {
      "modelo": "40KVQE36C5 / 38CCVE36515MC",
@@ -1020,7 +1064,11 @@
      "modelo": "40KVQD36C5 / 38CQVD36515MC",
      "capacidade_kw": 10.551,
      "potencia_kw": 3.274,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 36.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 36.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø19,05",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø15,87 (5/8)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     },
     {
      "modelo": "40KVQF36C5A / 38CQVF36515MCA",
@@ -1044,13 +1092,21 @@
      "modelo": "40KVQD48C5 / 38CCVD48515MC",
      "capacidade_kw": 14.068,
      "potencia_kw": 4.502,
-     "observacao": "só frio · 220 V · R32 · inverter · 48.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 48.000 Btu/h · IDRS 6,30 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60)",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     },
     {
      "modelo": "40KVQD48C5 / 38CQVD48515MC",
      "capacidade_kw": 14.068,
      "potencia_kw": 4.355,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 48.000 Btu/h · IDRS 6,15 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 48.000 Btu/h · IDRS 6,15 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60)",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     },
     {
      "modelo": "40KVQF48C5A / 38CCVF48515MCA",
@@ -1098,7 +1154,11 @@
      "modelo": "40KVQD60C5 / 38CQVD60515MC",
      "capacidade_kw": 16.412,
      "potencia_kw": 5.263,
-     "observacao": "quente/frio · 220 V · R32 · inverter · 56.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023"
+     "observacao": "quente/frio · 220 V · R32 · inverter · 56.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø22,23",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     },
     {
      "modelo": "40KVQF58C5B / 38CQVF58515MCB",
@@ -1122,7 +1182,11 @@
      "modelo": "40KVQD60C5 / 38CCVD60515MC",
      "capacidade_kw": 17.584,
      "potencia_kw": 5.569,
-     "observacao": "só frio · 220 V · R32 · inverter · 60.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023"
+     "observacao": "só frio · 220 V · R32 · inverter · 60.000 Btu/h · IDRS 6,00 · classe A · registro Inmetro 006649/2023 · linha pelo manual Carrier 25609182 (40KVQD36/48/60); 20–30 m: sucção Ø22,23",
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "comprimento_max_m": 30,
+     "desnivel_max_m": 10
     }
    ]
   },

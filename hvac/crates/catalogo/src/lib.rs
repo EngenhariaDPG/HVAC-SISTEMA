@@ -44,6 +44,30 @@ const ARQUIVOS: &[(&str, &str)] = &[
         "carrier-chillers.json",
         include_str!("../../../dados/catalogo/carrier-chillers.json"),
     ),
+    (
+        "carrier-fancoils.json",
+        include_str!("../../../dados/catalogo/carrier-fancoils.json"),
+    ),
+    (
+        "midea-unidades-internas.json",
+        include_str!("../../../dados/catalogo/midea-unidades-internas.json"),
+    ),
+    (
+        "samsung-dvm-s2.json",
+        include_str!("../../../dados/catalogo/samsung-dvm-s2.json"),
+    ),
+    (
+        "daikin-vrv.json",
+        include_str!("../../../dados/catalogo/daikin-vrv.json"),
+    ),
+    (
+        "mitsubishi-city-multi.json",
+        include_str!("../../../dados/catalogo/mitsubishi-city-multi.json"),
+    ),
+    (
+        "fujitsu-airstage.json",
+        include_str!("../../../dados/catalogo/fujitsu-airstage.json"),
+    ),
 ];
 
 /// kcal/h por kW, o mesmo fator do resto do programa.
@@ -73,6 +97,10 @@ struct ModeloArquivo {
     potencia_kw: f64,
     tubo_liquido: String,
     tubo_succao: String,
+    /// Comprimento máximo da linha (split), quando o manual dá.
+    comprimento_max_m: f64,
+    /// Desnível máximo da linha (split), quando o manual dá.
+    desnivel_max_m: f64,
     vazao_agua_m3h: f64,
     perda_agua_kpa: f64,
     observacao: String,
@@ -192,6 +220,8 @@ fn item_do_modelo(fonte: &FonteCatalogo, f: &FamiliaArquivo, m: &ModeloArquivo) 
         observacao,
         tubo_liquido: m.tubo_liquido.clone(),
         tubo_succao: m.tubo_succao.clone(),
+        comprimento_max_m: m.comprimento_max_m,
+        desnivel_max_m: m.desnivel_max_m,
         vazao_agua_m3h: m.vazao_agua_m3h,
         perda_agua_kpa: m.perda_agua_kpa,
         vrf: m.vrf.clone().or_else(|| f.vrf.clone()).unwrap_or_default(),
