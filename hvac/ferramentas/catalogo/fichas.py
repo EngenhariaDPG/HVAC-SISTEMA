@@ -97,12 +97,17 @@ def fichas(caminho, padrao_modelo):
                         gas = distribuir(tubos, centros)
                 for k, m in enumerate(modelos):
                     nome = m["text"]
-                    if nome in achados or len(kws) < 2:
+                    if nome in achados or not kws:
+                        continue
+                    try:
+                        cap = numero(kws[0][k])
+                        pot = numero(kws[1][k]) if len(kws) > 1 else 0.0
+                    except (TypeError, ValueError):
                         continue
                     achados[nome] = {
                         "modelo": nome,
-                        "cap_kw": numero(kws[0][k]),
-                        "pot_kw": numero(kws[1][k]),
+                        "cap_kw": cap,
+                        "pot_kw": pot,
                         "liquido": liq[k] if liq else "",
                         "gas": gas[k] if gas else "",
                         "pagina": npag,
@@ -172,3 +177,90 @@ def fichas_lg(caminho_txt):
             except (ValueError, IndexError, TypeError):
                 pass
     return list(achados.values())
+
+
+# ---------------------------------------------------------------------------------------------
+# Leitor genérico de tabelas "modelos em colunas" no texto do `pdftotext -layout`
+# ---------------------------------------------------------------------------------------------
+
+def numero_misto(t):
+    """Número em formato brasileiro ou americano: '22,4', '22.4', '1.234,5', '76,400' (milhar)."""
+    t = t.strip().replace(" ", "")
+    if "," in t and "." in t:
+        if t.rfind(",") > t.rfind("."):
+            t = t.replace(".", "").replace(",", ".")
+        else:
+            t = t.replace(",", "")
+    elif "," in t:
+        t = t.replace(",", ".")
+    return float(t)
+
+
+def _rotulo(linha, inicio):
+    """O texto à esquerda da área de dados (onde ficam rótulo e unidade)."""
+    return re.sub(r"\s+", " ", linha[:max(inicio, 0)]).strip()
+
+
+def tabela_layout(caminho_txt, rx_modelo, campos, rx_cabecalho=r"(?i)^\s*(model(o|\s+name)?|nome do modelo)\b",
+                  janela=2, alcance=120):
+    """Lê tabelas de especificação com os modelos em colunas.
+
+    `rx_modelo`: expressão dos códigos de modelo (as colunas). A linha de cabeçalho é a que casa
+    `rx_cabecalho` e tem ao menos um modelo. Cada campo é `nome: (rx_proprio, rx_janela, rx_unidade)`:
+    a linha de valores tem de ter, no próprio rótulo, `rx_proprio` (ou None) e a unidade `rx_unidade`
+    no fim do rótulo (ou None), e as linhas vizinhas (± `janela`) têm de casar `rx_janela` (ou None).
+    Vale a primeira linha que casar depois do cabeçalho. Células mescladas são repartidas pela
+    posição (ver `distribuir`).
+
+    Devolve {modelo: {campo: texto}} na ordem em que os modelos aparecem.
+    """
+    rxm = re.compile(rx_modelo)
+    rxc = re.compile(rx_cabecalho)
+    saida = {}
+    for pagina in open(caminho_txt, encoding="utf-8").read().split("\f"):
+        linhas = pagina.splitlines()
+        for i, l in enumerate(linhas):
+            modelos = [m for m in re.finditer(r"\S+", l) if rxm.match(m.group(0))]
+            if not modelos or not rxc.search(l):
+                continue
+            centros = [(m.start() + m.end()) / 2 for m in modelos]
+            meia = (centros[1] - centros[0]) / 2 if len(centros) > 1 else 10
+            inicio = int(min(centros[0] - meia, modelos[0].start() - 2))
+            fim = min(len(linhas), i + alcance)
+            # o bloco acaba no próximo cabeçalho de modelos
+            for k in range(i + 1, fim):
+                if rxc.search(linhas[k]) and any(rxm.match(t) for t in linhas[k].split()):
+                    fim = k
+                    break
+            rotulos = [_rotulo(x, inicio) for x in linhas]
+            achado = {}
+            for k in range(i + 1, fim):
+                proprio = rotulos[k]
+                viz = " ".join(rotulos[max(i + 1, k - janela):min(fim, k + janela + 1)])
+                for nome, (rp, rj, ru) in campos.items():
+                    if nome in achado:
+                        continue
+                    if rp and not re.search(rp, proprio):
+                        continue
+                    if rj and not re.search(rj, viz):
+                        continue
+                    if ru and not re.search(ru + r"\s*$", proprio):
+                        continue
+                    vals = valores_texto(linhas[k], inicio)
+                    if not vals:
+                        continue
+                    achado[nome] = distribuir(vals, centros)
+            for j, m in enumerate(modelos):
+                # o mesmo modelo pode aparecer em mais de um bloco (ex.: dados elétricos numa
+                # página, tubulação na outra): junta, sem trocar o que já foi lido
+                atual = saida.setdefault(m.group(0), {})
+                for c, v in achado.items():
+                    if v and v[j] and c not in atual:
+                        atual[c] = v[j]
+    return saida
+
+
+def primeiro_numero(t):
+    """Primeiro número de um texto ('200[220] (656[722])' → 200.0); None se não houver."""
+    m = re.search(r"\d[\d.,]*", t or "")
+    return numero_misto(m.group(0).rstrip(".,")) if m else None

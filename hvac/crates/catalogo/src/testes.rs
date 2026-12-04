@@ -159,3 +159,83 @@ fn busca_filtra() {
     .itens
     .is_empty());
 }
+
+/// Busca um item pelo modelo exato (o primeiro, se houver mais de uma linha com o mesmo código).
+fn achar(modelo: &str) -> &'static ItemCadastro {
+    &catalogo()
+        .itens
+        .iter()
+        .find(|i| i.item.modelo == modelo)
+        .unwrap_or_else(|| panic!("{modelo} não está no catálogo"))
+        .item
+}
+
+/// Samsung DVM S2 (TDB América Latina) 8 HP: 22,4 kW, 4,28 kW, 3/8" e 3/4", limites do TDB.
+#[test]
+fn samsung_bate_com_o_tdb() {
+    let it = achar("AM080CXVAFH/AZ");
+    assert_eq!(it.capacidade_kcal_h, (22.4_f64 * 860.0).round());
+    assert_eq!(it.potencia_w, 4280.0);
+    assert!(it.tubo_liquido.contains("9,52") && it.tubo_succao.contains("19,05"));
+    assert_eq!(it.vrf.total_max_m, 1000.0);
+    assert_eq!(it.vrf.maior_max_m, 200.0);
+    assert_eq!(it.vrf.desnivel_internas_max_m, 50.0);
+}
+
+/// Daikin: VRV FIT 12 HP (transcrito) e VRV 6 8 HP (lido), e uma unidade interna conferida pela classe.
+#[test]
+fn daikin_bate_com_os_catalogos() {
+    let fit = achar("RMXYQ12AYL");
+    assert_eq!(fit.capacidade_kcal_h, (33.5_f64 * 860.0).round());
+    assert!(fit.tubo_liquido.contains("12,7") && fit.tubo_succao.contains("25,4"));
+    assert_eq!(fit.vrf.maior_max_m, 120.0);
+    let vrv6 = achar("RXYQ8BRYM/BTL");
+    assert_eq!(vrv6.potencia_w, 4260.0);
+    assert_eq!(vrv6.vrf.desnivel_max_m, 110.0);
+    let ui = achar("FXSQ100PAVE");
+    assert_eq!(ui.tipo, TipoItem::Evaporadora);
+    assert_eq!(ui.capacidade_kcal_h, (11.2_f64 * 860.0).round());
+}
+
+/// Mitsubishi City Multi (catálogo brasileiro): PUHY-P200TKA 22,4 kW e 5,19 kW.
+#[test]
+fn mitsubishi_bate_com_o_catalogo() {
+    let it = achar("PUHY-P200TKA");
+    assert_eq!(it.fabricante, "Mitsubishi Electric");
+    assert_eq!(it.potencia_w, 5190.0);
+}
+
+/// Fujitsu AIRSTAGE V-III 8 HP (catálogo europeu): 22,4 kW, 5,58 kW, 3/8" e 5/8"; avisa que é 50 Hz.
+#[test]
+fn fujitsu_bate_com_o_catalogo() {
+    let it = achar("AJY072HALAH");
+    assert_eq!(it.potencia_w, 5580.0);
+    assert!(it.tubo_liquido.contains("9,52") && it.tubo_succao.contains("15,88"));
+    assert!(it.observacao.contains("50 Hz"));
+}
+
+/// Fancoil Carrier 42BDA01: 4.309 W e 0,7 m³/h de água; unidade interna Midea com conexões separadas.
+#[test]
+fn fancoil_e_unidade_interna() {
+    let fc = achar("42BDA01");
+    assert_eq!(fc.tipo, TipoItem::Fancoil);
+    assert_eq!(fc.capacidade_kcal_h, (4.309_f64 * 860.0).round());
+    assert_eq!(fc.vazao_agua_m3h, 0.7);
+    let ui = achar("MI2-56T2DHN1(A)");
+    assert_eq!(ui.tubo_liquido, "Ø9,53 (3/8)");
+    assert_eq!(ui.tubo_succao, "Ø15,9 (5/8)");
+}
+
+/// Split cassete Carrier 40KVQD24: diâmetros e limites da linha vindos do manual (o Inmetro não traz).
+#[test]
+fn split_carrier_ganha_a_linha_do_manual() {
+    let r = buscar(&FiltroCatalogo {
+        texto: "40KVQD24C5".into(),
+        ..Default::default()
+    });
+    let it = &r.itens.first().expect("40KVQD24C5").item;
+    assert_eq!(it.tubo_liquido, "Ø6,35 (1/4)");
+    assert_eq!(it.tubo_succao, "Ø15,87 (5/8)");
+    assert_eq!(it.comprimento_max_m, 30.0);
+    assert_eq!(it.desnivel_max_m, 20.0);
+}

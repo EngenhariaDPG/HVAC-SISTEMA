@@ -1,5 +1,20 @@
 # Changelog do Eng HVAC
 
+## 0.14.0 — 2026-12-04
+
+Catálogo de fabricantes, segunda etapa: 2.363 modelos de 51 marcas (eram 1.867).
+
+- VRF de mais marcas: Samsung DVM S2 (TDB América Latina, 92 condensadoras com conexões e limites), Daikin VRV FIT
+  e VRV 6 (catálogos brasileiros, limites por modelo no FIT), Mitsubishi Electric City Multi (157 condensadoras do
+  catálogo brasileiro) e Fujitsu AIRSTAGE (129 condensadoras, modelos europeus 50 Hz, avisado em cada item).
+- Unidades internas VRF: Daikin (54, conferidas pela classe do código) e Midea (36), com conexões de líquido e gás.
+- Fancoils Carrier 42BD (água gelada com vazão de água, e expansão direta).
+- Splits Carrier cassete 40KVQD com diâmetros e limites da linha tirados dos manuais (o Inmetro não traz).
+- Leitor genérico de tabelas "modelos em colunas" (`fichas.tabela_layout`), com células mescladas repartidas
+  pela posição; o item do catálogo passa a levar comprimento e desnível máximos da linha.
+- Hitachi, Gree e Trane continuam de fora: os sites bloqueiam acesso automatizado ou não têm catálogo técnico
+  público com tabelas (ver `hvac/dados/catalogo/LEIA-ME.md`).
+
 ## 0.13.0 — 2026-12-04
 
 **Catálogo de fabricantes** (crate novo `hvac-catalogo`): o programa passa a trazer equipamentos de marcas reais,

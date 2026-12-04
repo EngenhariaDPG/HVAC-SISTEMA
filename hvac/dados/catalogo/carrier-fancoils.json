@@ -1,0 +1,86 @@
+{
+ "fonte": {
+  "id": "carrier-fancoils",
+  "fabricante": "Carrier",
+  "documento": "Catálogo técnico Fan Coil 42BD",
+  "url": "https://carrierdobrasil.com.br/wp-content/uploads/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Carrier",
+   "linha": "Fan Coil 42BD água gelada",
+   "categoria": "Fancoil",
+   "tipo": "fancoil",
+   "observacao": "Catálogo técnico Fan Coil 42BD (08/2026): capacidade declarada, ventilador EC, filtragem G4+F8. Vazão de água em m³/h.",
+   "modelos": [
+    {
+     "modelo": "42BDA01",
+     "capacidade_kw": 4.309,
+     "potencia_kw": 0.36,
+     "observacao": "",
+     "vazao_agua_m3h": 0.7
+    },
+    {
+     "modelo": "42BDA02",
+     "capacidade_kw": 6.945,
+     "potencia_kw": 0.54,
+     "observacao": "",
+     "vazao_agua_m3h": 1.1
+    },
+    {
+     "modelo": "42BDA03",
+     "capacidade_kw": 10.423,
+     "potencia_kw": 0.54,
+     "observacao": "",
+     "vazao_agua_m3h": 1.6
+    }
+   ]
+  },
+  {
+   "fabricante": "Carrier",
+   "linha": "Fan Coil 42BD expansão direta",
+   "categoria": "Fancoil",
+   "tipo": "evaporadora",
+   "observacao": "Catálogo técnico Fan Coil 42BD (08/2026): capacidade declarada, ventilador EC, filtragem G4+F8. Unidade de expansão direta (split ou VRF).",
+   "modelos": [
+    {
+     "modelo": "42BDA018",
+     "capacidade_kw": 5.012,
+     "potencia_kw": 0.35,
+     "observacao": ""
+    },
+    {
+     "modelo": "42BDA024",
+     "capacidade_kw": 6.682,
+     "potencia_kw": 0.52,
+     "observacao": ""
+    },
+    {
+     "modelo": "42BDA036",
+     "capacidade_kw": 10.023,
+     "potencia_kw": 0.52,
+     "observacao": ""
+    },
+    {
+     "modelo": "42BDA125",
+     "capacidade_kw": 3.24,
+     "potencia_kw": 0.35,
+     "observacao": ""
+    },
+    {
+     "modelo": "42BDA250",
+     "capacidade_kw": 6.47,
+     "potencia_kw": 0.52,
+     "observacao": ""
+    },
+    {
+     "modelo": "42BDA375",
+     "capacidade_kw": 9.71,
+     "potencia_kw": 0.52,
+     "observacao": ""
+    }
+   ]
+  }
+ ]
+}

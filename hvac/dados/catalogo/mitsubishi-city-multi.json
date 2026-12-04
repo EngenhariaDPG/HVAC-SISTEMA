@@ -1,0 +1,998 @@
+{
+ "fonte": {
+  "id": "mitsubishi-city-multi",
+  "fabricante": "Mitsubishi Electric",
+  "documento": "Catálogo VRF City Multi (Brasil, 2019)",
+  "url": "https://www.gbcbrasil.org.br/wp-content/uploads/2019/08/Catalogo-VRF-City-Multi.pdf",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Mitsubishi Electric",
+   "linha": "City Multi S (PUMY, mini VRF)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no manual técnico (Data Book): preencha no cadastro.",
+   "modelos": [
+    {
+     "modelo": "PUMY-P112VKM",
+     "capacidade_kw": 12.5,
+     "potencia_kw": 2.79,
+     "observacao": "4 HP"
+    },
+    {
+     "modelo": "PUMY-P125VKM",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 3.46,
+     "observacao": "5 HP"
+    },
+    {
+     "modelo": "PUMY-P140VKM",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.52,
+     "observacao": "6 HP"
+    }
+   ]
+  },
+  {
+   "fabricante": "Mitsubishi Electric",
+   "linha": "City Multi Y (PUHY, quente/frio)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no manual técnico (Data Book): preencha no cadastro.",
+   "modelos": [
+    {
+     "modelo": "PUHY-P200TKA",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.19,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PUHY-P250TKA",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.89,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PUHY-P300TKA",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 8.86,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PUHY-P350TKA",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.69,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PUHY-P400TKA",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 13.55,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PUHY-P450TKA",
+     "capacidade_kw": 48.0,
+     "potencia_kw": 15.78,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PUHY-P500TKA",
+     "capacidade_kw": 55.0,
+     "potencia_kw": 18.39,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PUHY-P550TSKA",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 16.07,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PUHY-P600TSKA",
+     "capacidade_kw": 68.0,
+     "potencia_kw": 18.18,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PUHY-P650TSKA",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 19.78,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PUHY-P700TSKA",
+     "capacidade_kw": 76.0,
+     "potencia_kw": 21.4,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PUHY-P750TSKA",
+     "capacidade_kw": 81.5,
+     "potencia_kw": 23.9,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PUHY-P800TSKA",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 27.1,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PUHY-P850TSKA",
+     "capacidade_kw": 93.0,
+     "potencia_kw": 29.24,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PUHY-P900TSKA",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 31.57,
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "PUHY-P950TSKA",
+     "capacidade_kw": 103.0,
+     "potencia_kw": 34.21,
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "PUHY-P1000TSKA",
+     "capacidade_kw": 110.0,
+     "potencia_kw": 36.78,
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "PUHY-P1050TSKA",
+     "capacidade_kw": 115.0,
+     "potencia_kw": 32.57,
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "PUHY-P1100TSKA",
+     "capacidade_kw": 121.5,
+     "potencia_kw": 35.63,
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "PUHY-P1150TSKA",
+     "capacidade_kw": 130.0,
+     "potencia_kw": 38.8,
+     "observacao": "46 HP"
+    },
+    {
+     "modelo": "PUHY-P1200TSKA",
+     "capacidade_kw": 135.0,
+     "potencia_kw": 40.66,
+     "observacao": "48 HP"
+    },
+    {
+     "modelo": "PUHY-P1250TSKA",
+     "capacidade_kw": 138.0,
+     "potencia_kw": 43.12,
+     "observacao": "50 HP"
+    },
+    {
+     "modelo": "PUHY-P1300TSKA",
+     "capacidade_kw": 141.0,
+     "potencia_kw": 45.77,
+     "observacao": "52 HP"
+    },
+    {
+     "modelo": "PUHY-P1350TSKA",
+     "capacidade_kw": 144.0,
+     "potencia_kw": 48.64,
+     "observacao": "54 HP"
+    },
+    {
+     "modelo": "PUHY-P1400TSKA",
+     "capacidade_kw": 151.0,
+     "potencia_kw": 52.24,
+     "observacao": "56 HP"
+    },
+    {
+     "modelo": "PUHY-P1450TSKA",
+     "capacidade_kw": 158.0,
+     "potencia_kw": 55.83,
+     "observacao": "58 HP"
+    },
+    {
+     "modelo": "PUHY-P1500TSKA",
+     "capacidade_kw": 165.0,
+     "potencia_kw": 59.56,
+     "observacao": "60 HP"
+    },
+    {
+     "modelo": "PUHY-EP200YLM-A",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.19,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PUHY-EP250YLM-A",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.89,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PUHY-EP300YLM-A",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 8.56,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PUHY-EP400TSKA",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 10.39,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PUHY-EP350YLM-A",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.69,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PUHY-EP450TSKA",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 12.05,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PUHY-EP500TSKA",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 13.79,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PUHY-EP400YLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 12.26,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PUHY-EP450YLM-A",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 14.79,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PUHY-EP650TSKA",
+     "capacidade_kw": 73.5,
+     "potencia_kw": 20.41,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PUHY-EP500YLM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 18.79,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PUHY-EP700TSKA",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 23.39,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PUHY-EP750TSKA",
+     "capacidade_kw": 84.8,
+     "potencia_kw": 21.14,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PUHY-EP550YSLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 16.62,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PUHY-EP600YSLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 18.59,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PUHY-EP850TSKA",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 25.0,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PUHY-EP650YSLM-A",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 18.15,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PUHY-EP900TSKA",
+     "capacidade_kw": 101.5,
+     "potencia_kw": 27.06,
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "PUHY-EP700YSLM-A",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 20.15,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PUHY-EP950TSKA",
+     "capacidade_kw": 107.0,
+     "potencia_kw": 29.23,
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "PUHY-EP750YSLM-A",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 23.43,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PUHY-EP1000TSKA",
+     "capacidade_kw": 113.5,
+     "potencia_kw": 32.06,
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "PUHY-EP800YSLM-A",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 23.19,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PUHY-EP1050TSKA",
+     "capacidade_kw": 120.0,
+     "potencia_kw": 35.08,
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "PUHY-EP850YSLM-A",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 25.53,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PUHY-EP1100TSKA",
+     "capacidade_kw": 125.0,
+     "potencia_kw": 36.76,
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "PUHY-EP900YSLM-A",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 25.96,
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "PUHY-EP950YSLM-A",
+     "capacidade_kw": 108.0,
+     "potencia_kw": 30.33,
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "PUHY-EP1000YSLM-A",
+     "capacidade_kw": 113.0,
+     "potencia_kw": 31.04,
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "PUHY-EP1050YSLM-A",
+     "capacidade_kw": 118.0,
+     "potencia_kw": 34.4,
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "PUHY-EP1100YSLM-A",
+     "capacidade_kw": 124.0,
+     "potencia_kw": 38.15,
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "PUHY-EP1150YSLM-A",
+     "capacidade_kw": 130.0,
+     "potencia_kw": 41.53,
+     "observacao": "46 HP"
+    },
+    {
+     "modelo": "PUHY-EP1200YSLM-A",
+     "capacidade_kw": 136.0,
+     "potencia_kw": 42.76,
+     "observacao": "48 HP"
+    },
+    {
+     "modelo": "PUHY-EP1250YSLM-A",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 45.9,
+     "observacao": "50 HP"
+    },
+    {
+     "modelo": "PUHY-P200YKB-A1",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.19,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PUHY-P250YKB-A1",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.88,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PUHY-P300YKB-A1",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 8.56,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PUHY-P350YKB-A1",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.69,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PUHY-P400YKB-A1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 13.55,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PUHY-P450YKB-A1",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 14.79,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PUHY-P500YKB-A1",
+     "capacidade_kw": 55.0,
+     "potencia_kw": 18.39,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PUHY-P400YSKB-A1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 11.0,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PUHY-P450YSKB-A1",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 12.59,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PUHY-P500YSKB-A1",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 14.54,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PUHY-P550YSKB-A1",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 16.66,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PUHY-P650YSKB-A1",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 20.97,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PUHY-P700YSKB-A1",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 24.89,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PUHY-P750YSKB-A1",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 26.56,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PUHY-P800YSKB-A1",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 27.86,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PUHY-P850YSKB-A1",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 30.18,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PUHY-P900YSKB-A1",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 31.46,
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "PUHY-P950YSKB-A1",
+     "capacidade_kw": 108.0,
+     "potencia_kw": 30.25,
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "PUHY-P1000YSKB-A1",
+     "capacidade_kw": 113.0,
+     "potencia_kw": 32.1,
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "PUHY-P1050YSKB-A1",
+     "capacidade_kw": 118.0,
+     "potencia_kw": 35.01,
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "PUHY-P1100YSKB-A1",
+     "capacidade_kw": 124.0,
+     "potencia_kw": 38.62,
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "PUHY-P1150YSKB-A1",
+     "capacidade_kw": 130.0,
+     "potencia_kw": 40.24,
+     "observacao": "46 HP"
+    },
+    {
+     "modelo": "PUHY-P1200YSKB-A1",
+     "capacidade_kw": 136.0,
+     "potencia_kw": 44.1,
+     "observacao": "48 HP"
+    },
+    {
+     "modelo": "PUHY-P1250YSKB-A1",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 43.8,
+     "observacao": "50 HP"
+    },
+    {
+     "modelo": "PUHY-P1300YSKB-A1",
+     "capacidade_kw": 146.0,
+     "potencia_kw": 47.8,
+     "observacao": "52 HP"
+    },
+    {
+     "modelo": "PUHY-P1350YSKB-A1",
+     "capacidade_kw": 150.0,
+     "potencia_kw": 47.4,
+     "observacao": "54 HP"
+    }
+   ]
+  },
+  {
+   "fabricante": "Mitsubishi Electric",
+   "linha": "City Multi R2 (PURY, recuperação de calor)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no manual técnico (Data Book): preencha no cadastro.",
+   "modelos": [
+    {
+     "modelo": "PURY-P200YLM-A1",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.29,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PURY-P250YLM-A1",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.98,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PURY-P300YLM-A1",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 9.1,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PURY-P350YLM-A1",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 11.76,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PURY-P400YLM-A1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 13.71,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PURY-P450YLM-A1",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 14.32,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PURY-P500YLM-A1",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 17.77,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PURY-P400YSLM-A1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 10.97,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PURY-P450YSLM-A1",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 12.5,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PURY-P500YSLM-A1",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 14.39,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PURY-P550YSLM-A1",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 16.89,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PURY-P600YSLM-A1",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 19.32,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PURY-P650YSLM-A1",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 21.28,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PURY-P700YSLM-A1",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 24.24,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PURY-P750YSLM-A1",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 26.23,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PURY-P800YSLM-A1",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 28.3,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PURY-P850YSLM-A1",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 29.26,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PURY-P900YSLM-A1",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 29.79,
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "PURY-EP200YLM-A",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.48,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PURY-EP250YLM-A",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 7.25,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PURY-EP300YLM-A",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 9.27,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PURY-EP350YLM-A",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 12.57,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PURY-EP400YLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 12.56,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PURY-EP450YJM-A",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 14.83,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PURY-EP500YJM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 18.3,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PURY-EP550YSLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 17.35,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PURY-EP600YSLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 19.54,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PURY-EP650YSLM-A",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 22.12,
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "PURY-EP700YSLM-A",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 25.97,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PURY-EP750YSLM-A",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 25.99,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PURY-EP800YSLM-A",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 25.93,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PURY-EP850YSLM-A",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 28.48,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PURY-EP900YSLM-A",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 30.98,
+     "observacao": "36 HP"
+    }
+   ]
+  },
+  {
+   "fabricante": "Mitsubishi Electric",
+   "linha": "City Multi WY (PQHY, condensação a água)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no manual técnico (Data Book): preencha no cadastro.",
+   "modelos": [
+    {
+     "modelo": "PQHY-P200YLM-A",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 3.71,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PQHY-P250YLM-A",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 4.9,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PQHY-P300YLM-A",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 6.04,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PQHY-P350YLM-A",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 7.14,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PQHY-P400YLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 8.03,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PQHY-P400YSLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 7.7,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PQHY-P450YLM-A",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 9.29,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PQHY-P450YSLM-A",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 8.78,
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "PQHY-P500YLM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 11.17,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PQHY-P500YSLM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 10.12,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PQHY-P550YLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 12.54,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PQHY-P550YSLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 11.55,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PQHY-P600YLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 14.49,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PQHY-P600YSLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 12.84,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PQHY-P700YSLM-A",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 14.73,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PQHY-P750YSLM-A",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 15.64,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PQHY-P900YSLM-A",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 19.38,
+     "observacao": "36 HP"
+    }
+   ]
+  },
+  {
+   "fabricante": "Mitsubishi Electric",
+   "linha": "City Multi WR2 (PQRY, água, recuperação)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no manual técnico (Data Book): preencha no cadastro.",
+   "modelos": [
+    {
+     "modelo": "PQRY-P200YLM-A",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 3.71,
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "PQRY-P250YLM-A",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 4.9,
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "PQRY-P300YLM-A",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 6.04,
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "PQRY-P350YLM-A",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 7.14,
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "PQRY-P400YLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 8.03,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PQRY-P400YSLM-A",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 7.7,
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "PQRY-P500YLM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 11.17,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PQRY-P500YSLM-A",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 10.12,
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "PQRY-P550YLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 12.54,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PQRY-P550YSLM-A",
+     "capacidade_kw": 63.0,
+     "potencia_kw": 11.55,
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "PQRY-P600YLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 14.49,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PQRY-P600YSLM-A",
+     "capacidade_kw": 69.0,
+     "potencia_kw": 12.84,
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "PQRY-P700YSLM-A",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 14.73,
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "PQRY-P750YSLM-A",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 15.64,
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "PQRY-P800YSLM-A",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 16.57,
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "PQRY-P850YSLM-A",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 18.03,
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "PQRY-P900YSLM-A",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 19.38,
+     "observacao": "36 HP"
+    }
+   ]
+  }
+ ]
+}

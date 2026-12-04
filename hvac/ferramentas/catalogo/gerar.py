@@ -48,6 +48,8 @@ def baixar(url):
     if nome in ("file", "@@download"):
         nome = urllib.parse.unquote(url.split("/")[-3])
     nome = re.sub(r"[^\w.\-]", "_", nome)
+    if not nome.lower().endswith(".pdf"):
+        nome += ".pdf"  # endereços sem extensão (ex.: Samsung Partner Hub)
     destino = os.path.join(CACHE, nome)
     if not os.path.exists(destino):
         print("baixando", url, file=sys.stderr)
@@ -339,10 +341,244 @@ def fonte_chillers_carrier():
                  CARRIER, fams)
 
 
+# ---------------------------------------------------------------------------------------------
+# Outras marcas (segunda etapa)
+# ---------------------------------------------------------------------------------------------
+
+def tubo(txt):
+    """'9.52 (3/8)' / 'ø 12,7 (Brasagem)' / '15.88' → 'Ø9,52 (3/8)' / 'Ø12,7' / 'Ø15,88'."""
+    if not txt:
+        return ""
+    m = re.search(r"(\d{1,2}[.,]\d{1,2})", txt)
+    if not m:
+        return ""
+    pol = re.search(r"\(Ø?\s*(\d[\d\-/ ]*\d)", txt)  # "(3/8)", "(Ø3/8)", "(1/4”)"
+    base = "Ø" + m.group(1).replace(".", ",")
+    return f"{base} ({pol.group(1).strip()})" if pol else base
+
+
+def modelos_layout(lidos, obs=lambda nome, d: ""):
+    """Converte a saída de `fichas.tabela_layout` para modelos do catálogo (ignora os sem capacidade)."""
+    out = []
+    for nome, d in lidos.items():
+        cap = fichas.primeiro_numero(d.get("cap"))
+        if not cap:
+            continue
+        pot = fichas.primeiro_numero(d.get("pot")) or 0.0
+        out.append({"modelo": nome, "capacidade_kw": cap, "potencia_kw": pot,
+                    "tubo_liquido": tubo(d.get("liq")), "tubo_succao": tubo(d.get("gas")),
+                    "observacao": obs(nome, d)})
+    return out
+
+
+URL_SAMSUNG = ("https://partnerhub.samsung.com/sfc/servlet.shepherd/document/download/0692y000009k3r6AAA")
+
+
+def fonte_samsung():
+    """Samsung DVM S2 para a América Latina (60 Hz): Technical Data Book."""
+    pdf = baixar(URL_SAMSUNG)
+    campos = {"cap": (None, "Cooling", "kW"), "pot": ("Cooling", "Power Input", "kW"),
+              "liq": ("Φ", "Liquid", None), "gas": ("Φ", "Gas Pipe", None)}
+    lidos = fichas.tabela_layout(texto_layout(pdf), r"^AM\d{3}[A-Z]+/AZ$", campos, janela=1)
+    obs = ("Technical Data Book DVM S2 Latin America (R-410A, 60 Hz): UC–UT mais distante ≤ 200 m real / 220 m "
+           "equivalente; após a 1ª derivação ≤ 90 m (40 m sem as condições do TDB); total ≤ 1000 m; desnível ≤ 110 m; "
+           "entre UTs ≤ 50 m. Proporção 50–130 %. Juntas Y por capacidade a jusante: MXJ-YA1509M (≤ 15 kW), "
+           "YA2512M (≤ 40), YA2812M (≤ 45), YA2815M (≤ 70,3), YA3419M (≤ 98,4), YA4119M (≤ 135,2), YA4422M (acima). "
+           "O TDB não traz a tabela de diâmetros entre derivações: preencha no cadastro.")
+    v = dados_vrf(1000, 200, 90, 110, 50, [], {})
+    fams = []
+    for sufixo, tensao in (("AFH", "220 V trifásico (208–230 V)"), ("AJH", "460 V")):
+        ms = modelos_layout({k: d for k, d in lidos.items() if sufixo in k})
+        fams.append({"fabricante": "Samsung", "linha": f"DVM S2 {tensao}", "categoria": "VRF",
+                     "tipo": "condensadora_vrf", "observacao": obs, "vrf": v, "modelos": ms})
+    return fonte("samsung-dvm-s2", "Samsung", "Technical Data Book DVM S2 for Latin America (R-410A, 60 Hz, HP)",
+                 URL_SAMSUNG, fams)
+
+
+URL_DAIKIN_FIT = ("https://cdn2.centralar.com.br/centralar/mds/produtos/daikin/VRV/vrv/"
+                  "Catalogo%20-%20VRV%20FIT%20(2023-05)%20-%20CBRVRVFITQFV11D0530.pdf")
+URL_DAIKIN_VRV6 = "https://irp.cdn-website.com/3f087926/files/uploaded/VRV_6.pdf"
+
+
+def fonte_daikin():
+    """Daikin VRV FIT (Home & Office) e VRV 6: catálogos brasileiros."""
+    # VRV FIT: a tabela de especificação tem os modelos espremidos no cabeçalho e as conexões em
+    # duas linhas; foi transcrita conferindo a posição de cada número no PDF (pdfplumber).
+    # (modelo, kW, consumo kW, líquido, gás, maior real, total, desnível acima, abaixo, entre UTs, tensão)
+    fit = [
+        ("RMXYQ3AVL", 8.0, 2.10, "Ø9,5 (3/8)", "Ø15,9 (5/8)", 50, 250, 30, 30, 10, "220 V monofásico"),
+        ("RMXYQ4AVL", 11.2, 3.03, "Ø9,5 (3/8)", "Ø15,9 (5/8)", 50, 250, 30, 30, 10, "220 V monofásico"),
+        ("RMXYQ5AVL", 14.0, 4.05, "Ø9,5 (3/8)", "Ø15,9 (5/8)", 70, 300, 30, 30, 15, "220 V monofásico"),
+        ("RXYMQ6BVM", 16.0, 4.51, "Ø9,5 (3/8)", "Ø19,1 (3/4)", 70, 300, 30, 30, 15, "220 V monofásico"),
+        ("RXYMQ8TTLT", 22.4, 6.00, "Ø9,5 (3/8)", "Ø19,1 (3/4)", 100, 300, 50, 40, 15, "220 V trifásico"),
+        ("RXYMQ10TTLT", 25.0, 7.50, "Ø9,5 (3/8)", "Ø22,2 (7/8)", 100, 300, 50, 40, 15, "220 V trifásico"),
+        ("RMXYQ8AYL", 22.4, 6.00, "Ø9,5 (3/8)", "Ø19,1 (3/4)", 100, 300, 50, 40, 15, "380 V trifásico"),
+        ("RMXYQ10AYL", 28.0, 7.20, "Ø9,5 (3/8)", "Ø22,2 (7/8)", 120, 300, 50, 40, 15, "380 V trifásico"),
+        ("RMXYQ12AYL", 33.5, 9.11, "Ø12,7 (1/2)", "Ø25,4 (1)", 120, 300, 50, 40, 15, "380 V trifásico"),
+    ]
+    obs_fit = ("Catálogo VRV FIT (CBRVRVFITQFV11D0530, 05/2023): especificações e 'Comprimento da tubulação de "
+               "refrigerante permitido'; após a 1ª derivação ≤ 40 m; proporção 50–130 %. Derivações REFNET "
+               "KHRP26A22T/33T/72T conforme o catálogo; a tabela de diâmetros entre derivações não está no catálogo.")
+    modelos_fit = [{
+        "modelo": m, "capacidade_kw": kw, "potencia_kw": pot, "tubo_liquido": liq, "tubo_succao": gas,
+        "observacao": f"{tensao}; desnível {acima} m com a UC acima",
+        "vrf": dados_vrf(total, maior, 40, abaixo, internas, [], {}),
+    } for (m, kw, pot, liq, gas, maior, total, acima, abaixo, internas, tensao) in fit]
+    campos = {"cap": (None, "(?i)Capacidade de resfriamento", "kW"), "pot": ("Resfriamento", "Consumo", "kW"),
+              "liq": ("Líquido", None, None), "gas": ("Gás", None, None)}
+    vrv6 = fichas.tabela_layout(texto_layout(baixar(URL_DAIKIN_VRV6)), r"^RXYQ\d+B", campos,
+                                rx_cabecalho=r"(?i)^\s*modelo\b")
+    obs_6 = ("Catálogo VRV 6: tubulação total até 1000 m, comprimento equivalente até 190 m, desnível até 110 m; "
+             "módulos combináveis até 78 HP; proporção 50–130 % (até 200 % com condições). O catálogo não traz o "
+             "maior comprimento real nem a tabela de diâmetros entre derivações: confira no Engineering Data.")
+    # Unidades internas VRV do mesmo catálogo. O cabeçalho dessas tabelas é apertado e o leitor às vezes
+    # desloca uma coluna: confere a capacidade lida com a classe do código (FXSQ40 → 4,5 kW) e descarta a
+    # linha que não bate (melhor faltar que vir errado).
+    classe_kw = {20: 2.2, 25: 2.8, 32: 3.6, 40: 4.5, 50: 5.6, 63: 7.1, 71: 8.0, 80: 9.0, 100: 11.2,
+                 125: 14.0, 140: 16.0, 200: 22.4, 250: 28.0}
+    campos_ui = {"cap": (None, "(?i)Capacidade de resfriamento", "kW"),
+                 "pot": ("(?i)Resfriamento", "(?i)Consumo", "kW"),
+                 "liq": ("(?i)Líquido", None, None), "gas": ("(?i)Gás", None, None)}
+    internas = fichas.tabela_layout(texto_layout(baixar(URL_DAIKIN_FIT)), r"^FX[A-Z]{2,4}\d{2,3}[A-Z0-9]*$",
+                                    campos_ui, rx_cabecalho=r"(?i)^\s*model(o)?\b")
+    def confere(nome, d):
+        cls = int(re.match(r"^FX[A-Z]+?(\d{2,3})", nome).group(1))
+        cap = fichas.primeiro_numero(d.get("cap"))
+        return cap and cls in classe_kw and abs(cap - classe_kw[cls]) <= 0.15 * classe_kw[cls]
+    modelos_ui = modelos_layout({k: d for k, d in internas.items() if confere(k, d)})
+    fams = [
+        {"fabricante": "Daikin", "linha": "VRV unidades internas (FX…)", "categoria": "VRF unidade interna",
+         "tipo": "evaporadora", "observacao": "Catálogo VRV FIT: especificações das unidades internas (cassete, "
+         "duto, teto, hi-wall, piso). Potência = consumo do ventilador.", "modelos": modelos_ui},
+        {"fabricante": "Daikin", "linha": "VRV FIT (Home & Office)", "categoria": "VRF", "tipo": "condensadora_vrf",
+         "observacao": obs_fit, "modelos": modelos_fit},
+        {"fabricante": "Daikin", "linha": "VRV 6 (RXYQ-B)", "categoria": "VRF", "tipo": "condensadora_vrf",
+         "observacao": obs_6, "vrf": dados_vrf(1000, 0, 0, 110, 0, [], {}), "modelos": modelos_layout(vrv6)},
+    ]
+    return fonte("daikin-vrv", "Daikin", "Catálogos brasileiros VRV FIT (05/2023) e VRV 6 (publicados por "
+                 "distribuidores: CentralAr e revenda Daikin)", URL_DAIKIN_FIT + " ; " + URL_DAIKIN_VRV6, fams)
+
+
+URL_MITSUBISHI = "https://www.gbcbrasil.org.br/wp-content/uploads/2019/08/Catalogo-VRF-City-Multi.pdf"
+
+
+def fonte_mitsubishi():
+    """Mitsubishi Electric City Multi: catálogo brasileiro (tabelas em linha: HP, modelo, kW, kW, consumo)."""
+    txt = open(texto_layout(baixar(URL_MITSUBISHI)), encoding="utf-8").read()
+    rx = re.compile(r"(?<!\S)(\d{1,2})\s+(PUMY|PUHY|PURY|PQHY|PQRY)-(E?P|HP|SP)\s+(\d{2,4})\s+"
+                    r"([A-Z0-9][A-Z0-9-]*)\s+([\d.,]+)\s+([\d.,]+)\s+([\d.,]+)")
+    linhas = {"PUMY": "City Multi S (PUMY, mini VRF)", "PUHY": "City Multi Y (PUHY, quente/frio)",
+              "PURY": "City Multi R2 (PURY, recuperação de calor)",
+              "PQHY": "City Multi WY (PQHY, condensação a água)", "PQRY": "City Multi WR2 (PQRY, água, recuperação)"}
+    grupos = {}
+    for l in txt.splitlines():
+        for m in rx.finditer(l):
+            modelo = f"{m.group(2)}-{m.group(3)}{m.group(4)}{m.group(5)}"
+            lista = grupos.setdefault(m.group(2), [])
+            if any(x["modelo"] == modelo for x in lista):
+                continue
+            lista.append({"modelo": modelo, "capacidade_kw": fichas.numero_misto(m.group(6)),
+                          "potencia_kw": fichas.numero_misto(m.group(8)), "observacao": f"{m.group(1)} HP"})
+    obs = ("Catálogo City Multi (Mitsubishi Electric, publicado pelo GBC Brasil, 2019): capacidade, consumo e "
+           "proporção 50–130 %. Os limites de tubulação vêm em desenhos no catálogo e a tabela de diâmetros no "
+           "manual técnico (Data Book): preencha no cadastro.")
+    fams = [{"fabricante": "Mitsubishi Electric", "linha": linhas[k], "categoria": "VRF",
+             "tipo": "condensadora_vrf", "observacao": obs, "modelos": v} for k, v in grupos.items()]
+    return fonte("mitsubishi-city-multi", "Mitsubishi Electric", "Catálogo VRF City Multi (Brasil, 2019)",
+                 URL_MITSUBISHI, fams)
+
+
+URL_FUJITSU = "https://www.generalww.com/shared/pdf-feur-support-ctlg-3ef046-2606e-vrf-03.pdf"
+
+
+def fonte_fujitsu():
+    """Fujitsu General AIRSTAGE: catálogo VRF 2026 (versão europeia, 50 Hz)."""
+    campos = {"cap": ("Cooling", None, None), "pot": ("Cooling", "Input power", None),
+              "liq": ("Liquid", None, None), "gas": ("Gas", None, None), "volt": ("Power source", None, None)}
+    lidos = fichas.tabela_layout(texto_layout(baixar(URL_FUJITSU)), r"^AJ[YH]\d{3}[A-Z]+$", campos,
+                                 rx_cabecalho=r"(?i)\bModel name\b")
+    obs = ("Catálogo AIRSTAGE VRF 2026 da Fujitsu General (modelos europeus, 50 Hz): no Brasil os códigos e "
+           "tensões podem ser outros — confira com o distribuidor. Limites e diâmetros entre derivações: manual "
+           "de projeto (Design & Technical Manual).")
+    serie = lambda n: {"KC": "J-IIS", "KF": "J-IIS", "KB": "J-IIS", "KE": "J-IIS/J-IIIL", "HA": "V-III",
+                       "LC": "J-IVL", "LB": "J-IVL", "LE": "J-IVL", "GA": "VR-II", "LA": "V-IV"}.get(
+                           re.sub(r"^AJ[YH]\d{3}([A-Z]{2}).*$", r"\1", n), "AIRSTAGE")
+    grupos = {}
+    for nome, d in lidos.items():
+        grupos.setdefault(serie(nome), {})[nome] = d
+    fams = [{"fabricante": "Fujitsu", "linha": f"AIRSTAGE {s} (Europa, 50 Hz)", "categoria": "VRF",
+             "tipo": "condensadora_vrf", "observacao": obs,
+             "modelos": modelos_layout(ls, lambda n, d: d.get("volt", ""))} for s, ls in grupos.items()]
+    return fonte("fujitsu-airstage", "Fujitsu", "AIRSTAGE VRF Catalogue 2026 (Fujitsu General Europe)",
+                 URL_FUJITSU, fams)
+
+
+def fonte_unidades_internas():
+    """Unidades internas VRF Midea (V6/V8, mesma família de evaporadoras) e Carrier Atom."""
+    fams = []
+    for url, padrao, fab, linha in (
+        (CARRIER + "2023/01/MProj_UTs-VFRs-Midea-Serie-V6-D-07-23-view.pdf", r"^MI2?-\d+", "Midea",
+         "VRF unidades internas (MI2)"),
+        (CARRIER + "2022/05/MProj_UTs-Midea-ATOM-2025-12_Rev.08_view.pdf", r"^40ATAQ\w+", "Carrier",
+         "Mini VRF Atom unidades internas"),
+    ):
+        lidos = fichas.fichas(baixar(url), padrao)
+        ms = []
+        for m in lidos:
+            # a coluna de conexões traz "líquido/gás" na mesma célula
+            partes = (m.get("liquido") or m.get("gas") or "").split("/Ø")
+            liq = tubo(partes[0]) if partes and partes[0] else ""
+            gas = tubo("Ø" + partes[1]) if len(partes) > 1 else ""
+            ms.append({"modelo": m["modelo"], "capacidade_kw": m["cap_kw"], "potencia_kw": 0.0,
+                       "tubo_liquido": liq, "tubo_succao": gas,
+                       "observacao": (f"aquecimento {m['pot_kw']:.1f} kW".replace(".", ",")
+                                      if m["pot_kw"] else "")})
+        fams.append({"fabricante": fab, "linha": linha, "categoria": "VRF unidade interna",
+                     "tipo": "evaporadora",
+                     "observacao": "Manual de projeto das unidades internas (Midea Carrier): capacidade nominal de "
+                                   "refrigeração e conexões. Potência do ventilador e vazão de ar: ver o manual.",
+                     "modelos": ms})
+    return fonte("midea-unidades-internas", "Midea / Carrier", "Manuais de projeto das unidades internas VRF "
+                 "Midea (série V6/V8) e Carrier Atom", CARRIER, fams)
+
+
+def fonte_fancoils():
+    """Fancoils Carrier 42BD (água gelada e expansão direta): catálogo técnico."""
+    txt = texto_layout(baixar(CARRIER + "2026/06/CT-Fan-Coil-42BD-B-08-26-view.pdf"))
+    campos = {"cap": (None, "Capacidade Declarada", "W"), "pot": ("Potência do Ventilador", None, "kW"),
+              "agua": ("Vazão de Água", None, None)}
+    lidos = fichas.tabela_layout(txt, r"^42BDA\d+$", campos, rx_cabecalho=r"(?i)^\s*modelo\b")
+    ag, dx = [], []
+    for nome, d in lidos.items():
+        w = fichas.primeiro_numero(d.get("cap"))
+        if not w:
+            continue
+        # a coluna diz "W", mas o número vem com ponto de milhar ("4.309" = 4309 W, lido como 4,309) ou
+        # já em kW ("3,24"): abaixo de 100 é kW, acima é W
+        kw = w / 1000 if w > 100 else w
+        item = {"modelo": nome, "capacidade_kw": round(kw, 3),
+                "potencia_kw": fichas.primeiro_numero(d.get("pot")) or 0.0, "observacao": ""}
+        if d.get("agua"):
+            item["vazao_agua_m3h"] = fichas.primeiro_numero(d["agua"])
+            ag.append(item)
+        else:
+            dx.append(item)
+    obs = "Catálogo técnico Fan Coil 42BD (08/2026): capacidade declarada, ventilador EC, filtragem G4+F8."
+    fams = [{"fabricante": "Carrier", "linha": "Fan Coil 42BD água gelada", "categoria": "Fancoil",
+             "tipo": "fancoil", "observacao": obs + " Vazão de água em m³/h.", "modelos": ag},
+            {"fabricante": "Carrier", "linha": "Fan Coil 42BD expansão direta", "categoria": "Fancoil",
+             "tipo": "evaporadora", "observacao": obs + " Unidade de expansão direta (split ou VRF).",
+             "modelos": dx}]
+    return fonte("carrier-fancoils", "Carrier", "Catálogo técnico Fan Coil 42BD", CARRIER, fams)
+
+
 # (id do arquivo, função que o monta)
 FONTES = [("inmetro-pbe", fonte_inmetro), ("midea-v8", fonte_midea_v8),
           ("midea-vcmax", fonte_midea_vcmax), ("midea-compactos", fonte_midea_compactos),
-          ("lg-multi-v5", fonte_lg), ("carrier-chillers", fonte_chillers_carrier)]
+          ("lg-multi-v5", fonte_lg), ("carrier-chillers", fonte_chillers_carrier),
+          ("samsung-dvm-s2", fonte_samsung), ("daikin-vrv", fonte_daikin),
+          ("mitsubishi-city-multi", fonte_mitsubishi), ("fujitsu-airstage", fonte_fujitsu),
+          ("midea-unidades-internas", fonte_unidades_internas), ("carrier-fancoils", fonte_fancoils)]
 
 
 def main():
@@ -357,6 +593,7 @@ def main():
         if args.so and id_ != args.so:
             continue
         dados = f()
+        dados["familias"] = [fa for fa in dados["familias"] if fa["modelos"]]  # leitor não achou nada
         n = sum(len(fa["modelos"]) for fa in dados["familias"])
         if n == 0:
             print(f"AVISO: {dados['fonte']['id']} sem modelos", file=sys.stderr)

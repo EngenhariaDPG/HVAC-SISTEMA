@@ -1,0 +1,785 @@
+{
+ "fonte": {
+  "id": "samsung-dvm-s2",
+  "fabricante": "Samsung",
+  "documento": "Technical Data Book DVM S2 for Latin America (R-410A, 60 Hz, HP)",
+  "url": "https://partnerhub.samsung.com/sfc/servlet.shepherd/document/download/0692y000009k3r6AAA",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Samsung",
+   "linha": "DVM S2 220 V trifásico (208–230 V)",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Technical Data Book DVM S2 Latin America (R-410A, 60 Hz): UC–UT mais distante ≤ 200 m real / 220 m equivalente; após a 1ª derivação ≤ 90 m (40 m sem as condições do TDB); total ≤ 1000 m; desnível ≤ 110 m; entre UTs ≤ 50 m. Proporção 50–130 %. Juntas Y por capacidade a jusante: MXJ-YA1509M (≤ 15 kW), YA2512M (≤ 40), YA2812M (≤ 45), YA2815M (≤ 70,3), YA3419M (≤ 98,4), YA4119M (≤ 135,2), YA4422M (acima). O TDB não traz a tabela de diâmetros entre derivações: preencha no cadastro.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1000,
+    "maior_max_m": 200,
+    "apos_primeira_max_m": 90,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 50,
+    "faixas": []
+   },
+   "modelos": [
+    {
+     "modelo": "AM080CXVAFH/AZ",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 4.28,
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM100CXVAFH/AZ",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 5.43,
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø22,22 (7/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM120CXVAFH/AZ",
+     "capacidade_kw": 33.6,
+     "potencia_kw": 7.22,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM140CXVAFH/AZ",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 8.7,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM160CXVAFH/AZ",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 10.23,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM180CXVAFH/AZ",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 9.69,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM200CXVAFH/AZ",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 11.07,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM220CXVAFH/AZ",
+     "capacidade_kw": 61.6,
+     "potencia_kw": 13.84,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM240CXVAFH/AZ",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 16.39,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM260CXVAFH/AZ",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 18.62,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM280CXVAFH/AZ",
+     "capacidade_kw": 78.6,
+     "potencia_kw": 17.45,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM300CXVAFH/AZ",
+     "capacidade_kw": 84.0,
+     "potencia_kw": 16.91,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM320CXVAFH/AZ",
+     "capacidade_kw": 89.6,
+     "potencia_kw": 18.29,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM340CXVAFH/AZ",
+     "capacidade_kw": 95.2,
+     "potencia_kw": 21.06,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM360CXVAFH/AZ",
+     "capacidade_kw": 100.8,
+     "potencia_kw": 23.61,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM380CXVAFH/AZ",
+     "capacidade_kw": 106.4,
+     "potencia_kw": 25.84,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM400CXVAFH/AZ",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 22.14,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM420CXVAFH/AZ",
+     "capacidade_kw": 117.6,
+     "potencia_kw": 24.91,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM440CXVAFH/AZ",
+     "capacidade_kw": 123.2,
+     "potencia_kw": 27.68,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM460CXVAFH/AZ",
+     "capacidade_kw": 128.8,
+     "potencia_kw": 30.23,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM480CXVAFH/AZ",
+     "capacidade_kw": 134.4,
+     "potencia_kw": 32.78,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM500CXVAFH/AZ",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 35.01,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM520CXVAFH/AZ",
+     "capacidade_kw": 145.6,
+     "potencia_kw": 37.24,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM540CXVAFH/AZ",
+     "capacidade_kw": 151.2,
+     "potencia_kw": 32.13,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM560CXVAFH/AZ",
+     "capacidade_kw": 156.8,
+     "potencia_kw": 34.9,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM580CXVAFH/AZ",
+     "capacidade_kw": 162.4,
+     "potencia_kw": 37.45,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM600CXVAFH/AZ",
+     "capacidade_kw": 168.0,
+     "potencia_kw": 40.0,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM620CXVAFH/AZ",
+     "capacidade_kw": 173.6,
+     "potencia_kw": 42.23,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM640CXVAFH/AZ",
+     "capacidade_kw": 179.2,
+     "potencia_kw": 44.46,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM660CXVAFH/AZ",
+     "capacidade_kw": 184.8,
+     "potencia_kw": 41.52,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM680CXVAFH/AZ",
+     "capacidade_kw": 190.4,
+     "potencia_kw": 44.07,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM700CXVAFH/AZ",
+     "capacidade_kw": 196.0,
+     "potencia_kw": 46.3,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM720CXVAFH/AZ",
+     "capacidade_kw": 201.6,
+     "potencia_kw": 48.85,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM740CXVAFH/AZ",
+     "capacidade_kw": 207.2,
+     "potencia_kw": 51.4,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM760CXVAFH/AZ",
+     "capacidade_kw": 212.8,
+     "potencia_kw": 53.63,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM780CXVAFH/AZ",
+     "capacidade_kw": 218.4,
+     "potencia_kw": 55.86,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM800CXVAFH/AZ",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 51.29,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM820CXVAFH/AZ",
+     "capacidade_kw": 229.6,
+     "potencia_kw": 53.84,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM840CXVAFH/AZ",
+     "capacidade_kw": 235.2,
+     "potencia_kw": 56.39,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM860CXVAFH/AZ",
+     "capacidade_kw": 240.8,
+     "potencia_kw": 58.62,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM880CXVAFH/AZ",
+     "capacidade_kw": 246.4,
+     "potencia_kw": 60.85,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM900CXVAFH/AZ",
+     "capacidade_kw": 252.0,
+     "potencia_kw": 63.08,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM920CXVAFH/AZ",
+     "capacidade_kw": 257.8,
+     "potencia_kw": 63.86,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM940CXVAFH/AZ",
+     "capacidade_kw": 263.4,
+     "potencia_kw": 66.09,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM960CXVAFH/AZ",
+     "capacidade_kw": 268.8,
+     "potencia_kw": 64.92,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM980CXVAFH/AZ",
+     "capacidade_kw": 274.4,
+     "potencia_kw": 67.47,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    }
+   ]
+  },
+  {
+   "fabricante": "Samsung",
+   "linha": "DVM S2 460 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Technical Data Book DVM S2 Latin America (R-410A, 60 Hz): UC–UT mais distante ≤ 200 m real / 220 m equivalente; após a 1ª derivação ≤ 90 m (40 m sem as condições do TDB); total ≤ 1000 m; desnível ≤ 110 m; entre UTs ≤ 50 m. Proporção 50–130 %. Juntas Y por capacidade a jusante: MXJ-YA1509M (≤ 15 kW), YA2512M (≤ 40), YA2812M (≤ 45), YA2815M (≤ 70,3), YA3419M (≤ 98,4), YA4119M (≤ 135,2), YA4422M (acima). O TDB não traz a tabela de diâmetros entre derivações: preencha no cadastro.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1000,
+    "maior_max_m": 200,
+    "apos_primeira_max_m": 90,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 50,
+    "faixas": []
+   },
+   "modelos": [
+    {
+     "modelo": "AM080CXVAJH/AZ",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 4.28,
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø19,05 (3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM100CXVAJH/AZ",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 5.43,
+     "tubo_liquido": "Ø9,52 (3/8)",
+     "tubo_succao": "Ø22,22 (7/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM120CXVAJH/AZ",
+     "capacidade_kw": 33.6,
+     "potencia_kw": 7.22,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM140CXVAJH/AZ",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 8.99,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM160CXVAJH/AZ",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 11.51,
+     "tubo_liquido": "Ø12,70 (1/2)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM180CXVAJH/AZ",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 9.69,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM200CXVAJH/AZ",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 11.07,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM220CXVAJH/AZ",
+     "capacidade_kw": 61.6,
+     "potencia_kw": 13.84,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø28,58 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM240CXVAJH/AZ",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 16.39,
+     "tubo_liquido": "Ø15,88 (5/8)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM260CXVAJH/AZ",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 18.62,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM280CXVAJH/AZ",
+     "capacidade_kw": 78.6,
+     "potencia_kw": 23.96,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM300CXVAJH/AZ",
+     "capacidade_kw": 84.0,
+     "potencia_kw": 23.01,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM320CXVAJH/AZ",
+     "capacidade_kw": 89.6,
+     "potencia_kw": 27.57,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM340CXVAJH/AZ",
+     "capacidade_kw": 95.2,
+     "potencia_kw": 31.73,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø34,92 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM360CXVAJH/AZ",
+     "capacidade_kw": 100.8,
+     "potencia_kw": 23.61,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM380CXVAJH/AZ",
+     "capacidade_kw": 106.4,
+     "potencia_kw": 25.84,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM400CXVAJH/AZ",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 23.53,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM420CXVAJH/AZ",
+     "capacidade_kw": 117.6,
+     "potencia_kw": 24.91,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM440CXVAJH/AZ",
+     "capacidade_kw": 123.2,
+     "potencia_kw": 27.68,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM460CXVAJH/AZ",
+     "capacidade_kw": 128.8,
+     "potencia_kw": 30.23,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM480CXVAJH/AZ",
+     "capacidade_kw": 134.4,
+     "potencia_kw": 32.78,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM500CXVAJH/AZ",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 35.01,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM520CXVAJH/AZ",
+     "capacidade_kw": 145.6,
+     "potencia_kw": 37.24,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM540CXVAJH/AZ",
+     "capacidade_kw": 151.2,
+     "potencia_kw": 32.13,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM560CXVAJH/AZ",
+     "capacidade_kw": 156.8,
+     "potencia_kw": 34.9,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM580CXVAJH/AZ",
+     "capacidade_kw": 162.4,
+     "potencia_kw": 37.45,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM600CXVAJH/AZ",
+     "capacidade_kw": 168.0,
+     "potencia_kw": 40.0,
+     "tubo_liquido": "Ø19,05 (3/4)",
+     "tubo_succao": "Ø41,28 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM620CXVAJH/AZ",
+     "capacidade_kw": 173.6,
+     "potencia_kw": 42.23,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM640CXVAJH/AZ",
+     "capacidade_kw": 179.2,
+     "potencia_kw": 44.46,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM660CXVAJH/AZ",
+     "capacidade_kw": 184.8,
+     "potencia_kw": 42.15,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM680CXVAJH/AZ",
+     "capacidade_kw": 190.4,
+     "potencia_kw": 44.07,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM700CXVAJH/AZ",
+     "capacidade_kw": 196.0,
+     "potencia_kw": 46.3,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM720CXVAJH/AZ",
+     "capacidade_kw": 201.6,
+     "potencia_kw": 48.85,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM740CXVAJH/AZ",
+     "capacidade_kw": 207.2,
+     "potencia_kw": 51.4,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM760CXVAJH/AZ",
+     "capacidade_kw": 212.8,
+     "potencia_kw": 53.63,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM780CXVAJH/AZ",
+     "capacidade_kw": 218.4,
+     "potencia_kw": 55.86,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM800CXVAJH/AZ",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 51.29,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM820CXVAJH/AZ",
+     "capacidade_kw": 229.6,
+     "potencia_kw": 53.84,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM840CXVAJH/AZ",
+     "capacidade_kw": 235.2,
+     "potencia_kw": 56.39,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM860CXVAJH/AZ",
+     "capacidade_kw": 240.8,
+     "potencia_kw": 58.62,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM880CXVAJH/AZ",
+     "capacidade_kw": 246.4,
+     "potencia_kw": 60.85,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM900CXVAJH/AZ",
+     "capacidade_kw": 252.0,
+     "potencia_kw": 63.08,
+     "tubo_liquido": "Ø22,22 (7/8)",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM920CXVAJH/AZ",
+     "capacidade_kw": 257.8,
+     "potencia_kw": 65.14,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM940CXVAJH/AZ",
+     "capacidade_kw": 263.4,
+     "potencia_kw": 67.37,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM960CXVAJH/AZ",
+     "capacidade_kw": 268.8,
+     "potencia_kw": 64.92,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "AM980CXVAJH/AZ",
+     "capacidade_kw": 274.4,
+     "potencia_kw": 67.47,
+     "tubo_liquido": "Ø25,40",
+     "tubo_succao": "Ø53,98 (2-1/8)",
+     "observacao": ""
+    }
+   ]
+  }
+ ]
+}

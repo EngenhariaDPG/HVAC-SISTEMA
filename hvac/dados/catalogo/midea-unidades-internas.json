@@ -1,0 +1,308 @@
+{
+ "fonte": {
+  "id": "midea-unidades-internas",
+  "fabricante": "Midea / Carrier",
+  "documento": "Manuais de projeto das unidades internas VRF Midea (série V6/V8) e Carrier Atom",
+  "url": "https://carrierdobrasil.com.br/wp-content/uploads/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Midea",
+   "linha": "VRF unidades internas (MI2)",
+   "categoria": "VRF unidade interna",
+   "tipo": "evaporadora",
+   "observacao": "Manual de projeto das unidades internas (Midea Carrier): capacidade nominal de refrigeração e conexões. Potência do ventilador e vazão de ar: ver o manual.",
+   "modelos": [
+    {
+     "modelo": "MI2-22T2DHN1(A)",
+     "capacidade_kw": 2.2,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 2,6 kW"
+    },
+    {
+     "modelo": "MI2-28T2DHN1(A)",
+     "capacidade_kw": 2.8,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 3,2 kW"
+    },
+    {
+     "modelo": "MI2-36T2DHN1(A)",
+     "capacidade_kw": 3.6,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 4,0 kW"
+    },
+    {
+     "modelo": "MI2-45T2DHN1(A)",
+     "capacidade_kw": 4.5,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 5,0 kW"
+    },
+    {
+     "modelo": "MI2-56T2DHN1(A)",
+     "capacidade_kw": 5.6,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 6,3 kW"
+    },
+    {
+     "modelo": "MI2-71T2DHN1(A)",
+     "capacidade_kw": 7.1,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 8,0 kW"
+    },
+    {
+     "modelo": "MI2-90T2DHN1(A)",
+     "capacidade_kw": 9.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 10,0 kW"
+    },
+    {
+     "modelo": "MI2-112T2DHN1(A)",
+     "capacidade_kw": 11.2,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 12,5 kW"
+    },
+    {
+     "modelo": "MI2-140T2DHN1(A)",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 15,5 kW"
+    },
+    {
+     "modelo": "MI2-160T2DHN1(A)",
+     "capacidade_kw": 16.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 18,0 kW"
+    },
+    {
+     "modelo": "MI2-71T1DHN1",
+     "capacidade_kw": 7.1,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 8,0 kW"
+    },
+    {
+     "modelo": "MI2-80T1DHN1",
+     "capacidade_kw": 8.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 9,0 kW"
+    },
+    {
+     "modelo": "MI2-90T1DHN1",
+     "capacidade_kw": 9.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 10,0 kW"
+    },
+    {
+     "modelo": "MI2-112T1DHN1",
+     "capacidade_kw": 11.2,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 12,5 kW"
+    },
+    {
+     "modelo": "MI2-140T1DHN1",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 16,0 kW"
+    },
+    {
+     "modelo": "MI2-160T1DHN1",
+     "capacidade_kw": 16.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 17,0 kW"
+    },
+    {
+     "modelo": "MI2-200T1DHN1",
+     "capacidade_kw": 20.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø22,2 (7/8)",
+     "observacao": "aquecimento 22,5 kW"
+    },
+    {
+     "modelo": "MI2-250T1DHN1",
+     "capacidade_kw": 25.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø22,2 (7/8)",
+     "observacao": "aquecimento 26,0 kW"
+    },
+    {
+     "modelo": "MI2-280T1DHN1",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø22,2 (7/8)",
+     "observacao": "aquecimento 31,5 kW"
+    },
+    {
+     "modelo": "MI2-400T1DHN1",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": "aquecimento 45,0 kW"
+    },
+    {
+     "modelo": "MI2-450T1DHN1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": "aquecimento 56,0 kW"
+    },
+    {
+     "modelo": "MI2-560T1DHN1",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": "aquecimento 63,0 kW"
+    },
+    {
+     "modelo": "MI2-125FADHN1",
+     "capacidade_kw": 12.5,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 10,5 kW"
+    },
+    {
+     "modelo": "MI2-140FADHN1",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø9,53 (3/8)",
+     "tubo_succao": "Ø15,9 (5/8)",
+     "observacao": "aquecimento 12,0 kW"
+    },
+    {
+     "modelo": "MI2-200FADHN1",
+     "capacidade_kw": 20.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø22,2 (7/8)",
+     "observacao": "aquecimento 12,8 kW"
+    },
+    {
+     "modelo": "MI2-250FADHN1",
+     "capacidade_kw": 25.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø22,2 (7/8)",
+     "observacao": "aquecimento 16,0 kW"
+    },
+    {
+     "modelo": "MI2-450FADHN1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": "aquecimento 28,0 kW"
+    },
+    {
+     "modelo": "MI2-36DLDHN1",
+     "capacidade_kw": 3.6,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 4,0 kW"
+    },
+    {
+     "modelo": "MI2-45DLDHN1",
+     "capacidade_kw": 4.5,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 5,0 kW"
+    },
+    {
+     "modelo": "MI2-56DLDHN1",
+     "capacidade_kw": 5.6,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "Ø6,35 (1/4)",
+     "tubo_succao": "Ø12,7 (1/2)",
+     "observacao": "aquecimento 6,3 kW"
+    },
+    {
+     "modelo": "MI2-71DLDHN1",
+     "capacidade_kw": 7.1,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 8,0 kW"
+    },
+    {
+     "modelo": "MI2-80DLDHN1",
+     "capacidade_kw": 8.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 9,0 kW"
+    },
+    {
+     "modelo": "MI2-90DLDHN1",
+     "capacidade_kw": 9.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 10,0 kW"
+    },
+    {
+     "modelo": "MI2-112DLDHN1",
+     "capacidade_kw": 11.2,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 12,5 kW"
+    },
+    {
+     "modelo": "MI2-140DLDHN1",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 15,0 kW"
+    },
+    {
+     "modelo": "MI2-160DLDHN1",
+     "capacidade_kw": 16.0,
+     "potencia_kw": 0.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "aquecimento 18,0 kW"
+    }
+   ]
+  }
+ ]
+}
