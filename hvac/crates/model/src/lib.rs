@@ -15,6 +15,7 @@ mod ambiente;
 mod cadastro;
 mod central;
 mod distribuicao;
+mod escala;
 mod especiais;
 mod folhas;
 mod projeto;

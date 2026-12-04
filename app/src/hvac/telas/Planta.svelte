@@ -8,7 +8,8 @@
      Roda do mouse = zoom; botão do meio ou direito = arrastar a vista; Shift = ortogonal. -->
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { estado, alterar, ambiente as ambientePorId, selecionarAmbiente, selecionarTrecho, type Ferramenta } from '../estado.svelte';
+  import { estado, alterar, ambiente as ambientePorId, selecionarAmbiente, selecionarTrecho, escalarPlanta, definirNorte, unidadeDaPlanta, UNIDADES_DESENHO, type Ferramenta } from '../estado.svelte';
+  import { br, lerNumero } from '../formato';
   import { IndicePontos, aoMilimetro, dentro, distancia, enquadrar, ortogonal, paraMundo, paraTela, paredeMaisProxima, zoom, type Pt, type Vista } from '../planta/desenho';
   import { desenhar } from '../planta/render';
   import NovaAbertura from '../planta/NovaAbertura.svelte';
@@ -30,6 +31,8 @@
   let arrasto = $state<{ id: number; indice: number; contorno: Pt[] } | null>(null);
   let pan: { x: number; y: number; vista: Vista } | null = null;
   let abertura = $state<{ ambiente: Ambiente; parede: number; t0: number; t1: number; tipo: 'janela' | 'porta' } | null>(null);
+  /** Medida feita com a ferramenta Medir, à espera da distância real (calibrar a escala). */
+  let medida = $state<{ medido: number; real: number | null; desenho: boolean } | null>(null);
   let aberturaPronta = $state<{ ambiente: Ambiente; parede: number; posicao: number; largura: number; tipo: 'janela' | 'porta' } | null>(null);
 
   const projeto = $derived(estado.painel!.projeto);
@@ -171,6 +174,57 @@
     abertura = null;
   }
 
+  /** Medir e Norte: o primeiro clique marca a base, o segundo termina. */
+  async function clicarDoisPontos(p: Pt) {
+    if (!rascunho.length) {
+      rascunho = [p];
+      return;
+    }
+    const [a] = rascunho;
+    rascunho = [];
+    if (distancia(a, p) < 1e-6) return;
+    if (ferramenta === 'medir') {
+      const temDesenho = projeto.ambientes.some((x) => x.contorno.length >= 3);
+      medida = { medido: distancia(a, p), real: null, desenho: temDesenho };
+    } else {
+      // norte: ângulo da direção clicada a partir do "para cima" da planta, no sentido horário
+      await definirNorte((Math.atan2(p.x - a.x, p.y - a.y) * 180) / Math.PI);
+      estado.ferramenta = 'selecionar';
+    }
+  }
+
+  /** Aplica a distância real digitada: fator = real ÷ medida. */
+  async function aplicarMedida() {
+    if (!medida || !medida.real || medida.real <= 0) return;
+    const { medido, real, desenho } = medida;
+    medida = null;
+    estado.conferirEscala = false;
+    await escalarPlanta(real / medido, desenho);
+    estado.ferramenta = 'selecionar';
+  }
+
+  // tamanho do desenho importado (para o aviso de conferir a escala)
+  const extensao = $derived.by(() => {
+    const l = estado.planta?.linhas;
+    if (!l?.length) return null;
+    let [x0, y0, x1, y1] = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const [a, b, c, d] of l) {
+      x0 = Math.min(x0, a, c);
+      x1 = Math.max(x1, a, c);
+      y0 = Math.min(y0, b, d);
+      y1 = Math.max(y1, b, d);
+    }
+    return { largura: x1 - x0, altura: y1 - y0 };
+  });
+  const unidade = $derived(unidadeDaPlanta(projeto.planta?.fator_para_metro));
+
+  /** Troca a unidade em que o DXF foi lido (fator = unidade nova ÷ unidade lida). */
+  function trocarUnidade(nova: number) {
+    const atual = projeto.planta?.fator_para_metro || 1;
+    estado.conferirEscala = false;
+    escalarPlanta(nova / atual);
+  }
+
   function selecionarEm(p: Pt) {
     // o menor ambiente que contém o ponto (salas dentro de áreas grandes)
     const sob = projeto.ambientes.filter((a) => a.contorno.length >= 3 && dentro(a.contorno, p));
@@ -202,6 +256,7 @@
       return clicarContorno(p);
     }
     if (ferramenta === 'janela' || ferramenta === 'porta') return clicarAbertura(p);
+    if (ferramenta === 'medir' || ferramenta === 'norte') return clicarDoisPontos(p);
     // selecionar: perto de um canto do selecionado começa o arrasto do canto
     const a = selecionadoComContorno();
     if (a) {
@@ -256,6 +311,10 @@
 
   function teclado(e: KeyboardEvent) {
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
+    if (e.key === 'Escape' && medida) {
+      medida = null;
+      return;
+    }
     if (e.key === 'Escape') {
       // Esc com nada em andamento tira a seleção
       if (!rascunho.length && !abertura && redesenhar === null) selecionarAmbiente(null);
@@ -269,6 +328,8 @@
     else if (e.key.toLowerCase() === 'v' && !e.ctrlKey) escolher('selecionar');
     else if (e.key.toLowerCase() === 'f' && !e.ctrlKey) enquadrarTudo();
     else if (e.key.toLowerCase() === 'd' && !e.ctrlKey) escolher('duto');
+    else if (e.key.toLowerCase() === 'm' && !e.ctrlKey) escolher('medir');
+    else if (e.key.toLowerCase() === 'n' && !e.ctrlKey) escolher('norte');
   }
 
   function toastRede() {
@@ -294,6 +355,16 @@
     }
   });
 
+  // a planta de fundo chegou (abriu o programa, importou, mudou a escala): enquadra
+  let plantaEnquadrada: unknown = null;
+  $effect(() => {
+    const pl = estado.planta;
+    if (pl && pl !== plantaEnquadrada) {
+      plantaEnquadrada = pl;
+      setTimeout(enquadrarTudo, 0);
+    }
+  });
+
   // pedidos de fora (faixa, Propriedades, árvore): enquadrar ou redesenhar um contorno
   let ultimoPedido = 0;
   $effect(() => {
@@ -314,6 +385,10 @@
   const dica = $derived(
     ferramenta === 'contorno'
       ? `Clique os cantos${redesenhar !== null ? ' do novo contorno' : ''}. Enter ou clique no primeiro canto fecha; Backspace apaga o último; Shift trava na horizontal/vertical; Esc cancela.`
+      : ferramenta === 'medir'
+        ? rascunho.length ? `Clique o fim da medida (${br(cursor ? distancia(rascunho[0], cursor) : 0, 3)} m no desenho). Esc cancela.` : 'Clique o começo de uma medida conhecida (uma porta, uma parede cotada). O cursor atrai às pontas das linhas.'
+      : ferramenta === 'norte'
+        ? rascunho.length ? 'Clique na direção do norte (a seta do norte da planta do arquiteto, por exemplo). Esc cancela.' : 'Clique a base da seta do norte da planta.'
       : ferramenta === 'selecionar'
         ? 'Clique num ambiente para selecionar; arraste os cantos do selecionado para editar.'
         : ferramenta === 'duto'
@@ -338,8 +413,38 @@
         onwheel={roda}
         oncontextmenu={(e) => e.preventDefault()}
       ></canvas>
-      {#if cursor}<span class="pointer-events-none absolute top-2 right-3 font-mono t-legenda text-texto-3">x {cursor.x.toFixed(3)} · y {cursor.y.toFixed(3)} m</span>{/if}
+      {#if cursor}<span class="pointer-events-none absolute right-3 bottom-2 font-mono t-legenda text-texto-3">x {cursor.x.toFixed(3)} · y {cursor.y.toFixed(3)} m</span>{/if}
       <div class="pointer-events-none absolute bottom-2 left-1/2 -translate-x-1/2 rounded-[2px] bg-superficie/90 px-3 py-1 t-legenda text-texto-2">{dica}</div>
+      {#if estado.conferirEscala && projeto.planta && extensao}
+        <div class="card absolute top-3 left-1/2 flex -translate-x-1/2 items-center gap-3 px-4 py-2 t-texto">
+          <span>
+            Planta lida em <b>{unidade?.[0] ?? 'unidade desconhecida'}</b>: o desenho tem {br(extensao.largura, 1)} × {br(extensao.altura, 1)} m. As medidas batem?
+          </span>
+          <select class="input h-7 w-36" value={unidade?.[1] ?? ''} onchange={(e) => trocarUnidade(Number(e.currentTarget.value))} title="A unidade em que o desenho foi feito">
+            {#each UNIDADES_DESENHO as [nome, f]}<option value={f}>{nome}</option>{/each}
+          </select>
+          <button class="btn btn-sm" onclick={() => (estado.ferramenta = 'medir')}>Medir uma distância conhecida</button>
+          <button class="btn btn-sm btn-primario" onclick={() => (estado.conferirEscala = false)}>Está certa</button>
+        </div>
+      {/if}
+      {#if medida}
+        <form class="card absolute top-4 left-4 flex w-96 flex-col gap-2 p-3" onsubmit={(e) => { e.preventDefault(); aplicarMedida(); }}>
+          <span class="t-cartao font-semibold">Calibrar a escala</span>
+          <p class="t-texto text-texto-2">No desenho, essa medida tem <b>{br(medida.medido, 3)} m</b>. Quanto ela mede de verdade?</p>
+          <!-- campo simples: o botão Aplicar liga enquanto se digita (vírgula ou ponto) -->
+          <label>
+            <span class="rotulo">Distância real (m)</span>
+            <!-- svelte-ignore a11y_autofocus -->
+            <input class="input text-right" inputmode="decimal" autofocus placeholder="ex.: 0,80" oninput={(e) => medida && (medida.real = lerNumero(e.currentTarget.value))} />
+          </label>
+          {#if medida.real}<p class="t-legenda text-texto-3">Tudo fica {br(medida.real / medida.medido, 4)} vezes maior.</p>{/if}
+          <label class="flex items-center gap-2 t-texto"><input type="checkbox" bind:checked={medida.desenho} /> Também os ambientes e dutos já desenhados sobre a planta</label>
+          <div class="flex justify-end gap-2">
+            <button type="button" class="btn btn-sm" onclick={() => (medida = null)}>Cancelar</button>
+            <button class="btn btn-sm btn-primario" disabled={!medida.real}>Aplicar</button>
+          </div>
+        </form>
+      {/if}
       {#if nomeNovo}
         <form class="card absolute top-4 left-4 flex w-80 flex-col gap-2 p-3" onsubmit={(e) => { e.preventDefault(); criarAmbiente(); }}>
           <span class="rotulo">Nome do ambiente</span>

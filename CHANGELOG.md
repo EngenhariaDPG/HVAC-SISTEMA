@@ -9,6 +9,12 @@
   direita, com o resumo do cálculo; tabelas e alertas embaixo, com altura ajustável.
 - Seleção única: clicar num ambiente na planta, no Navegador, numa tabela ou num alerta mostra o mesmo ambiente.
 - Ambiente novo começa como escritório (antes vinha "supermercado de alto padrão") e depois segue o tipo do último.
+- Escala da planta: ao importar o DXF, aviso com a unidade em que ele foi lido e o tamanho do desenho, para trocar a
+  unidade (mm, cm, m, polegada, pé) ou medir uma distância conhecida e digitar o valor real (Calibrar escala, tecla M).
+  Ambientes e dutos já desenhados sobre a planta podem mudar junto.
+- Norte: ferramenta Alinhar norte (tecla N), clicando a base e a ponta da seta do norte da planta, e o ângulo na
+  própria faixa.
+- Linhas do DXF mais visíveis; "-0,00" não aparece mais nos totais.
 - `enghvac servir`: o núcleo por HTTP para abrir as telas no navegador durante o desenvolvimento.
 
 ## Eng HVAC 0.11.1 — 2026-11-29

@@ -1065,6 +1065,16 @@ id: number, };
 
 export type HvacEnergyplus = Record<symbol, never>;
 
+export type HvacEscalarPlanta = { 
+/**
+ * Fator (maior que zero).
+ */
+fator: number, 
+/**
+ * Escalar também ambientes, aberturas, dutos e linhas frigorígenas.
+ */
+desenho: boolean, };
+
 export type HvacEscolherEquipamento = { 
 /**
  * Ambiente.
@@ -1904,7 +1914,12 @@ camadas: Array<string>,
 /**
  * Camadas escondidas pelo usuário.
  */
-camadas_ocultas: Array<string>, };
+camadas_ocultas: Array<string>, 
+/**
+ * Metros por unidade do desenho original (0,001 = desenhado em milímetros). Mostra ao usuário
+ * em que unidade o DXF foi lido; muda quando ele corrige a escala.
+ */
+fator_para_metro: number, };
 
 export type Ponto = { 
 /**
@@ -3154,6 +3169,7 @@ export interface Comandos {
   hvac_distribuicoes_ar: { entrada: HvacDistribuicoesAr; saida: Array<OpcaoDistribuicao> };
   hvac_duplicar_ambiente: { entrada: HvacDuplicarAmbiente; saida: Painel };
   hvac_energyplus: { entrada: HvacEnergyplus; saida: string | null };
+  hvac_escalar_planta: { entrada: HvacEscalarPlanta; saida: Painel };
   hvac_escolher_equipamento: { entrada: HvacEscolherEquipamento; saida: Painel };
   hvac_excluir_abertura: { entrada: HvacExcluirAbertura; saida: Painel };
   hvac_excluir_agua_gelada: { entrada: HvacExcluirAguaGelada; saida: Painel };

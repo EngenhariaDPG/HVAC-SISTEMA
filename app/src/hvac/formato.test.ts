@@ -22,3 +22,10 @@ describe('formato do Eng HVAC', () => {
     expect(new Set(HORAS).size).toBe(24);
   });
 });
+
+describe('br sem zero negativo', () => {
+  it('-0,001 com duas casas vira 0,00', () => {
+    expect(br(-0.001, 2)).toBe('0,00');
+    expect(br(-1.5, 1)).toBe('-1,5');
+  });
+});

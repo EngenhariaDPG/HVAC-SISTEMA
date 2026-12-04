@@ -14,12 +14,14 @@
     abrirVista,
     abrirInferior,
     pedirPlanta,
+    definirNorte,
     type Aba,
     type Ferramenta,
     type Vista,
     type AbaInferior,
   } from '../estado.svelte';
   import { br } from '../formato';
+  import CampoNumero from '../ui/CampoNumero.svelte';
 
   let { importarIfc }: { importarIfc: () => void } = $props();
 
@@ -73,7 +75,16 @@
       case 'arquitetura':
         return [
           { nome: 'Desenhar', botoes: [ferramenta('selecionar', 'Selecionar', 'V'), ferramenta('contorno', 'Ambiente', 'C'), ferramenta('janela', 'Janela', 'J'), ferramenta('porta', 'Porta', 'P')] },
-          { nome: 'Vista', botoes: [planta, { texto: 'Enquadrar', dica: 'Tecla F', acao: () => pedirPlanta({ tipo: 'enquadrar' }) }, { texto: 'Importar DXF', acao: importarDxf }, { texto: 'Remover DXF', desligado: !p?.projeto.planta, acao: () => alterar('hvac_remover_planta', {}) }] },
+          { nome: 'Vista', botoes: [planta, { texto: 'Enquadrar', dica: 'Tecla F', acao: () => pedirPlanta({ tipo: 'enquadrar' }) }] },
+          {
+            nome: 'Planta DXF',
+            botoes: [
+              { texto: 'Importar', dica: 'No AutoCAD: Salvar como → DXF', acao: importarDxf },
+              { ...ferramenta('medir', 'Calibrar escala', 'M'), dica: 'Meça uma distância conhecida na planta e digite o valor real (tecla M)', desligado: !p?.projeto.planta },
+              { texto: 'Remover', desligado: !p?.projeto.planta, acao: () => alterar('hvac_remover_planta', {}) },
+            ],
+          },
+          { nome: 'Orientação', botoes: [{ ...ferramenta('norte', 'Alinhar norte', 'N'), dica: 'Clique a base e a ponta da seta do norte da planta (tecla N)' }] },
           { nome: 'Tabelas', botoes: [tabela('ambientes', 'Ambientes')] },
         ];
       case 'carga':
@@ -159,6 +170,12 @@
         <span class="text-center t-legenda text-texto-3">{g.nome}</span>
       </div>
     {/each}
+    {#if estado.aba === 'arquitetura' && p}
+      <label class="flex flex-col justify-between px-2 pt-1.5 pb-0.5" title="Graus a partir do 'para cima' da planta, no sentido horário">
+        <CampoNumero valor={p.projeto.norte_graus} casas={1} classe="h-7 w-20" aoMudar={(v) => v !== null && definirNorte(v)} />
+        <span class="text-center t-legenda text-texto-3">Norte (°)</span>
+      </label>
+    {/if}
     {#if estado.aba === 'dutos'}
       <!-- a rede onde a ferramenta Duto desenha -->
       <label class="flex flex-col justify-between px-2 pt-1.5 pb-0.5">
