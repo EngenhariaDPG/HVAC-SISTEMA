@@ -1,0 +1,17 @@
+[package]
+name = "hvac-catalogo"
+version = "0.13.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Eng HVAC — catálogo de fabricantes (dados públicos: PBE/Inmetro e manuais de projeto), para copiar para o cadastro do usuário"
+
+[dependencies]
+hvac-model.workspace = true
+hvac-units.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ts-rs.workspace = true
+
+[lints]
+workspace = true

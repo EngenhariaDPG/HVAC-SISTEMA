@@ -1,0 +1,1499 @@
+{
+ "fonte": {
+  "id": "midea-v8",
+  "fabricante": "Midea",
+  "documento": "Manuais de projeto das unidades centrais Midea V8 220 V, V8 380 V e V8S (Midea Carrier)",
+  "url": "https://carrierdobrasil.com.br/wp-content/uploads/2024/08/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Midea",
+   "linha": "VRF V8 380 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-4.4: total ≤ 1100 m (com os principais internos em dobro); UT mais distante ≤ 220 m real / 260 m equivalente; após a 1ª derivação ≤ 40 m (até 120 m nas condições do requisito 3); desnível UC–UT ≤ 110 m; entre UTs ≤ 40 m. Proporção de combinação 50–130 %. Linha principal (L1) pela Tabela 3-4.5.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1100,
+    "maior_max_m": 220,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 40,
+    "faixas": [
+     {
+      "ate_kcal_h": 14448.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 28380.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "FQZHN-02D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 40420.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 110.0
+     },
+     {
+      "ate_kcal_h": 61060.0,
+      "liquido": "Ø15,9 (5/8)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 170.0
+     },
+     {
+      "ate_kcal_h": 89440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø31,8 (1-1/4)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 132440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø38,1 (1-1/2)",
+      "derivacao": "FQZHN-04D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 163400.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 202100.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø44,5 (1-3/4)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 215000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 260064.0,
+      "liquido": "Ø25,4 (1)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 520.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø28,6 (1-1/8)",
+      "gas": "Ø54,0 (2-1/8)",
+      "derivacao": "FQZHN-07D",
+      "carga_g_m": 680.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MV8-252WV2GN1M",
+     "capacidade_kw": 25.2,
+     "potencia_kw": 4.79,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-280WV2GN1M",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 5.74,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-335WV2GN1M",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 6.98,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-400WV2GN1M",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 8.64,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-450WV2GN1M",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 10.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-500WV2GN1M",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 11.63,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-560WV2GN1M",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 13.53,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-615WV2GN1M",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 15.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-670WV2GN1M",
+     "capacidade_kw": 67.0,
+     "potencia_kw": 16.58,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-730WV2GN1M",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 19.01,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-785WV2GN1M",
+     "capacidade_kw": 78.5,
+     "potencia_kw": 22.95,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-850WV2GN1M",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 25.15,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-900WV2GN1M",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 27.86,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-950WV2GN1M",
+     "capacidade_kw": 95.2,
+     "potencia_kw": 30.22,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1010WV2GN1M",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 33.11,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1060WV2GN1M",
+     "capacidade_kw": 106.0,
+     "potencia_kw": 35.81,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1120WV2GN1M",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 39.16,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø34,9 (1-3/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1170WV2GN1M",
+     "capacidade_kw": 117.0,
+     "potencia_kw": 28.19,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1230WV2GN1M",
+     "capacidade_kw": 123.0,
+     "potencia_kw": 30.0,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1285WV2GN1M",
+     "capacidade_kw": 128.5,
+     "potencia_kw": 31.57,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1340WV2GN1M",
+     "capacidade_kw": 134.0,
+     "potencia_kw": 33.17,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1410WV2GN1M",
+     "capacidade_kw": 141.0,
+     "potencia_kw": 41.84,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1460WV2GN1M",
+     "capacidade_kw": 146.0,
+     "potencia_kw": 43.07,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1515WV2GN1M",
+     "capacidade_kw": 151.5,
+     "potencia_kw": 42.92,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1570WV2GN1M",
+     "capacidade_kw": 157.0,
+     "potencia_kw": 50.34,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1625WV2GN1M",
+     "capacidade_kw": 162.5,
+     "potencia_kw": 48.08,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1680WV2GN1M",
+     "capacidade_kw": 168.0,
+     "potencia_kw": 49.7,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1735WV2GN1M",
+     "capacidade_kw": 173.5,
+     "potencia_kw": 54.22,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1790WV2GN1M",
+     "capacidade_kw": 179.0,
+     "potencia_kw": 55.76,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1850WV2GN1M",
+     "capacidade_kw": 185.2,
+     "potencia_kw": 58.06,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1910WV2GN1M",
+     "capacidade_kw": 191.0,
+     "potencia_kw": 61.02,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1960WV2GN1M",
+     "capacidade_kw": 196.2,
+     "potencia_kw": 63.29,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2020WV2GN1M",
+     "capacidade_kw": 202.0,
+     "potencia_kw": 66.23,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2070WV2GN1M",
+     "capacidade_kw": 207.0,
+     "potencia_kw": 69.0,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2130WV2GN1M",
+     "capacidade_kw": 213.0,
+     "potencia_kw": 72.2,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2180WV2GN1M",
+     "capacidade_kw": 218.0,
+     "potencia_kw": 74.91,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2240WV2GN1M",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 78.32,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2295WV2GN1M",
+     "capacidade_kw": 229.5,
+     "potencia_kw": 64.65,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2350WV2GN1M",
+     "capacidade_kw": 235.0,
+     "potencia_kw": 66.38,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2405WV2GN1M",
+     "capacidade_kw": 240.5,
+     "potencia_kw": 70.74,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2640WV2GN1M",
+     "capacidade_kw": 246.0,
+     "potencia_kw": 72.35,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2520WV2GN1M",
+     "capacidade_kw": 252.0,
+     "potencia_kw": 78.02,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2580WV2GN1M",
+     "capacidade_kw": 258.0,
+     "potencia_kw": 79.88,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2635WV2GN1M",
+     "capacidade_kw": 263.5,
+     "potencia_kw": 81.08,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2690WV2GN1M",
+     "capacidade_kw": 269.0,
+     "potencia_kw": 82.77,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2745WV2GN1M",
+     "capacidade_kw": 274.5,
+     "potencia_kw": 87.42,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2805WV2GN1M",
+     "capacidade_kw": 280.5,
+     "potencia_kw": 89.33,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2855WV2GN1M",
+     "capacidade_kw": 285.5,
+     "potencia_kw": 93.61,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2920WV2GN1M",
+     "capacidade_kw": 292.0,
+     "potencia_kw": 94.19,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2970WV2GN1M",
+     "capacidade_kw": 297.2,
+     "potencia_kw": 96.49,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3030WV2GN1M",
+     "capacidade_kw": 303.0,
+     "potencia_kw": 99.34,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3080WV2GN1M",
+     "capacidade_kw": 308.0,
+     "potencia_kw": 101.99,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3140WV2GN1M",
+     "capacidade_kw": 314.0,
+     "potencia_kw": 105.37,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3190WV2GN1M",
+     "capacidade_kw": 319.0,
+     "potencia_kw": 108.14,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3250WV2GN1M",
+     "capacidade_kw": 325.0,
+     "potencia_kw": 111.3,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3300WV2GN1M",
+     "capacidade_kw": 330.0,
+     "potencia_kw": 114.19,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-3360WV2GN1M",
+     "capacidade_kw": 336.0,
+     "potencia_kw": 117.48,
+     "tubo_liquido": "Ø28,6 (1-1/8)",
+     "tubo_succao": "Ø54,0 (2-1/8)",
+     "observacao": ""
+    }
+   ]
+  },
+  {
+   "fabricante": "Midea",
+   "linha": "VRF V8 220 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-4.4: total ≤ 1100 m (com os principais internos em dobro); UT mais distante ≤ 220 m real / 260 m equivalente; após a 1ª derivação ≤ 40 m (até 120 m nas condições do requisito 3); desnível UC–UT ≤ 110 m; entre UTs ≤ 40 m. Proporção de combinação 50–130 %. Linha principal (L1) pela Tabela 3-4.5.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1100,
+    "maior_max_m": 220,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 40,
+    "faixas": [
+     {
+      "ate_kcal_h": 14448.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 28380.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "FQZHN-02D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 40420.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 110.0
+     },
+     {
+      "ate_kcal_h": 61060.0,
+      "liquido": "Ø15,9 (5/8)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 170.0
+     },
+     {
+      "ate_kcal_h": 89440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø31,8 (1-1/4)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 132440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø38,1 (1-1/2)",
+      "derivacao": "FQZHN-04D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 163400.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 202100.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø44,5 (1-3/4)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 215000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 260064.0,
+      "liquido": "Ø25,4 (1)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 520.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø28,6 (1-1/8)",
+      "gas": "Ø54,0 (2-1/8)",
+      "derivacao": "FQZHN-07D",
+      "carga_g_m": 680.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MV8-252WV2WN1M",
+     "capacidade_kw": 25.2,
+     "potencia_kw": 4.79,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-280WV2WN1M",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 5.74,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-335WV2WN1M",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 6.98,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-400WV2WN1M",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 8.64,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-450WV2WN1M",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 10.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-500WV2WN1M",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 11.63,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-560WV2WN1M",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 13.53,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-615WV2WN1M",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 15.0,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-670WV2WN1M",
+     "capacidade_kw": 67.0,
+     "potencia_kw": 16.58,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-730WV2WN1M",
+     "capacidade_kw": 73.0,
+     "potencia_kw": 19.01,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-785WV2WN1M",
+     "capacidade_kw": 78.5,
+     "potencia_kw": 22.95,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-850WV2WN1M",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 18.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-900WV2WN1M",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 20.0,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-960WV2WN1M",
+     "capacidade_kw": 96.0,
+     "potencia_kw": 22.22,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1010WV2WN1M",
+     "capacidade_kw": 101.0,
+     "potencia_kw": 23.49,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1070WV2WN1M",
+     "capacidade_kw": 107.0,
+     "potencia_kw": 25.18,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1120WV2WN1M",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 26.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1185WV2WN1M",
+     "capacidade_kw": 118.5,
+     "potencia_kw": 31.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1235WV2WN1M",
+     "capacidade_kw": 123.5,
+     "potencia_kw": 33.02,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1285WV2WN1M",
+     "capacidade_kw": 128.5,
+     "potencia_kw": 31.57,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1340WV2WN1M",
+     "capacidade_kw": 134.0,
+     "potencia_kw": 33.17,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1400WV2WN1M",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 38.04,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1455WV2WN1M",
+     "capacidade_kw": 145.5,
+     "potencia_kw": 39.54,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1515WV2WN1M",
+     "capacidade_kw": 151.5,
+     "potencia_kw": 41.97,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1570WV2WN1M",
+     "capacidade_kw": 157.0,
+     "potencia_kw": 45.91,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1635WV2WN1M",
+     "capacidade_kw": 163.5,
+     "potencia_kw": 41.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1685WV2WN1M",
+     "capacidade_kw": 168.5,
+     "potencia_kw": 42.98,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1745WV2WN1M",
+     "capacidade_kw": 174.5,
+     "potencia_kw": 45.09,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1795WV2WN1M",
+     "capacidade_kw": 179.5,
+     "potencia_kw": 46.5,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1855WV2WN1M",
+     "capacidade_kw": 185.5,
+     "potencia_kw": 48.18,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,3 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1905WV2WN1M",
+     "capacidade_kw": 190.5,
+     "potencia_kw": 49.48,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-1970WV2WN1M",
+     "capacidade_kw": 197.0,
+     "potencia_kw": 54.57,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2020WV2WN1M",
+     "capacidade_kw": 202.0,
+     "potencia_kw": 55.96,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2070WV2WN1M",
+     "capacidade_kw": 207.0,
+     "potencia_kw": 54.47,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2125WV2WN1M",
+     "capacidade_kw": 212.5,
+     "potencia_kw": 56.07,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2185WV2WN1M",
+     "capacidade_kw": 218.5,
+     "potencia_kw": 60.86,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2240WV2WN1M",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 62.57,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2300WV2WN1M",
+     "capacidade_kw": 230.0,
+     "potencia_kw": 64.97,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2355WV2WN1M",
+     "capacidade_kw": 235.5,
+     "potencia_kw": 68.86,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2410WV2WN1M",
+     "capacidade_kw": 241.0,
+     "potencia_kw": 58.35,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2460WV2WN1M",
+     "capacidade_kw": 246.0,
+     "potencia_kw": 59.85,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2510WV2WN1M",
+     "capacidade_kw": 251.0,
+     "potencia_kw": 61.37,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2570WV2WN1M",
+     "capacidade_kw": 257.0,
+     "potencia_kw": 63.3,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2625WV2WN1M",
+     "capacidade_kw": 262.5,
+     "potencia_kw": 64.81,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8-2680WV2WN1M",
+     "capacidade_kw": 268.0,
+     "potencia_kw": 66.34,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    }
+   ]
+  },
+  {
+   "fabricante": "Midea",
+   "linha": "VRF V8S",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-4.3: total ≤ 560 m; UT mais distante ≤ 150 m real / 175 m equivalente; após a 1ª derivação ≤ 40 m (90 m nas condições do manual); desnível ≤ 50 m com a UC acima e ≤ 40 m com a UC abaixo; entre UTs ≤ 30 m. Proporção 50–130 %.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 560,
+    "maior_max_m": 150,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 40,
+    "desnivel_internas_max_m": 30,
+    "faixas": [
+     {
+      "ate_kcal_h": 14448.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 28380.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "FQZHN-02D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 40420.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 110.0
+     },
+     {
+      "ate_kcal_h": 61060.0,
+      "liquido": "Ø15,9 (5/8)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 170.0
+     },
+     {
+      "ate_kcal_h": 89440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø31,8 (1-1/4)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 132440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø38,1 (1-1/2)",
+      "derivacao": "FQZHN-04D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 163400.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 202100.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø44,5 (1-3/4)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 215000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 260064.0,
+      "liquido": "Ø25,4 (1)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 520.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø28,6 (1-1/8)",
+      "gas": "Ø54,0 (2-1/8)",
+      "derivacao": "FQZHN-07D",
+      "carga_g_m": 680.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MV8S-252WV2GN1",
+     "capacidade_kw": 25.2,
+     "potencia_kw": 5.04,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-280WV2GN1",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.56,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-335WV2GN1",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 7.3,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-400WV2GN1",
+     "capacidade_kw": 40.0,
+     "potencia_kw": 9.13,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-450WV2GN1",
+     "capacidade_kw": 45.0,
+     "potencia_kw": 10.46,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-500WV2GN1",
+     "capacidade_kw": 50.0,
+     "potencia_kw": 11.89,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-560WV2GN1",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 14.18,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-615WV2GN1",
+     "capacidade_kw": 61.5,
+     "potencia_kw": 15.81,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-670WV2GN1",
+     "capacidade_kw": 67.0,
+     "potencia_kw": 17.58,
+     "tubo_liquido": "Ø15,9 (5/8)",
+     "tubo_succao": "Ø28,6 (1-1/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-735WV2GN1",
+     "capacidade_kw": 73.5,
+     "potencia_kw": 19.2,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-800WV2GN1",
+     "capacidade_kw": 80.0,
+     "potencia_kw": 22.4,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-850WV2GN1",
+     "capacidade_kw": 85.0,
+     "potencia_kw": 22.8,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-900WV2GN1",
+     "capacidade_kw": 90.0,
+     "potencia_kw": 24.0,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-950WV2GN1",
+     "capacidade_kw": 95.0,
+     "potencia_kw": 24.4,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1000WV2GN1",
+     "capacidade_kw": 100.0,
+     "potencia_kw": 25.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø31,8 (1-1/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1070WV2GN1",
+     "capacidade_kw": 107.0,
+     "potencia_kw": 30.9,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1115WV2GN1",
+     "capacidade_kw": 111.5,
+     "potencia_kw": 30.9,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1170WV2GN1",
+     "capacidade_kw": 117.0,
+     "potencia_kw": 32.5,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1230WV2GN1",
+     "capacidade_kw": 123.0,
+     "potencia_kw": 36.2,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1285WV2GN1",
+     "capacidade_kw": 128.5,
+     "potencia_kw": 37.8,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1340WV2GN1",
+     "capacidade_kw": 134.0,
+     "potencia_kw": 39.4,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1400WV2GN1",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 36.8,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1470WV2GN1",
+     "capacidade_kw": 147.0,
+     "potencia_kw": 42.1,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1500WV2GN1",
+     "capacidade_kw": 150.0,
+     "potencia_kw": 38.4,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø38,1 (1-1/2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1570WV2GN1",
+     "capacidade_kw": 157.0,
+     "potencia_kw": 43.7,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1615WV2GN1",
+     "capacidade_kw": 161.5,
+     "potencia_kw": 43.7,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1670WV2GN1",
+     "capacidade_kw": 167.0,
+     "potencia_kw": 45.3,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1730WV2GN1",
+     "capacidade_kw": 173.0,
+     "potencia_kw": 49.0,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1785WV2GN1",
+     "capacidade_kw": 178.5,
+     "potencia_kw": 50.6,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1845WV2GN1",
+     "capacidade_kw": 184.5,
+     "potencia_kw": 54.3,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1900WV2GN1",
+     "capacidade_kw": 190.0,
+     "potencia_kw": 55.9,
+     "tubo_liquido": "Ø19,1 (3/4)",
+     "tubo_succao": "Ø41,2 (1-5/8)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-1955WV2GN1",
+     "capacidade_kw": 195.5,
+     "potencia_kw": 57.5,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2010WV2GN1",
+     "capacidade_kw": 201.0,
+     "potencia_kw": 59.1,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2070WV2GN1",
+     "capacidade_kw": 207.0,
+     "potencia_kw": 56.5,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2115WV2GN1",
+     "capacidade_kw": 211.5,
+     "potencia_kw": 56.5,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2170WV2GN1",
+     "capacidade_kw": 217.0,
+     "potencia_kw": 58.1,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2230WV2GN1",
+     "capacidade_kw": 223.0,
+     "potencia_kw": 61.8,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2285WV2GN1",
+     "capacidade_kw": 228.5,
+     "potencia_kw": 63.4,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2340WV2GN1",
+     "capacidade_kw": 234.0,
+     "potencia_kw": 65.0,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø44,5 (1-3/4)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2400WV2GN1",
+     "capacidade_kw": 240.0,
+     "potencia_kw": 68.7,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2460WV2GN1",
+     "capacidade_kw": 246.0,
+     "potencia_kw": 72.4,
+     "tubo_liquido": "Ø22,2 (7/8)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2515WV2GN1",
+     "capacidade_kw": 251.5,
+     "potencia_kw": 74.0,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2570WV2GN1",
+     "capacidade_kw": 257.0,
+     "potencia_kw": 75.6,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2625WV2GN1",
+     "capacidade_kw": 262.5,
+     "potencia_kw": 77.2,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MV8S-2680WV2GN1",
+     "capacidade_kw": 268.0,
+     "potencia_kw": 78.8,
+     "tubo_liquido": "Ø25,4 (1)",
+     "tubo_succao": "Ø50,8 (2)",
+     "observacao": ""
+    }
+   ]
+  }
+ ]
+}

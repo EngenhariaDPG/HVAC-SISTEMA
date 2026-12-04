@@ -91,6 +91,7 @@ impl Modulo<Hvac> for ModuloHvac {
         crate::comandos_centrais::registrar(r, Self::NOME);
         crate::comandos_local::registrar(r, Self::NOME);
         crate::comandos_detalhes::registrar(r, Self::NOME);
+        crate::comandos_catalogo::registrar(r, Self::NOME);
     }
 }
 

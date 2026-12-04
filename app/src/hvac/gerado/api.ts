@@ -791,6 +791,32 @@ marco: number,
  */
 altitude: number, };
 
+export type FiltroCatalogo = { 
+/**
+ * Texto livre: procura no fabricante, na linha e no modelo (sem diferenciar maiúsculas).
+ */
+texto: string, 
+/**
+ * Só deste fabricante (vazio = todos).
+ */
+fabricante: string, 
+/**
+ * Só desta categoria (vazio = todas).
+ */
+categoria: string, 
+/**
+ * Capacidade mínima (kcal/h); zero = sem mínimo.
+ */
+capacidade_min: number, 
+/**
+ * Capacidade máxima (kcal/h); zero = sem máximo.
+ */
+capacidade_max: number, 
+/**
+ * Quantos itens devolver no máximo (zero = 200).
+ */
+limite: number, };
+
 export type FolhaDesenhada = { 
 /**
  * O SVG da folha (tamanho do papel em mm).
@@ -808,6 +834,28 @@ largura_mm: number,
  * Altura do papel (mm).
  */
 altura_mm: number, };
+
+export type FonteCatalogo = { 
+/**
+ * Identificador (o nome do arquivo sem `.json`).
+ */
+id: string, 
+/**
+ * Fabricante ("Vários" na tabela do Inmetro).
+ */
+fabricante: string, 
+/**
+ * Nome do documento.
+ */
+documento: string, 
+/**
+ * Endereço público do documento.
+ */
+url: string, 
+/**
+ * Data em que o documento foi lido (AAAA-MM-DD).
+ */
+consultado_em: string, };
 
 export type FormaDuto = "retangular" | "circular";
 
@@ -888,6 +936,12 @@ export type HvacCamadasOcultas = {
 camadas: Array<string>, };
 
 export type HvacCarta = Record<symbol, never>;
+
+export type HvacCatalogo = { 
+/**
+ * O filtro da tela.
+ */
+filtro: FiltroCatalogo, };
 
 export type HvacCidadesClima = Record<symbol, never>;
 
@@ -1207,6 +1261,12 @@ export type HvacGerarIdf = {
  */
 caminho: string, };
 
+export type HvacImportarCatalogo = { 
+/**
+ * Chaves dos itens do catálogo (`ItemCatalogo::chave`).
+ */
+chaves: Array<string>, };
+
 export type HvacImportarDetalhe = { 
 /**
  * Caminho do .dxf.
@@ -1409,7 +1469,34 @@ altura_mca: number,
 /**
  * Limites e tabela de tubulação da condensadora VRF.
  */
-vrf: DadosVrf, };
+vrf: DadosVrf, 
+/**
+ * De onde veio o item: vazio quando o usuário digitou; o documento quando foi copiado do
+ * catálogo de fabricantes (para conferir no manual antes de usar no projeto).
+ */
+origem: string, };
+
+export type ItemCatalogo = { 
+/**
+ * Chave estável: `fonte/linha/modelo` (é o que a tela manda para importar).
+ */
+chave: string, 
+/**
+ * Id da fonte (ver [`FonteCatalogo`]).
+ */
+fonte: string, 
+/**
+ * Categoria ("Split hi-wall", "VRF", "Chiller a ar"…).
+ */
+categoria: string, 
+/**
+ * Linha de produto ("VRF V8 380 V").
+ */
+linha: string, 
+/**
+ * O item no formato do cadastro (id 0: ganha id ao entrar no cadastro).
+ */
+item: ItemCadastro, };
 
 export type Levantamento = { 
 /**
@@ -2243,6 +2330,28 @@ memoria: Array<LinhaMemoria>,
  * Fechamento no pico: soma, fator de segurança, latente, sensível, insuflamento e TR.
  */
 fechamento: Array<LinhaMemoria>, };
+
+export type ResultadoCatalogo = { 
+/**
+ * Quantos itens passam no filtro (pode ser mais que os devolvidos).
+ */
+total: number, 
+/**
+ * Os primeiros itens que passam no filtro.
+ */
+itens: Array<ItemCatalogo>, 
+/**
+ * Fabricantes do catálogo inteiro (para a lista da tela), em ordem alfabética.
+ */
+fabricantes: Array<string>, 
+/**
+ * Categorias do catálogo inteiro, em ordem alfabética.
+ */
+categorias: Array<string>, 
+/**
+ * Os documentos de origem.
+ */
+fontes: Array<FonteCatalogo>, };
 
 export type ResultadoCoifa = { 
 /**
@@ -3147,6 +3256,7 @@ export interface Comandos {
   hvac_cadastro: { entrada: HvacCadastro; saida: Cadastro };
   hvac_camadas_ocultas: { entrada: HvacCamadasOcultas; saida: Painel };
   hvac_carta: { entrada: HvacCarta; saida: string };
+  hvac_catalogo: { entrada: HvacCatalogo; saida: ResultadoCatalogo };
   hvac_cidades_clima: { entrada: HvacCidadesClima; saida: Array<OpcaoCidade> };
   hvac_criar_ambiente: { entrada: HvacCriarAmbiente; saida: Painel };
   hvac_criar_rede: { entrada: HvacCriarRede; saida: Painel };
@@ -3188,6 +3298,7 @@ export interface Comandos {
   hvac_exportar_memorial: { entrada: HvacExportarMemorial; saida: string };
   hvac_folha: { entrada: HvacFolha; saida: FolhaDesenhada };
   hvac_gerar_idf: { entrada: HvacGerarIdf; saida: string };
+  hvac_importar_catalogo: { entrada: HvacImportarCatalogo; saida: Cadastro };
   hvac_importar_detalhe: { entrada: HvacImportarDetalhe; saida: Cadastro };
   hvac_importar_dxf: { entrada: HvacImportarDxf; saida: Painel };
   hvac_importar_ifc: { entrada: HvacImportarIfc; saida: Painel };

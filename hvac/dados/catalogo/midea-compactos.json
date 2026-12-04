@@ -1,0 +1,691 @@
+{
+ "fonte": {
+  "id": "midea-compactos",
+  "fabricante": "Midea / Carrier",
+  "documento": "Manuais de projeto das unidades centrais Midea V8 Easy Fit, V6-i Side Discharge, Mini V6 Dura e Carrier Atom",
+  "url": "https://carrierdobrasil.com.br/wp-content/uploads/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Midea",
+   "linha": "VRF V8 Easy Fit 220 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-3.3: total ≤ 300 m; UT mais distante ≤ 150 m real / 175 m equivalente; após a 1ª derivação ≤ 40 m (90 m nas condições do manual); desnível ≤ 50 m (UC acima) / 40 m (UC abaixo); entre UTs ≤ 30 m. Proporção 50–130 %.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 300,
+    "maior_max_m": 150,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 40,
+    "desnivel_internas_max_m": 30,
+    "faixas": [
+     {
+      "ate_kcal_h": 14448.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 28380.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "FQZHN-02D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 40420.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 110.0
+     },
+     {
+      "ate_kcal_h": 61060.0,
+      "liquido": "Ø15,9 (5/8)",
+      "gas": "Ø28,6 (1-1/8)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 170.0
+     },
+     {
+      "ate_kcal_h": 89440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø31,8 (1-1/4)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 132440.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø38,1 (1-1/2)",
+      "derivacao": "FQZHN-04D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 163400.0,
+      "liquido": "Ø19,1 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 260.0
+     },
+     {
+      "ate_kcal_h": 202100.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø44,5 (1-3/4)",
+      "derivacao": "FQZHN-05D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 215000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 360.0
+     },
+     {
+      "ate_kcal_h": 260064.0,
+      "liquido": "Ø25,4 (1)",
+      "gas": "Ø50,8 (2)",
+      "derivacao": "FQZHN-06D",
+      "carga_g_m": 520.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø28,6 (1-1/8)",
+      "gas": "Ø54,0 (2-1/8)",
+      "derivacao": "FQZHN-07D",
+      "carga_g_m": 680.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MVI-252WV2WN1",
+     "capacidade_kw": 25.2,
+     "potencia_kw": 5.0,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVI-280WV2WN1",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.6,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVI-335WV2WN1",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 7.3,
+     "tubo_liquido": "Ø12,7 (1/2)",
+     "tubo_succao": "Ø25,4 (1)",
+     "observacao": ""
+    }
+   ]
+  },
+  {
+   "fabricante": "Midea",
+   "linha": "VRF V6-i Side Discharge",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, requisitos 1 a 6: total ≤ 150 m; UT mais distante ≤ 100 m real / 110 m equivalente; após a 1ª derivação ≤ 40 m; desnível ≤ 50 m (UC acima) / 40 m (UC abaixo); entre UTs ≤ 15 m. Proporção 50–130 %.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 150,
+    "maior_max_m": 100,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 40,
+    "desnivel_internas_max_m": 15,
+    "faixas": [
+     {
+      "ate_kcal_h": 14276.0,
+      "liquido": "Ø9,5 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 19780.0,
+      "liquido": "Ø9,5 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 28380.0,
+      "liquido": "Ø9,5 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "FQZHN-02D",
+      "carga_g_m": 57.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø25,4 (1)",
+      "derivacao": "FQZHN-03D",
+      "carga_g_m": 110.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MVi-200WV2GN1(A)",
+     "capacidade_kw": 20.0,
+     "potencia_kw": 5.1,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVi-224WV2GN1(A)",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.7,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVi-260WV2GN1(A)",
+     "capacidade_kw": 26.0,
+     "potencia_kw": 6.8,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVi-280WV2GN1(A)",
+     "capacidade_kw": 28.5,
+     "potencia_kw": 7.6,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": ""
+    },
+    {
+     "modelo": "MVi-335WV2GN1(A)",
+     "capacidade_kw": 33.5,
+     "potencia_kw": 8.3,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": ""
+    }
+   ]
+  },
+  {
+   "fabricante": "Midea",
+   "linha": "Mini VRF V6 Dura",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-3.2/3-3.3: total ≤ 70/90/130 m e maior ≤ 35/45/60 m conforme o tamanho; após a 1ª derivação ≤ 20 m; desnível ≤ 10/20/20 m (o maior tamanho admite 30 m com a UC acima); entre UTs ≤ 10 m. Proporção 45–130 %.",
+   "vrf": {
+    "taxa_min_pct": 45.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 130,
+    "maior_max_m": 60,
+    "apos_primeira_max_m": 20,
+    "desnivel_max_m": 20,
+    "desnivel_internas_max_m": 10,
+    "faixas": [
+     {
+      "ate_kcal_h": 13760.0,
+      "liquido": "Ø9,53 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 54.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø9,53 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 54.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "MDV-V8W/DHN1(D)",
+     "capacidade_kw": 8.0,
+     "potencia_kw": 2.0,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 70,
+      "maior_max_m": 35,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 10,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "MDV-V10W/DHN1(D)",
+     "capacidade_kw": 10.0,
+     "potencia_kw": 2.55,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 90,
+      "maior_max_m": 45,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "MDV-V12W/DHN1(D)",
+     "capacidade_kw": 12.3,
+     "potencia_kw": 3.1,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 90,
+      "maior_max_m": 45,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "MDV-V14W/DHN1(D)",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 3.75,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "MDV-V16W/DHN1(D)",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.8,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "MDV-V18W/DHN1(D)",
+     "capacidade_kw": 17.5,
+     "potencia_kw": 5.2,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fabricante": "Carrier",
+   "linha": "Mini VRF Atom",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "Manual de projeto, Tabela 3-3.2/3-3.3: total ≤ 70/90/130 m e maior ≤ 35/45/60 m conforme o tamanho; após a 1ª derivação ≤ 20 m; desnível ≤ 10/20/20 m (o maior tamanho admite 30 m com a UC acima); entre UTs ≤ 10 m. Proporção 45–130 %.",
+   "vrf": {
+    "taxa_min_pct": 45.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 130,
+    "maior_max_m": 60,
+    "apos_primeira_max_m": 20,
+    "desnivel_max_m": 20,
+    "desnivel_internas_max_m": 10,
+    "faixas": [
+     {
+      "ate_kcal_h": 13760.0,
+      "liquido": "Ø9,53 (3/8)",
+      "gas": "Ø15,9 (5/8)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 54.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø9,53 (3/8)",
+      "gas": "Ø19,1 (3/4)",
+      "derivacao": "FQZHN-01D",
+      "carga_g_m": 54.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "38ATQA28M5",
+     "capacidade_kw": 8.0,
+     "potencia_kw": 2.1,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 70,
+      "maior_max_m": 35,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 10,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "38ATQB36M5",
+     "capacidade_kw": 10.0,
+     "potencia_kw": 2.66,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 90,
+      "maior_max_m": 45,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "38ATQB42M5",
+     "capacidade_kw": 12.3,
+     "potencia_kw": 3.39,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 90,
+      "maior_max_m": 45,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "38ATQA48M5",
+     "capacidade_kw": 14.0,
+     "potencia_kw": 3.97,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "38ATQA56M5",
+     "capacidade_kw": 15.5,
+     "potencia_kw": 4.87,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    },
+    {
+     "modelo": "38ATQA60M5",
+     "capacidade_kw": 17.5,
+     "potencia_kw": 6.12,
+     "tubo_liquido": "",
+     "tubo_succao": "",
+     "observacao": "",
+     "vrf": {
+      "taxa_min_pct": 45.0,
+      "taxa_max_pct": 130.0,
+      "total_max_m": 130,
+      "maior_max_m": 60,
+      "apos_primeira_max_m": 20,
+      "desnivel_max_m": 20,
+      "desnivel_internas_max_m": 10,
+      "faixas": [
+       {
+        "ate_kcal_h": 13760.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø15,9 (5/8)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       },
+       {
+        "ate_kcal_h": 8600000.0,
+        "liquido": "Ø9,53 (3/8)",
+        "gas": "Ø19,1 (3/4)",
+        "derivacao": "FQZHN-01D",
+        "carga_g_m": 54.0
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

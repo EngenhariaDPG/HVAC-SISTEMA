@@ -1,0 +1,989 @@
+{
+ "fonte": {
+  "id": "lg-multi-v5",
+  "fabricante": "LG",
+  "documento": "PDB Multi V 5 PRO II 220 V e 380 V",
+  "url": "https://www.lg.com/content/dam/channelbtb/lgcom/br/business/download/airsolution/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "LG",
+   "linha": "Multi V 5 PRO II 380 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "PDB, Refrigerant piping system: maior ≤ 150 m real (200 m com aplicação condicional) / 175 m equivalente; após a 1ª derivação ≤ 40 m (90 m condicional); total ≤ 1000 m; desnível UC–UT ≤ 110 m; entre UTs ≤ 40 m. Proporção 50–130 %. Linha principal (A) pela tabela 'Refrigerant pipe diameter from outdoor unit to first branch'. Kits Y: ARBLN01621 a ARBLN23220, pelo PDB.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1000,
+    "maior_max_m": 150,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 40,
+    "faixas": [
+     {
+      "ate_kcal_h": 4816.0,
+      "liquido": "Ø6,35 (1/4)",
+      "gas": "Ø12,7 (1/2)",
+      "derivacao": "",
+      "carga_g_m": 0.0
+     },
+     {
+      "ate_kcal_h": 13760.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,88 (5/8)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,05 (3/4)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 28896.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 43344.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,58 (1-1/8)",
+      "derivacao": "",
+      "carga_g_m": 118.0
+     },
+     {
+      "ate_kcal_h": 57792.0,
+      "liquido": "Ø15,88 (5/8)",
+      "gas": "Ø28,58 (1-1/8)",
+      "derivacao": "",
+      "carga_g_m": 173.0
+     },
+     {
+      "ate_kcal_h": 62608.0,
+      "liquido": "Ø15,88 (5/8)",
+      "gas": "Ø34,9 (1-3/8)",
+      "derivacao": "",
+      "carga_g_m": 173.0
+     },
+     {
+      "ate_kcal_h": 86688.0,
+      "liquido": "Ø19,05 (3/4)",
+      "gas": "Ø34,9 (1-3/8)",
+      "derivacao": "",
+      "carga_g_m": 266.0
+     },
+     {
+      "ate_kcal_h": 149296.0,
+      "liquido": "Ø19,05 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "",
+      "carga_g_m": 266.0
+     },
+     {
+      "ate_kcal_h": 158928.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "",
+      "carga_g_m": 354.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø53,98 (2-1/8)",
+      "derivacao": "",
+      "carga_g_m": 354.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "ARUN081LLS5",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.1,
+     "tubo_liquido": "9.52(3/8)",
+     "tubo_succao": "19.05(3/4)",
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "A(C)RUN101LLS5",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.8,
+     "tubo_liquido": "9.52(3/8)",
+     "tubo_succao": "22.2(7/8)",
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "A(C)RUN121LLS5",
+     "capacidade_kw": 33.6,
+     "potencia_kw": 8.9,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "A(C)RUN141LLS5",
+     "capacidade_kw": 39.2,
+     "potencia_kw": 10.6,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "A(C)RUN161LLS5",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 11.9,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "A(C)RUN181LLS5",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 12.3,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "A(C)RUN201LLS5",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 14.1,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "A(C)RUN221LLS5",
+     "capacidade_kw": 61.6,
+     "potencia_kw": 16.8,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "A(C)RUN241LLS5",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 18.2,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "A(C)RUN261LLS5",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 20.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "A(C)RUN281LLS5",
+     "capacidade_kw": 78.4,
+     "potencia_kw": 20.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "A(C)RUN301LLS5",
+     "capacidade_kw": 84.0,
+     "potencia_kw": 21.2,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "A(C)RUN321LLS5",
+     "capacidade_kw": 89.6,
+     "potencia_kw": 23.0,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "A(C)RUN341LLS5",
+     "capacidade_kw": 95.2,
+     "potencia_kw": 25.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "A(C)RUN361LLS5",
+     "capacidade_kw": 100.8,
+     "potencia_kw": 27.1,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "A(C)RUN381LLS5",
+     "capacidade_kw": 106.4,
+     "potencia_kw": 29.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "A(C)RUN401LLS5",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 31.4,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "A(C)RUN421LLS5",
+     "capacidade_kw": 117.6,
+     "potencia_kw": 32.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "A(C)RUN441LLS5",
+     "capacidade_kw": 123.2,
+     "potencia_kw": 33.1,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "A(C)RUN461LLS5",
+     "capacidade_kw": 128.8,
+     "potencia_kw": 34.9,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "46 HP"
+    },
+    {
+     "modelo": "A(C)RUN481LLS5",
+     "capacidade_kw": 134.4,
+     "potencia_kw": 37.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "48 HP"
+    },
+    {
+     "modelo": "A(C)RUN501LLS5",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 39.0,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "50 HP"
+    },
+    {
+     "modelo": "A(C)RUN521LLS5",
+     "capacidade_kw": 145.6,
+     "potencia_kw": 41.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "52 HP"
+    },
+    {
+     "modelo": "A(C)RUN541LLS5",
+     "capacidade_kw": 151.2,
+     "potencia_kw": 41.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "54 HP"
+    },
+    {
+     "modelo": "A(C)RUN561LLS5",
+     "capacidade_kw": 156.8,
+     "potencia_kw": 42.0,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "56 HP"
+    },
+    {
+     "modelo": "A(C)RUN581LLS5",
+     "capacidade_kw": 162.4,
+     "potencia_kw": 43.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "58 HP"
+    },
+    {
+     "modelo": "A(C)RUN601LLS5",
+     "capacidade_kw": 168.0,
+     "potencia_kw": 46.5,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "60 HP"
+    },
+    {
+     "modelo": "A(C)RUN621LLS5",
+     "capacidade_kw": 173.6,
+     "potencia_kw": 47.9,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "62 HP"
+    },
+    {
+     "modelo": "A(C)RUN641LLS5",
+     "capacidade_kw": 179.2,
+     "potencia_kw": 50.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "64 HP"
+    },
+    {
+     "modelo": "A(C)RUN661LLS5",
+     "capacidade_kw": 184.8,
+     "potencia_kw": 52.2,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "66 HP"
+    },
+    {
+     "modelo": "A(C)RUN681LLS5",
+     "capacidade_kw": 190.4,
+     "potencia_kw": 53.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "68 HP"
+    },
+    {
+     "modelo": "A(C)RUN701LLS5",
+     "capacidade_kw": 196.0,
+     "potencia_kw": 53.9,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "70 HP"
+    },
+    {
+     "modelo": "A(C)RUN721LLS5",
+     "capacidade_kw": 201.6,
+     "potencia_kw": 55.7,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "72 HP"
+    },
+    {
+     "modelo": "A(C)RUN741LLS5",
+     "capacidade_kw": 207.2,
+     "potencia_kw": 58.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "74 HP"
+    },
+    {
+     "modelo": "A(C)RUN761LLS5",
+     "capacidade_kw": 212.8,
+     "potencia_kw": 59.8,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "76 HP"
+    },
+    {
+     "modelo": "A(C)RUN781LLS5",
+     "capacidade_kw": 218.4,
+     "potencia_kw": 62.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "78 HP"
+    },
+    {
+     "modelo": "A(C)RUN801LLS5",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 62.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "80 HP"
+    },
+    {
+     "modelo": "A(C)RUN821LLS5",
+     "capacidade_kw": 229.6,
+     "potencia_kw": 62.8,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "82 HP"
+    },
+    {
+     "modelo": "A(C)RUN841LLS5",
+     "capacidade_kw": 235.2,
+     "potencia_kw": 64.6,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "84 HP"
+    },
+    {
+     "modelo": "A(C)RUN861LLS5",
+     "capacidade_kw": 240.8,
+     "potencia_kw": 67.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "86 HP"
+    },
+    {
+     "modelo": "A(C)RUN881LLS5",
+     "capacidade_kw": 246.4,
+     "potencia_kw": 68.7,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "88 HP"
+    },
+    {
+     "modelo": "A(C)RUN901LLS5",
+     "capacidade_kw": 252.0,
+     "potencia_kw": 71.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "90 HP"
+    },
+    {
+     "modelo": "A(C)RUN921LLS5",
+     "capacidade_kw": 257.6,
+     "potencia_kw": 73.0,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "92 HP"
+    },
+    {
+     "modelo": "A(C)RUN941LLS5",
+     "capacidade_kw": 263.2,
+     "potencia_kw": 74.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "94 HP"
+    },
+    {
+     "modelo": "A(C)RUN961LLS5",
+     "capacidade_kw": 268.8,
+     "potencia_kw": 74.7,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "96 HP"
+    },
+    {
+     "modelo": "A(C)RUN981LLS5",
+     "capacidade_kw": 274.4,
+     "potencia_kw": 76.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "98 HP"
+    },
+    {
+     "modelo": "A(C)RUN1001LLS5",
+     "capacidade_kw": 280.0,
+     "potencia_kw": 79.2,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "100 HP"
+    },
+    {
+     "modelo": "A(C)RUN1021LLS5",
+     "capacidade_kw": 285.6,
+     "potencia_kw": 80.6,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "102 HP"
+    },
+    {
+     "modelo": "A(C)RUN1041LLS5",
+     "capacidade_kw": 291.2,
+     "potencia_kw": 83.2,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "104 HP"
+    }
+   ]
+  },
+  {
+   "fabricante": "LG",
+   "linha": "Multi V 5 PRO II 220 V",
+   "categoria": "VRF",
+   "tipo": "condensadora_vrf",
+   "observacao": "PDB, Refrigerant piping system: maior ≤ 150 m real (200 m com aplicação condicional) / 175 m equivalente; após a 1ª derivação ≤ 40 m (90 m condicional); total ≤ 1000 m; desnível UC–UT ≤ 110 m; entre UTs ≤ 40 m. Proporção 50–130 %. Linha principal (A) pela tabela 'Refrigerant pipe diameter from outdoor unit to first branch'. Kits Y: ARBLN01621 a ARBLN23220, pelo PDB.",
+   "vrf": {
+    "taxa_min_pct": 50.0,
+    "taxa_max_pct": 130.0,
+    "total_max_m": 1000,
+    "maior_max_m": 150,
+    "apos_primeira_max_m": 40,
+    "desnivel_max_m": 110,
+    "desnivel_internas_max_m": 40,
+    "faixas": [
+     {
+      "ate_kcal_h": 4816.0,
+      "liquido": "Ø6,35 (1/4)",
+      "gas": "Ø12,7 (1/2)",
+      "derivacao": "",
+      "carga_g_m": 0.0
+     },
+     {
+      "ate_kcal_h": 13760.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø15,88 (5/8)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 19264.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø19,05 (3/4)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 28896.0,
+      "liquido": "Ø9,52 (3/8)",
+      "gas": "Ø22,2 (7/8)",
+      "derivacao": "",
+      "carga_g_m": 61.0
+     },
+     {
+      "ate_kcal_h": 43344.0,
+      "liquido": "Ø12,7 (1/2)",
+      "gas": "Ø28,58 (1-1/8)",
+      "derivacao": "",
+      "carga_g_m": 118.0
+     },
+     {
+      "ate_kcal_h": 57792.0,
+      "liquido": "Ø15,88 (5/8)",
+      "gas": "Ø28,58 (1-1/8)",
+      "derivacao": "",
+      "carga_g_m": 173.0
+     },
+     {
+      "ate_kcal_h": 62608.0,
+      "liquido": "Ø15,88 (5/8)",
+      "gas": "Ø34,9 (1-3/8)",
+      "derivacao": "",
+      "carga_g_m": 173.0
+     },
+     {
+      "ate_kcal_h": 86688.0,
+      "liquido": "Ø19,05 (3/4)",
+      "gas": "Ø34,9 (1-3/8)",
+      "derivacao": "",
+      "carga_g_m": 266.0
+     },
+     {
+      "ate_kcal_h": 149296.0,
+      "liquido": "Ø19,05 (3/4)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "",
+      "carga_g_m": 266.0
+     },
+     {
+      "ate_kcal_h": 158928.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø41,3 (1-5/8)",
+      "derivacao": "",
+      "carga_g_m": 354.0
+     },
+     {
+      "ate_kcal_h": 8600000.0,
+      "liquido": "Ø22,2 (7/8)",
+      "gas": "Ø53,98 (2-1/8)",
+      "derivacao": "",
+      "carga_g_m": 354.0
+     }
+    ]
+   },
+   "modelos": [
+    {
+     "modelo": "A(C)RUN081BLS5",
+     "capacidade_kw": 22.4,
+     "potencia_kw": 5.1,
+     "tubo_liquido": "9.52(3/8)",
+     "tubo_succao": "19.05(3/4)",
+     "observacao": "8 HP"
+    },
+    {
+     "modelo": "A(C)RUN101BLS5",
+     "capacidade_kw": 28.0,
+     "potencia_kw": 6.8,
+     "tubo_liquido": "9.52(3/8)",
+     "tubo_succao": "22.2(7/8)",
+     "observacao": "10 HP"
+    },
+    {
+     "modelo": "A(C)RUN121BLS5",
+     "capacidade_kw": 33.6,
+     "potencia_kw": 8.9,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "12 HP"
+    },
+    {
+     "modelo": "A(C)RUN141BLS5",
+     "capacidade_kw": 39.2,
+     "potencia_kw": 10.6,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "14 HP"
+    },
+    {
+     "modelo": "A(C)RUN161BLS5",
+     "capacidade_kw": 44.8,
+     "potencia_kw": 11.9,
+     "tubo_liquido": "12.7(1/2)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "16 HP"
+    },
+    {
+     "modelo": "A(C)RUN181BLS5",
+     "capacidade_kw": 50.4,
+     "potencia_kw": 12.2,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "18 HP"
+    },
+    {
+     "modelo": "A(C)RUN201BLS5",
+     "capacidade_kw": 56.0,
+     "potencia_kw": 13.9,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "20 HP"
+    },
+    {
+     "modelo": "A(C)RUN221BLS5",
+     "capacidade_kw": 61.6,
+     "potencia_kw": 15.9,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "28.58(1-1/8)",
+     "observacao": "22 HP"
+    },
+    {
+     "modelo": "A(C)RUN241BLS5",
+     "capacidade_kw": 67.2,
+     "potencia_kw": 18.2,
+     "tubo_liquido": "15.88(5/8)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "24 HP"
+    },
+    {
+     "modelo": "A(C)RUN261BLS5",
+     "capacidade_kw": 72.8,
+     "potencia_kw": 20.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "26 HP"
+    },
+    {
+     "modelo": "A(C)RUN281BLS5",
+     "capacidade_kw": 78.4,
+     "potencia_kw": 20.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "28 HP"
+    },
+    {
+     "modelo": "A(C)RUN301BLS5",
+     "capacidade_kw": 84.0,
+     "potencia_kw": 21.1,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "30 HP"
+    },
+    {
+     "modelo": "A(C)RUN321BLS5",
+     "capacidade_kw": 89.6,
+     "potencia_kw": 22.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "32 HP"
+    },
+    {
+     "modelo": "A(C)RUN341BLS5",
+     "capacidade_kw": 95.2,
+     "potencia_kw": 24.8,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "34.9(1-3/8)",
+     "observacao": "34 HP"
+    },
+    {
+     "modelo": "A(C)RUN361BLS5",
+     "capacidade_kw": 100.8,
+     "potencia_kw": 27.1,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "36 HP"
+    },
+    {
+     "modelo": "A(C)RUN381BLS5",
+     "capacidade_kw": 106.4,
+     "potencia_kw": 29.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "38 HP"
+    },
+    {
+     "modelo": "A(C)RUN401BLS5",
+     "capacidade_kw": 112.0,
+     "potencia_kw": 31.4,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "40 HP"
+    },
+    {
+     "modelo": "A(C)RUN421BLS5",
+     "capacidade_kw": 117.6,
+     "potencia_kw": 32.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "42 HP"
+    },
+    {
+     "modelo": "A(C)RUN441BLS5",
+     "capacidade_kw": 123.2,
+     "potencia_kw": 33.0,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "44 HP"
+    },
+    {
+     "modelo": "A(C)RUN461BLS5",
+     "capacidade_kw": 128.8,
+     "potencia_kw": 34.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "46 HP"
+    },
+    {
+     "modelo": "A(C)RUN481BLS5",
+     "capacidade_kw": 134.4,
+     "potencia_kw": 36.7,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "48 HP"
+    },
+    {
+     "modelo": "A(C)RUN501BLS5",
+     "capacidade_kw": 140.0,
+     "potencia_kw": 39.0,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "50 HP"
+    },
+    {
+     "modelo": "A(C)RUN521BLS5",
+     "capacidade_kw": 145.6,
+     "potencia_kw": 41.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "52 HP"
+    },
+    {
+     "modelo": "A(C)RUN541BLS5",
+     "capacidade_kw": 151.2,
+     "potencia_kw": 41.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "54 HP"
+    },
+    {
+     "modelo": "A(C)RUN561BLS5",
+     "capacidade_kw": 156.8,
+     "potencia_kw": 41.9,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "56 HP"
+    },
+    {
+     "modelo": "A(C)RUN581BLS5",
+     "capacidade_kw": 162.4,
+     "potencia_kw": 43.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "58 HP"
+    },
+    {
+     "modelo": "A(C)RUN601BLS5",
+     "capacidade_kw": 168.0,
+     "potencia_kw": 45.6,
+     "tubo_liquido": "19.05(3/4)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "60 HP"
+    },
+    {
+     "modelo": "A(C)RUN621BLS5",
+     "capacidade_kw": 173.6,
+     "potencia_kw": 47.9,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "62 HP"
+    },
+    {
+     "modelo": "A(C)RUN641BLS5",
+     "capacidade_kw": 179.2,
+     "potencia_kw": 50.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "41.3(1-5/8)",
+     "observacao": "64 HP"
+    },
+    {
+     "modelo": "A(C)RUN661BLS5",
+     "capacidade_kw": 184.8,
+     "potencia_kw": 52.2,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "66 HP"
+    },
+    {
+     "modelo": "A(C)RUN681BLS5",
+     "capacidade_kw": 190.4,
+     "potencia_kw": 53.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "68 HP"
+    },
+    {
+     "modelo": "A(C)RUN701BLS5",
+     "capacidade_kw": 196.0,
+     "potencia_kw": 53.8,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "70 HP"
+    },
+    {
+     "modelo": "A(C)RUN721BLS5",
+     "capacidade_kw": 201.6,
+     "potencia_kw": 55.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "72 HP"
+    },
+    {
+     "modelo": "A(C)RUN741BLS5",
+     "capacidade_kw": 207.2,
+     "potencia_kw": 57.5,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "74 HP"
+    },
+    {
+     "modelo": "A(C)RUN761BLS5",
+     "capacidade_kw": 212.8,
+     "potencia_kw": 59.8,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "76 HP"
+    },
+    {
+     "modelo": "A(C)RUN781BLS5",
+     "capacidade_kw": 218.4,
+     "potencia_kw": 62.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "78 HP"
+    },
+    {
+     "modelo": "A(C)RUN801BLS5",
+     "capacidade_kw": 224.0,
+     "potencia_kw": 62.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "80 HP"
+    },
+    {
+     "modelo": "A(C)RUN821BLS5",
+     "capacidade_kw": 229.6,
+     "potencia_kw": 62.7,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "82 HP"
+    },
+    {
+     "modelo": "A(C)RUN841BLS5",
+     "capacidade_kw": 235.2,
+     "potencia_kw": 64.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "84 HP"
+    },
+    {
+     "modelo": "A(C)RUN861BLS5",
+     "capacidade_kw": 240.8,
+     "potencia_kw": 66.4,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "86 HP"
+    },
+    {
+     "modelo": "A(C)RUN881BLS5",
+     "capacidade_kw": 246.4,
+     "potencia_kw": 68.7,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "88 HP"
+    },
+    {
+     "modelo": "A(C)RUN901BLS5",
+     "capacidade_kw": 252.0,
+     "potencia_kw": 71.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "90 HP"
+    },
+    {
+     "modelo": "A(C)RUN921BLS5",
+     "capacidade_kw": 257.6,
+     "potencia_kw": 73.0,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "92 HP"
+    },
+    {
+     "modelo": "A(C)RUN941BLS5",
+     "capacidade_kw": 263.2,
+     "potencia_kw": 74.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "94 HP"
+    },
+    {
+     "modelo": "A(C)RUN961BLS5",
+     "capacidade_kw": 268.8,
+     "potencia_kw": 74.6,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "96 HP"
+    },
+    {
+     "modelo": "A(C)RUN981BLS5",
+     "capacidade_kw": 274.4,
+     "potencia_kw": 76.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "98 HP"
+    },
+    {
+     "modelo": "A(C)RUN1001BLS5",
+     "capacidade_kw": 280.0,
+     "potencia_kw": 78.3,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "100 HP"
+    },
+    {
+     "modelo": "A(C)RUN1021BLS5",
+     "capacidade_kw": 285.6,
+     "potencia_kw": 80.6,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "102 HP"
+    },
+    {
+     "modelo": "A(C)RUN1041BLS5",
+     "capacidade_kw": 291.2,
+     "potencia_kw": 83.2,
+     "tubo_liquido": "22.2(7/8)",
+     "tubo_succao": "53.98(2-1/8)",
+     "observacao": "104 HP"
+    }
+   ]
+  }
+ ]
+}
