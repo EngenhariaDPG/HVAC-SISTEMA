@@ -1,16 +1,50 @@
-# Eng HVAC
+<p align="center">
+  <img src="docs/imagens/icone.png" alt="Ícone do Eng HVAC" width="120" />
+</p>
 
-Projeto de climatização para Windows: carga térmica (Carrier ou RTS do ASHRAE), ar externo e exaustão pela
-NBR 16401, seleção de equipamentos e terminais pelo cadastro do usuário, linha frigorígena e dreno, redes de dutos,
-sistemas VRF e de água gelada (aço ou PVC), pressurização de escadas, coifas, folhas de desenho (DXF e PDF),
-conferência no EnergyPlus, carta psicrométrica e memorial de cálculo completo.
+<h1 align="center">Eng HVAC</h1>
+
+<p align="center">
+  Projeto de climatização para Windows, da carga térmica ao memorial.<br />
+  <a href="https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.12.0-setup.exe"><b>⬇ Baixar o instalador (versão 0.12.0, Windows 64 bits)</b></a>
+</p>
+
+Carga térmica (Carrier ou RTS do ASHRAE), ar externo e exaustão pela NBR 16401, seleção de equipamentos e terminais
+pelo cadastro do usuário, linha frigorígena e dreno, redes de dutos, sistemas VRF e de água gelada (aço ou PVC),
+pressurização de escadas, coifas, folhas de desenho (DXF e PDF), conferência no EnergyPlus, carta psicrométrica e
+memorial de cálculo completo.
 
 Autor: Eng. Denys Pinto Gonçalves (DPG Engenharia Mecânica). Software proprietário.
 
 ## Instalar
 
-Baixe `instalador/EngHVAC-0.12.0-setup.exe` (abra o arquivo no GitHub e clique em "Download") e execute. O
-EnergyPlus e o WebView2 vão dentro; não precisa de internet.
+1. Baixe o [instalador](https://github.com/EngenhariaDPG/HVAC-SISTEMA/raw/main/instalador/EngHVAC-0.12.0-setup.exe)
+   (`instalador/EngHVAC-0.12.0-setup.exe`, cerca de 320 MB).
+2. Execute e siga as telas. O EnergyPlus e o WebView2 vão dentro; não precisa de internet.
+
+O que mudou em cada versão está no [CHANGELOG](CHANGELOG.md).
+
+## Telas
+
+A janela segue o formato do Revit: abas por etapa em cima, o Navegador do projeto à esquerda, a planta no centro,
+as Propriedades do item selecionado à direita e as tabelas e os alertas embaixo.
+
+**Planta**: os ambientes desenhados sobre o DXF do arquiteto; o selecionado aparece nas Propriedades com a carga, o
+ar externo e as paredes.
+
+![Planta com um ambiente selecionado](docs/imagens/planta.png)
+
+**Resultados**: carga por ambiente, o pico simultâneo, as 24 horas e a composição da carga.
+
+![Resultados da carga térmica](docs/imagens/resultados.png)
+
+**Dados da obra**: local, clima da NBR 16401-1, método de carga e regras por tipo de uso.
+
+![Dados da obra](docs/imagens/dados-da-obra.png)
+
+**Memorial de cálculo**: com temas, pronto para imprimir ou salvar em PDF.
+
+![Memorial de cálculo](docs/imagens/memorial.png)
 
 ## Pastas
 

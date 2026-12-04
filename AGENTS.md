@@ -10,3 +10,6 @@
   `CHANGELOG.md`.
 - Nunca entram no repositório: planilhas ou dados de cliente (só os números extraídos), o texto e os PDFs das
   normas (direito autoral da ABNT; só os parâmetros e a referência) e chaves ou senhas.
+- Toda versão com instalador: o `.exe` novo em `instalador/` (Git LFS, no lugar do anterior), o link de download do
+  `README.md` apontando para ele e as imagens de `docs/imagens/` refeitas quando a janela mudar (`enghvac servir` +
+  `pnpm dev` abrem as telas no navegador para fotografar).
