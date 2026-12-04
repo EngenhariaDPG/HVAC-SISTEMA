@@ -5,7 +5,7 @@ externo, exaustão e pressurização, seleção de equipamentos e terminais, red
 venezianas, filtros, ventiladores), memorial, especificação e folhas. Este repositório tem só o Eng HVAC: o motor (`hvac/crates`), a janela
 (`hvac/apps/desktop`), as telas (`app/src/hvac`) e a base dos comandos (`crates/plataforma`).
 
-**Situação (29/11/2026): versão 0.12.0 com instalador (`EngHVAC-0.12.0-setup.exe`, com o EnergyPlus e o WebView2 dentro).** Fundação (fase 0) e o núcleo da carga térmica
+**Situação (04/12/2026): versão 0.13.0 com instalador (`EngHVAC-0.13.0-setup.exe`, com o EnergyPlus e o WebView2 dentro).** Fundação (fase 0) e o núcleo da carga térmica
 (fase 1, método Carrier) prontos e testados: arquivo `.enghvac`, desfazer e refazer, planta DXF de fundo, contorno à
 mão com paredes e orientação automáticas, janelas e portas com altura digitada, regras normativas editáveis, ar
 externo, carga hora a hora, pico simultâneo e memorial; na 0.2.0, seleção de equipamentos e terminais pelo cadastro, linha
@@ -28,7 +28,7 @@ cargo run -p hvac-cli -- calcular obra.enghvac                # resumo pela linh
 Tipos das telas: depois de mudar um comando, `ENG_GERAR_TIPOS=1 cargo test -p hvac-app-api tipos_das_telas_em_dia`
 regrava `app/src/hvac/gerado/api.ts`.
 
-## O que está pronto (0.12.0)
+## O que está pronto (0.13.0)
 
 | Crate | O que faz |
 | --- | --- |
@@ -43,6 +43,7 @@ regrava `app/src/hvac/gerado/api.ts`.
 | `hvac-store` | arquivo `.enghvac` (SQLite com `rusqlite`), histórico de desfazer dentro do arquivo |
 | `hvac-io-dxf` | DXF ASCII: linhas, polilinhas (com arcos), arcos, círculos e blocos, convertidos para metro |
 | `hvac-ducts` | redes de dutos: vazões pela árvore de trechos, igual perda (fórmulas da planilha de dutos), caminho crítico, pressão, bitola, material |
+| `hvac-catalogo` | catálogo de fabricantes que vem com o programa (`dados/catalogo/`, dados públicos com a fonte de cada número): procurar e copiar para o cadastro |
 | `hvac-select` | seleção no cadastro: equipamento do ambiente, difusores e grelhas, ventilador, exaustor, veneziana |
 | `hvac-refrig` | linha frigorígena (limites e carga adicional de fluido pelo cadastro) e dreno (faixas editáveis) |
 | `hvac-central` | sistemas VRF (diâmetros e derivações pela tabela do fabricante, taxa de combinação, comprimentos, carga de fluido) e água gelada (tubos de aço ou PVC, bomba, chiller, torre) |
@@ -115,7 +116,10 @@ Antes de cada commit, `bash hvac/ferramentas/conferir.sh` tem de passar. As regr
   "ver a conta".
 - **Normas são dados, não código**: regra nova ou revisada é registro novo nas bibliotecas, com norma, edição e item.
   O texto da norma não entra no repositório (direito autoral da ABNT), só os parâmetros e a referência.
-- **Marcas e modelos não vêm de fábrica**: o cadastro de equipamentos é do usuário.
+- **O catálogo de fabricantes é estante, o cadastro é do usuário**: o programa traz os modelos de marcas reais tirados
+  de documentos públicos (PBE/Inmetro, manuais de projeto), cada número com a fonte; só o que o usuário copia para
+  o cadastro entra na seleção. Os PDFs dos fabricantes não entram no repositório, só os números
+  (`ferramentas/catalogo/gerar.py` baixa, lê e grava os JSON).
 - **O contorno dos ambientes no 2D é manual** (o reconhecimento automático de polilinhas erra demais); paredes,
   orientação e áreas por direção saem do contorno automaticamente.
 - **Tudo funciona à mão**; automação (traçado semiautomático, sugestões) sempre pode ser editada.

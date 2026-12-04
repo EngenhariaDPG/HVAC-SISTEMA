@@ -39,6 +39,7 @@ macro_rules! comando {
 }
 
 pub mod comandos;
+mod comandos_catalogo;
 mod comandos_centrais;
 mod comandos_detalhes;
 mod comandos_especiais;

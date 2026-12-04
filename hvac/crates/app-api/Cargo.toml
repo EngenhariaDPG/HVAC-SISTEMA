@@ -1,6 +1,6 @@
 [package]
 name = "hvac-app-api"
-version = "0.12.0"
+version = "0.13.0"
 edition.workspace = true
 license.workspace = true
 authors.workspace = true
@@ -9,6 +9,7 @@ description = "Eng HVAC — a única porta entre as telas e os motores: comandos
 [dependencies]
 hvac-model.workspace = true
 hvac-calc.workspace = true
+hvac-catalogo.workspace = true
 hvac-norms.workspace = true
 hvac-store.workspace = true
 hvac-io-dxf.workspace = true

@@ -1,4 +1,4 @@
-//! Seleção no cadastro do usuário (nenhuma marca vem de fábrica).
+//! Seleção no cadastro do usuário (só o que ele pôs lá; o catálogo de fabricantes serve para copiar).
 //!
 //! - **Equipamento do ambiente**: sem escolha do usuário, o menor modelo de evaporadora que sozinho
 //!   cobre a carga; se nenhum cobre, o maior modelo em quantas unidades forem precisas. Com escolha,

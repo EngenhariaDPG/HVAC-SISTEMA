@@ -1,5 +1,23 @@
 # Changelog do Eng HVAC
 
+## 0.13.0 — 2026-12-04
+
+**Catálogo de fabricantes** (crate novo `hvac-catalogo`): o programa passa a trazer equipamentos de marcas reais,
+tirados de documentos públicos, para copiar para o cadastro.
+
+- 1.463 splits hi-wall, cassete e piso-teto de 50 marcas (Carrier, Daikin, Elgin, Fujitsu, Gree, Hitachi, LG, Midea,
+  Samsung, TCL e outras), da tabela do PBE/Inmetro: capacidade, potência, tensão, fluido, IDRS, classe e registro.
+- 349 condensadoras VRF: Midea V8 (220 V, 380 V e V8S), VC Max, V8 Easy Fit, V6-i, Mini V6 Dura, Carrier Atom e LG
+  Multi V 5 PRO II, com as conexões, os limites de tubulação e a tabela de diâmetros e juntas por capacidade de cada
+  manual de projeto (o cálculo do sistema VRF já usa esses dados).
+- 55 chillers a ar Carrier (30RSB e 30XSB) com vazão e perda de carga da água.
+- Tela Cadastro → "Catálogo de fabricantes…": procura por texto, fabricante, categoria e faixa de TR; mostra a fonte
+  de cada número; "Copiar para o meu cadastro" cria os itens com a origem anotada (o que já está no cadastro não é
+  copiado de novo).
+- Os PDFs não entram no repositório: `hvac/ferramentas/catalogo/gerar.py` baixa, lê e grava só os números
+  (`hvac/dados/catalogo/`). Daikin VRV, Gree GMV, Hitachi Set Free, Samsung DVM, Fujitsu, Mitsubishi e Trane ficam
+  para a próxima etapa (documentos atrás de script ou cadastro).
+
 ## 0.12.0 — 2026-12-04
 
 **Janela no formato do Revit** (sai a barra lateral com as 12 telas):

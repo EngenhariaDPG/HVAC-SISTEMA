@@ -1,8 +1,9 @@
-//! O cadastro do usuário: equipamentos e terminais que ele mesmo preenche.
+//! O cadastro do usuário: os equipamentos e terminais que ele usa nos projetos.
 //!
-//! Nenhuma marca vem de fábrica (decisão do Denys): o programa só sabe os **campos** que cada tipo
-//! precisa. O cadastro fica fora do projeto (`%APPDATA%\eng-hvac\cadastro.json`), para valer em
-//! todas as obras.
+//! O usuário preenche à mão ou copia do **catálogo de fabricantes** (crate `hvac-catalogo`, dados
+//! públicos com a fonte de cada número). A seleção automática só usa o que está aqui: o catálogo é
+//! uma estante para escolher, não entra sozinho no projeto. O cadastro fica fora do projeto
+//! (`%APPDATA%\eng-hvac\cadastro.json`), para valer em todas as obras.
 
 use serde::{Deserialize, Serialize};
 use ts_rs::TS;
@@ -85,6 +86,9 @@ pub struct ItemCadastro {
     pub altura_mca: f64,
     /// Limites e tabela de tubulação da condensadora VRF.
     pub vrf: crate::DadosVrf,
+    /// De onde veio o item: vazio quando o usuário digitou; o documento quando foi copiado do
+    /// catálogo de fabricantes (para conferir no manual antes de usar no projeto).
+    pub origem: String,
 }
 
 impl Default for ItemCadastro {
@@ -111,6 +115,7 @@ impl Default for ItemCadastro {
             perda_agua_kpa: 0.0,
             altura_mca: 0.0,
             vrf: crate::DadosVrf::default(),
+            origem: String::new(),
         }
     }
 }

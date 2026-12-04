@@ -1,0 +1,478 @@
+{
+ "fonte": {
+  "id": "carrier-chillers",
+  "fabricante": "Carrier",
+  "documento": "Catálogos técnicos AquaSnap 30RSB e AquaForce 30XSB",
+  "url": "https://carrierdobrasil.com.br/wp-content/uploads/",
+  "consultado_em": "2026-12-04"
+ },
+ "familias": [
+  {
+   "fabricante": "Carrier",
+   "linha": "30RSB AquaSnap (BPHE)",
+   "categoria": "Chiller a ar",
+   "tipo": "chiller",
+   "observacao": "Catálogo técnico, valores nominais AHRI 550/590 (água 6,7/12,2 °C, ar 35 °C).",
+   "modelos": [
+    {
+     "modelo": "30RSB045",
+     "capacidade_kw": 142.8,
+     "potencia_kw": 46.3,
+     "vazao_agua_m3h": 22.1,
+     "perda_agua_kpa": 15.1,
+     "observacao": "40,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB055",
+     "capacidade_kw": 171.8,
+     "potencia_kw": 57.0,
+     "vazao_agua_m3h": 26.64,
+     "perda_agua_kpa": 20.0,
+     "observacao": "48,8 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB075",
+     "capacidade_kw": 246.0,
+     "potencia_kw": 82.6,
+     "vazao_agua_m3h": 37.94,
+     "perda_agua_kpa": 15.9,
+     "observacao": "69,8 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB100",
+     "capacidade_kw": 327.4,
+     "potencia_kw": 110.1,
+     "vazao_agua_m3h": 50.58,
+     "perda_agua_kpa": 25.1,
+     "observacao": "93,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB125",
+     "capacidade_kw": 402.0,
+     "potencia_kw": 135.7,
+     "vazao_agua_m3h": 62.14,
+     "perda_agua_kpa": 19.7,
+     "observacao": "114,3 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB150",
+     "capacidade_kw": 482.2,
+     "potencia_kw": 162.8,
+     "vazao_agua_m3h": 74.56,
+     "perda_agua_kpa": 26.6,
+     "observacao": "137,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB175",
+     "capacidade_kw": 560.2,
+     "potencia_kw": 189.3,
+     "vazao_agua_m3h": 86.54,
+     "perda_agua_kpa": 31.6,
+     "observacao": "159,3 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30RSB200",
+     "capacidade_kw": 636.2,
+     "potencia_kw": 218.3,
+     "vazao_agua_m3h": 98.39,
+     "perda_agua_kpa": 39.5,
+     "observacao": "180,9 TR (AHRI 550/590)"
+    }
+   ]
+  },
+  {
+   "fabricante": "Carrier",
+   "linha": "30XSB AquaForce Eficiência Padrão",
+   "categoria": "Chiller a ar",
+   "tipo": "chiller",
+   "observacao": "Catálogo técnico, valores nominais AHRI 550/590 (água 6,7/12,2 °C, ar 35 °C).",
+   "modelos": [
+    {
+     "modelo": "30XSB100",
+     "capacidade_kw": 330.5,
+     "potencia_kw": 108.2,
+     "vazao_agua_m3h": 51.12,
+     "perda_agua_kpa": 40.9,
+     "observacao": "94,0 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB110",
+     "capacidade_kw": 356.5,
+     "potencia_kw": 118.8,
+     "vazao_agua_m3h": 55.8,
+     "perda_agua_kpa": 41.5,
+     "observacao": "101,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB120",
+     "capacidade_kw": 384.1,
+     "potencia_kw": 131.3,
+     "vazao_agua_m3h": 60.12,
+     "perda_agua_kpa": 35.3,
+     "observacao": "109,2 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB140",
+     "capacidade_kw": 465.8,
+     "potencia_kw": 155.2,
+     "vazao_agua_m3h": 72.36,
+     "perda_agua_kpa": 39.7,
+     "observacao": "132,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB160",
+     "capacidade_kw": 532.8,
+     "potencia_kw": 174.2,
+     "vazao_agua_m3h": 82.8,
+     "perda_agua_kpa": 38.9,
+     "observacao": "151,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB180",
+     "capacidade_kw": 602.7,
+     "potencia_kw": 204.6,
+     "vazao_agua_m3h": 93.24,
+     "perda_agua_kpa": 46.2,
+     "observacao": "171,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB200",
+     "capacidade_kw": 683.1,
+     "potencia_kw": 220.1,
+     "vazao_agua_m3h": 105.48,
+     "perda_agua_kpa": 39.3,
+     "observacao": "194,2 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB220",
+     "capacidade_kw": 739.9,
+     "potencia_kw": 238.3,
+     "vazao_agua_m3h": 114.84,
+     "perda_agua_kpa": 46.1,
+     "observacao": "210,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB240",
+     "capacidade_kw": 794.9,
+     "potencia_kw": 258.9,
+     "vazao_agua_m3h": 123.84,
+     "perda_agua_kpa": 52.9,
+     "observacao": "226,0 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB260",
+     "capacidade_kw": 861.2,
+     "potencia_kw": 276.9,
+     "vazao_agua_m3h": 136.44,
+     "perda_agua_kpa": 30.5,
+     "observacao": "244,9 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB280",
+     "capacidade_kw": 927.4,
+     "potencia_kw": 301.1,
+     "vazao_agua_m3h": 145.8,
+     "perda_agua_kpa": 34.3,
+     "observacao": "263,7 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB300",
+     "capacidade_kw": 993.7,
+     "potencia_kw": 325.6,
+     "vazao_agua_m3h": 156.24,
+     "perda_agua_kpa": 39.0,
+     "observacao": "282,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB325",
+     "capacidade_kw": 1119.8,
+     "potencia_kw": 379.2,
+     "vazao_agua_m3h": 174.6,
+     "perda_agua_kpa": 41.4,
+     "observacao": "318,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB350",
+     "capacidade_kw": 1188.4,
+     "potencia_kw": 395.9,
+     "vazao_agua_m3h": 185.4,
+     "perda_agua_kpa": 40.4,
+     "observacao": "337,9 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB375",
+     "capacidade_kw": 1253.9,
+     "potencia_kw": 412.1,
+     "vazao_agua_m3h": 195.48,
+     "perda_agua_kpa": 44.5,
+     "observacao": "356,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB400",
+     "capacidade_kw": 1360.0,
+     "potencia_kw": 462.9,
+     "vazao_agua_m3h": 212.04,
+     "perda_agua_kpa": 42.0,
+     "observacao": "386,7 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB425",
+     "capacidade_kw": 1431.1,
+     "potencia_kw": 480.1,
+     "vazao_agua_m3h": 223.2,
+     "perda_agua_kpa": 39.1,
+     "observacao": "406,9 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB450",
+     "capacidade_kw": 1505.1,
+     "potencia_kw": 494.6,
+     "vazao_agua_m3h": 234.72,
+     "perda_agua_kpa": 37.8,
+     "observacao": "428,0 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB475",
+     "capacidade_kw": 1593.3,
+     "potencia_kw": 516.5,
+     "vazao_agua_m3h": 248.76,
+     "perda_agua_kpa": 41.8,
+     "observacao": "453,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB500",
+     "capacidade_kw": 1680.2,
+     "potencia_kw": 560.9,
+     "vazao_agua_m3h": 262.08,
+     "perda_agua_kpa": 40.3,
+     "observacao": "477,7 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB525",
+     "capacidade_kw": 1747.3,
+     "potencia_kw": 582.5,
+     "vazao_agua_m3h": 272.52,
+     "perda_agua_kpa": 38.0,
+     "observacao": "496,8 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB550",
+     "capacidade_kw": 1836.0,
+     "potencia_kw": 604.7,
+     "vazao_agua_m3h": 286.92,
+     "perda_agua_kpa": 41.5,
+     "observacao": "522,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB600",
+     "capacidade_kw": 1983.8,
+     "potencia_kw": 615.3,
+     "vazao_agua_m3h": 309.6,
+     "perda_agua_kpa": 41.8,
+     "observacao": "564,1 TR (AHRI 550/590)"
+    }
+   ]
+  },
+  {
+   "fabricante": "Carrier",
+   "linha": "30XSB AquaForce Alta Eficiência",
+   "categoria": "Chiller a ar",
+   "tipo": "chiller",
+   "observacao": "Catálogo técnico, valores nominais AHRI 550/590 (água 6,7/12,2 °C, ar 35 °C).",
+   "modelos": [
+    {
+     "modelo": "30XSB100",
+     "capacidade_kw": 343.1,
+     "potencia_kw": 105.5,
+     "vazao_agua_m3h": 51.12,
+     "perda_agua_kpa": 40.9,
+     "observacao": "97,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB110",
+     "capacidade_kw": 381.5,
+     "potencia_kw": 117.9,
+     "vazao_agua_m3h": 55.8,
+     "perda_agua_kpa": 41.5,
+     "observacao": "108,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB120",
+     "capacidade_kw": 417.2,
+     "potencia_kw": 129.6,
+     "vazao_agua_m3h": 60.12,
+     "perda_agua_kpa": 35.3,
+     "observacao": "118,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB140",
+     "capacidade_kw": 485.7,
+     "potencia_kw": 152.1,
+     "vazao_agua_m3h": 72.36,
+     "perda_agua_kpa": 39.7,
+     "observacao": "138,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB160",
+     "capacidade_kw": 568.3,
+     "potencia_kw": 174.2,
+     "vazao_agua_m3h": 82.8,
+     "perda_agua_kpa": 38.9,
+     "observacao": "161,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB180",
+     "capacidade_kw": 624.7,
+     "potencia_kw": 199.4,
+     "vazao_agua_m3h": 93.24,
+     "perda_agua_kpa": 46.2,
+     "observacao": "177,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB200",
+     "capacidade_kw": 715.9,
+     "potencia_kw": 220.0,
+     "vazao_agua_m3h": 105.48,
+     "perda_agua_kpa": 39.3,
+     "observacao": "203,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB220",
+     "capacidade_kw": 783.0,
+     "potencia_kw": 241.5,
+     "vazao_agua_m3h": 114.84,
+     "perda_agua_kpa": 46.1,
+     "observacao": "222,7 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB240",
+     "capacidade_kw": 841.7,
+     "potencia_kw": 263.4,
+     "vazao_agua_m3h": 123.84,
+     "perda_agua_kpa": 52.9,
+     "observacao": "239,3 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB260",
+     "capacidade_kw": 923.2,
+     "potencia_kw": 283.2,
+     "vazao_agua_m3h": 136.44,
+     "perda_agua_kpa": 30.5,
+     "observacao": "262,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB280",
+     "capacidade_kw": 982.6,
+     "potencia_kw": 306.1,
+     "vazao_agua_m3h": 145.8,
+     "perda_agua_kpa": 34.3,
+     "observacao": "279,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB300",
+     "capacidade_kw": 1036.6,
+     "potencia_kw": 331.2,
+     "vazao_agua_m3h": 156.24,
+     "perda_agua_kpa": 39.0,
+     "observacao": "294,8 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB325",
+     "capacidade_kw": 1136.3,
+     "potencia_kw": 366.2,
+     "vazao_agua_m3h": 175.68,
+     "perda_agua_kpa": 42.5,
+     "observacao": "323,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB350",
+     "capacidade_kw": 1204.6,
+     "potencia_kw": 383.6,
+     "vazao_agua_m3h": 186.12,
+     "perda_agua_kpa": 40.4,
+     "observacao": "342,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB375",
+     "capacidade_kw": 1269.6,
+     "potencia_kw": 400.6,
+     "vazao_agua_m3h": 196.2,
+     "perda_agua_kpa": 45.6,
+     "observacao": "361,0 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB400",
+     "capacidade_kw": 1376.4,
+     "potencia_kw": 450.6,
+     "vazao_agua_m3h": 212.4,
+     "perda_agua_kpa": 42.9,
+     "observacao": "391,4 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB425",
+     "capacidade_kw": 1447.4,
+     "potencia_kw": 468.9,
+     "vazao_agua_m3h": 223.56,
+     "perda_agua_kpa": 39.9,
+     "observacao": "411,6 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB450",
+     "capacidade_kw": 1522.4,
+     "potencia_kw": 483.6,
+     "vazao_agua_m3h": 235.08,
+     "perda_agua_kpa": 38.5,
+     "observacao": "432,9 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB475",
+     "capacidade_kw": 1609.9,
+     "potencia_kw": 505.2,
+     "vazao_agua_m3h": 248.76,
+     "perda_agua_kpa": 42.6,
+     "observacao": "457,8 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB500",
+     "capacidade_kw": 1696.9,
+     "potencia_kw": 549.5,
+     "vazao_agua_m3h": 262.08,
+     "perda_agua_kpa": 41.0,
+     "observacao": "482,5 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB525",
+     "capacidade_kw": 1765.9,
+     "potencia_kw": 570.6,
+     "vazao_agua_m3h": 272.88,
+     "perda_agua_kpa": 38.7,
+     "observacao": "502,1 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB550",
+     "capacidade_kw": 1854.5,
+     "potencia_kw": 592.4,
+     "vazao_agua_m3h": 286.56,
+     "perda_agua_kpa": 42.3,
+     "observacao": "527,3 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB575",
+     "capacidade_kw": 1947.4,
+     "potencia_kw": 615.3,
+     "vazao_agua_m3h": 300.6,
+     "perda_agua_kpa": 41.3,
+     "observacao": "553,7 TR (AHRI 550/590)"
+    },
+    {
+     "modelo": "30XSB600",
+     "capacidade_kw": 1998.5,
+     "potencia_kw": 606.1,
+     "vazao_agua_m3h": 308.52,
+     "perda_agua_kpa": 42.4,
+     "observacao": "568,3 TR (AHRI 550/590)"
+    }
+   ]
+  }
+ ]
+}

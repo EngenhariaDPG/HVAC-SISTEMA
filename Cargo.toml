@@ -7,6 +7,7 @@ members = [
     "hvac/crates/air",
     "hvac/crates/app-api",
     "hvac/crates/calc",
+    "hvac/crates/catalogo",
     "hvac/crates/central",
     "hvac/crates/cli",
     "hvac/crates/drawing",
@@ -29,7 +30,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.12.0"
+version = "0.13.0"
 edition = "2021"
 license = "Proprietary"
 authors = ["Eng. Denys Pinto Gonçalves"]
@@ -48,6 +49,7 @@ hvac-store = { path = "hvac/crates/store" }
 hvac-io-dxf = { path = "hvac/crates/io-dxf" }
 hvac-ducts = { path = "hvac/crates/ducts" }
 hvac-select = { path = "hvac/crates/select" }
+hvac-catalogo = { path = "hvac/crates/catalogo" }
 hvac-refrig = { path = "hvac/crates/refrig" }
 hvac-central = { path = "hvac/crates/central" }
 hvac-io-sheet = { path = "hvac/crates/io-sheet" }

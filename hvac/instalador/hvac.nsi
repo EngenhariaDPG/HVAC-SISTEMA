@@ -49,7 +49,7 @@ Var VersaoAnterior
 !define MUI_HEADERIMAGE_UNBITMAP "imagens\cabecalho.bmp"
 !define MUI_FINISHPAGE_RUN "$INSTDIR\EngHVAC.exe"
 !define MUI_FINISHPAGE_RUN_TEXT "Abrir o Eng HVAC"
-!define MUI_FINISHPAGE_TEXT "O Eng HVAC ${VERSAO} está instalado.$\r$\n$\r$\nComece pelo Cadastro (os modelos dos fabricantes que você usa) e pelas regras em Projeto e normas."
+!define MUI_FINISHPAGE_TEXT "O Eng HVAC ${VERSAO} está instalado.$\r$\n$\r$\nComece pelo Cadastro: copie do Catálogo de fabricantes os modelos que você usa."
 
 !define MUI_WELCOMEPAGE_TEXT "Instala o Eng HVAC: carga térmica, ar externo, equipamentos e dutos.$\r$\nNão precisa de internet: o EnergyPlus e o WebView2 vão junto.$\r$\nO Eng CRM e o Eng ERP, se instalados, não são tocados."
 !define MUI_PAGE_CUSTOMFUNCTION_SHOW MostrarBoasVindas

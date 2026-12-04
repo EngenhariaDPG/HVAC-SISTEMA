@@ -1,5 +1,6 @@
-<!-- Tela 6 — Cadastro: os equipamentos e terminais que o usuário mesmo preenche (nenhuma marca vem
-     de fábrica). Vale para todos os projetos. A seleção automática usa este cadastro (fase 2). -->
+<!-- Tela 6 — Cadastro: os equipamentos e terminais que o usuário usa. Preenche à mão ou copia do
+     catálogo de fabricantes (dados públicos, com a fonte anotada no item). Vale para todos os
+     projetos; a seleção automática usa só este cadastro. -->
 <script lang="ts">
   import type { Cadastro, ItemCadastro, TipoItem } from '../gerado/api';
   import { chamar } from '../api';
@@ -8,6 +9,7 @@
   import { toast } from '$lib/toast.svelte';
   import CampoNumero from '../ui/CampoNumero.svelte';
   import { recarregar } from '../estado.svelte';
+  import CatalogoFabricantes from '../ui/CatalogoFabricantes.svelte';
 
   const TIPOS: [TipoItem, string][] = [
     ['evaporadora', 'Evaporadora'], ['condensadora', 'Condensadora'], ['difusor', 'Difusor'], ['grelha', 'Grelha'],
@@ -21,12 +23,13 @@
   ];
   const AGUA = ['fancoil', 'chiller', 'bomba'];
   const vazio = (): ItemCadastro => ({ id: 0, tipo: 'evaporadora', fabricante: '', modelo: '', capacidade_kcal_h: 0, vazao_m3_h: 0, potencia_w: 0, pressao_pa: 0, observacao: '', tubo_liquido: '', tubo_succao: '', comprimento_max_m: 0, desnivel_max_m: 0, comprimento_com_carga_m: 0, carga_adicional_g_m: 0, dreno: '', inclinacao_dreno_pct: 1,
-    vazao_agua_m3h: 0, perda_agua_kpa: 0, altura_mca: 0,
+    vazao_agua_m3h: 0, perda_agua_kpa: 0, altura_mca: 0, origem: '',
     vrf: { taxa_min_pct: 50, taxa_max_pct: 130, total_max_m: 0, maior_max_m: 0, apos_primeira_max_m: 0, desnivel_max_m: 0, desnivel_internas_max_m: 0, faixas: [] } });
 
   let cadastro = $state<Cadastro>({ itens: [], detalhes: [], proximo_id: 1 });
   let item = $state<ItemCadastro>(vazio());
   let filtro = $state<TipoItem | ''>('');
+  let catalogoAberto = $state(false);
 
   $effect(() => {
     chamar('hvac_cadastro').then((c) => (cadastro = c)).catch(tratarErro);
@@ -61,6 +64,7 @@
   <section class="card col-span-2 flex min-h-0 flex-col">
     <div class="card-titulo">
       <span>Cadastro de equipamentos e terminais</span>
+      <button class="btn btn-sm btn-primario ml-auto mr-2" onclick={() => (catalogoAberto = true)}>Catálogo de fabricantes…</button>
       <select class="input h-7 w-48" bind:value={filtro}>
         <option value="">Todos os tipos</option>
         {#each TIPOS as [v, n]}<option value={v}>{n}</option>{/each}
@@ -72,13 +76,13 @@
         <tbody>
           {#each lista as i (i.id)}
             <tr class="clicavel {i.id === item.id ? 'selecionada' : ''}" onclick={() => (item = JSON.parse(JSON.stringify(i)))}>
-              <td>{TIPOS.find(([v]) => v === i.tipo)?.[1]}</td><td>{i.fabricante}</td><td>{i.modelo}</td>
+              <td>{TIPOS.find(([v]) => v === i.tipo)?.[1]}</td><td>{i.fabricante}</td><td title={i.origem}>{i.modelo}{#if i.origem}<span class="ml-1 t-legenda text-texto-3">(catálogo)</span>{/if}</td>
               <td class="num">{br(i.capacidade_kcal_h)}</td><td class="num">{br(i.capacidade_kcal_h / 3024, 2)}</td>
               <td class="num">{br(i.vazao_m3_h)}</td><td class="num">{br(i.potencia_w)}</td><td class="num">{br(i.pressao_pa)}</td>
               <td><button class="btn btn-sm btn-fantasma" onclick={(e) => { e.stopPropagation(); excluir(i.id); }}>✕</button></td>
             </tr>
           {:else}
-            <tr><td colspan="9" class="p-6 text-center text-texto-3">Nada cadastrado. Preencha ao lado com os dados do catálogo do fabricante.</td></tr>
+            <tr><td colspan="9" class="p-6 text-center text-texto-3">Nada cadastrado. Copie do “Catálogo de fabricantes” ou preencha ao lado com os dados do manual.</td></tr>
           {/each}
         </tbody>
       </table>
@@ -95,7 +99,8 @@
       <label><span class="rotulo">Vazão (m³/h)</span><CampoNumero valor={item.vazao_m3_h} casas={0} min={0} aoMudar={(v) => (item.vazao_m3_h = v ?? 0)} /></label>
       <label><span class="rotulo">Potência (W)</span><CampoNumero valor={item.potencia_w} casas={0} min={0} aoMudar={(v) => (item.potencia_w = v ?? 0)} /></label>
       <label><span class="rotulo">Pressão (Pa)</span><CampoNumero valor={item.pressao_pa} casas={0} min={0} aoMudar={(v) => (item.pressao_pa = v ?? 0)} /></label>
-      <label class="col-span-2"><span class="rotulo">Observação (tensão, gás, classe do filtro…)</span><input class="input" bind:value={item.observacao} /></label>
+      <label class="col-span-2"><span class="rotulo">Observação (tensão, gás, classe do filtro…)</span><input class="input" bind:value={item.observacao} title={item.observacao} /></label>
+      {#if item.origem}<p class="col-span-2 t-legenda text-texto-3">Origem: {item.origem}. Confira no manual antes de usar.</p>{/if}
       {#if item.tipo === 'evaporadora' || item.tipo === 'condensadora'}
         <span class="col-span-2 rotulo mt-2">Linha frigorígena (manual do fabricante)</span>
         <label><span class="rotulo">Tubo de líquido</span><input class="input" placeholder={'1/4"'} bind:value={item.tubo_liquido} /></label>
@@ -149,3 +154,5 @@
     </form>
   </section>
 </div>
+
+<CatalogoFabricantes bind:aberto={catalogoAberto} aoImportar={(c) => (cadastro = c)} />

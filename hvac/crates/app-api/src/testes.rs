@@ -149,6 +149,42 @@ async fn cadastro_grava_em_arquivo() {
     let _ = std::fs::remove_dir_all(pasta);
 }
 
+/// Procurar no catálogo de fabricantes e copiar para o cadastro: entra com id novo e a origem
+/// anotada; copiar de novo o mesmo modelo não duplica (e avisa).
+#[tokio::test]
+async fn catalogo_copia_para_o_cadastro() {
+    let (h, pasta) = hvac("catalogo");
+    let r = h
+        .chamar(
+            "hvac_catalogo",
+            json!({"filtro": {"texto": "MV8-252WV2GN1M"}}),
+        )
+        .await
+        .unwrap();
+    let chave = r["itens"][0]["chave"].as_str().unwrap().to_string();
+    assert!(r["fabricantes"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .any(|f| f == "Hitachi"));
+    let c = h
+        .chamar("hvac_importar_catalogo", json!({"chaves": [chave.clone()]}))
+        .await
+        .unwrap();
+    assert_eq!(c["itens"][0]["id"], 1);
+    assert_eq!(c["itens"][0]["tipo"], "condensadora_vrf");
+    assert!(c["itens"][0]["origem"]
+        .as_str()
+        .unwrap()
+        .contains("Midea V8"));
+    assert!(h
+        .chamar("hvac_importar_catalogo", json!({"chaves": [chave]}))
+        .await
+        .is_err());
+    assert_eq!(h.cadastro().itens.len(), 1);
+    let _ = std::fs::remove_dir_all(pasta);
+}
+
 #[tokio::test]
 async fn rede_desenhada_liga_os_trechos_e_puxa_a_vazao_do_ambiente() {
     let (h, pasta) = hvac("rede");
