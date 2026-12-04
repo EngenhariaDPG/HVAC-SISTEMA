@@ -1,6 +1,6 @@
 # Changelog do Eng HVAC
 
-## Não lançado
+## 0.12.0 — 2026-12-04
 
 **Janela no formato do Revit** (sai a barra lateral com as 12 telas):
 

@@ -9,7 +9,7 @@ Autor: Eng. Denys Pinto Gonçalves (DPG Engenharia Mecânica). Software propriet
 
 ## Instalar
 
-Baixe `instalador/EngHVAC-0.11.1-setup.exe` (abra o arquivo no GitHub e clique em "Download") e execute. O
+Baixe `instalador/EngHVAC-0.12.0-setup.exe` (abra o arquivo no GitHub e clique em "Download") e execute. O
 EnergyPlus e o WebView2 vão dentro; não precisa de internet.
 
 ## Pastas

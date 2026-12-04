@@ -5,7 +5,7 @@ externo, exaustão e pressurização, seleção de equipamentos e terminais, red
 venezianas, filtros, ventiladores), memorial, especificação e folhas. Este repositório tem só o Eng HVAC: o motor (`hvac/crates`), a janela
 (`hvac/apps/desktop`), as telas (`app/src/hvac`) e a base dos comandos (`crates/plataforma`).
 
-**Situação (29/11/2026): versão 0.11.1 com instalador (`EngHVAC-0.11.1-setup.exe`, com o EnergyPlus e o WebView2 dentro).** Fundação (fase 0) e o núcleo da carga térmica
+**Situação (29/11/2026): versão 0.12.0 com instalador (`EngHVAC-0.12.0-setup.exe`, com o EnergyPlus e o WebView2 dentro).** Fundação (fase 0) e o núcleo da carga térmica
 (fase 1, método Carrier) prontos e testados: arquivo `.enghvac`, desfazer e refazer, planta DXF de fundo, contorno à
 mão com paredes e orientação automáticas, janelas e portas com altura digitada, regras normativas editáveis, ar
 externo, carga hora a hora, pico simultâneo e memorial; na 0.2.0, seleção de equipamentos e terminais pelo cadastro, linha
@@ -28,7 +28,7 @@ cargo run -p hvac-cli -- calcular obra.enghvac                # resumo pela linh
 Tipos das telas: depois de mudar um comando, `ENG_GERAR_TIPOS=1 cargo test -p hvac-app-api tipos_das_telas_em_dia`
 regrava `app/src/hvac/gerado/api.ts`.
 
-## O que está pronto (0.11.1)
+## O que está pronto (0.12.0)
 
 | Crate | O que faz |
 | --- | --- |
